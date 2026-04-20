@@ -1,0 +1,275 @@
+{
+  "module": 0,
+  "cohorte": "AD",
+  "titre": "Phonetics & Survival Foundations",
+  "duree": "25h",
+  "niveau_cible": "A1 → A2",
+  "description": "Surmonter les interférences phonétiques du français pour interagir dans un environnement professionnel anglophone.",
+  "sequences": [
+    {
+      "num": 1,
+      "titre": "Sound System Bootcamp",
+      "duree": "15h",
+      "objectif": "Résoudre les blocages phonétiques avant d'aborder le contenu professionnel AD.",
+      "seances": [
+        {
+          "num": 1,
+          "titre": "Vowels & Diphthongs",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "contenu": "12 voyelles, 8 diphtongues ; ship/sheep ; mots AD : meeting, brief, agenda, minute",
+          "methode": "Démonstrative + Inductive",
+          "competences": [
+            "CO",
+            "EO",
+            "EE"
+          ],
+          "evaluation": "Quiz discrimination auditive",
+          "activites": [
+            "Discrimination : ship/sheep, bad/bed en contexte direction",
+            "Répétition chorale mots clés réunion",
+            "Dictée phonétique : noms de collaborateurs",
+            "Association phonème/mot métier AD",
+            "Enregistrement comparatif"
+          ],
+          "video": {
+            "videoId": "b8GZHrQSCgI",
+            "titre": "Voyelles anglaises pour l'assistant de direction",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Tableau voyelles + mots AD",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Audio discrimination auditive",
+              "type": "mp3",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 2,
+          "titre": "Consonants & Silent Letters in Business",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "contenu": "TH/H aspiré/-ED final ; knight/know/write ; debt, business, schedule",
+          "methode": "Participative",
+          "competences": [
+            "CO",
+            "EO",
+            "EE"
+          ],
+          "evaluation": "Observation formateur",
+          "activites": [
+            "Jeu du Téléphone avec phrases de réunion",
+            "Tongue twisters AD : 'The thirty-third agenda point...'",
+            "Compléter des mots dictés",
+            "Minimal pairs : think/sink, then/den",
+            "Repérage dans scripts de réunion"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Consonnes et lettres muettes en anglais professionnel",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Guide TH/H pour assistant direction",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 3,
+          "titre": "Stress & Intonation in Professional Settings",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "contenu": "Accent de mot : REcord vs reCORD ; PREsent vs preSENT ; intonation réunions",
+          "methode": "Classe inversée",
+          "competences": [
+            "CO",
+            "EO",
+            "IO"
+          ],
+          "evaluation": "Enregistrement noté",
+          "activites": [
+            "Repérage accent tonique dans ordres du jour",
+            "Jeu de rôle 'Pardon?' en contexte réunion",
+            "Annotation intonation sur script de réunion",
+            "Enregistrement auto-évaluation",
+            "BBC Learning English : stress patterns"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Stress et intonation pour les réunions professionnelles",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Lien BBC Learning English",
+              "type": "link",
+              "url": "https://www.bbc.co.uk/learningenglish"
+            },
+            {
+              "nom": "Script réunion annoté",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titre": "Survival Kit for the Office",
+      "duree": "10h",
+      "objectif": "Acquérir les structures A1/A2 indispensables à l'immersion en entreprise direction.",
+      "seances": [
+        {
+          "num": 4,
+          "titre": "Introductions & Small Talk",
+          "duree": "4h",
+          "bloom": "Mémoriser/Appliquer",
+          "contenu": "To be, présent simple ; alphabet professionnel ; 3 questions small talk",
+          "methode": "Inductive",
+          "competences": [
+            "CO",
+            "EO",
+            "EE",
+            "CE"
+          ],
+          "evaluation": "Quiz de vocabulaire",
+          "activites": [
+            "Analyse d'un dialogue réceptionniste/visiteur VIP",
+            "Simulation accueil physique direction",
+            "Badge visiteur en anglais",
+            "Écoute message vocal avec épellation nom",
+            "Jeu de rôle : How was your flight?"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Accueil et présentations en contexte direction",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Phrases clés accueil direction A1",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Modèle badge visiteur bilingue",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 5,
+          "titre": "Numbers, Dates & Times",
+          "duree": "3h",
+          "bloom": "Appliquer",
+          "contenu": "Cardinaux/ordinaux ; dates UK/US ; agenda hebdomadaire ; fuseaux horaires",
+          "methode": "Démonstrative",
+          "competences": [
+            "CO",
+            "EE"
+          ],
+          "evaluation": "Dictée chronométrée",
+          "activites": [
+            "Dictée planning hebdomadaire direction",
+            "Compléter un agenda partagé fictif",
+            "Comparer formats dates UK/US",
+            "Exercice fuseaux horaires (London/New York/Tokyo)",
+            "Épeler références de réunions"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Chiffres, dates et plannings pour l'assistant direction",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Exercice agenda bilingue",
+              "type": "xlsx",
+              "url": null
+            },
+            {
+              "nom": "Fuseaux horaires pour déplacements",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 6,
+          "titre": "Simple Requests & Directions",
+          "duree": "3h",
+          "bloom": "Appliquer",
+          "contenu": "Could you...? / Would you mind...? ; indiquer un chemin dans les locaux",
+          "methode": "Participative",
+          "competences": [
+            "CO",
+            "EO",
+            "IO",
+            "EE"
+          ],
+          "evaluation": "Mise en situation",
+          "activites": [
+            "Jeu de piste 'Find the meeting room'",
+            "Guider un visiteur VIP dans les bureaux",
+            "Rédiger un post-it simple pour un livreur",
+            "Répondre à une demande simple par email",
+            "Écoute : demandes courantes du directeur"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Demandes polies et orientation dans les locaux",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Phrases demandes polies A2",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        }
+      ]
+    }
+  ]
+}

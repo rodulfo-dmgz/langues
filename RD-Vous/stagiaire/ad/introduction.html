@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction — Assistant de Direction — RD-Vous</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon.svg">
+  <script>
+    (function(){
+      const t = localStorage.getItem('rd-theme');
+      const s = window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if ((t || s) === 'dark') document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="../../css/main.css">
+</head>
+<body>
+<div class="app-shell" id="appShell">
+
+  <aside class="sidebar" id="sidebar" role="navigation" aria-label="Navigation principale">
+
+    <!-- Brand -->
+    <a href="../../index.html" class="sidebar__brand" aria-label="Retour à l'accueil">
+      <img src="../../assets/icons/icon.svg" alt="" class="sidebar__brand-logo" aria-hidden="true">
+      <div class="sidebar__brand-text">
+        <span class="sidebar__brand-name">RD-Vous</span>
+        <span class="sidebar__brand-sub" data-profile="cohorte-label">Assistant de Direction</span>
+      </div>
+    </a>
+
+    <!-- User -->
+    <div class="sidebar__user" aria-label="Profil utilisateur">
+      <div class="sidebar__user-avatar" aria-hidden="true" data-profile="initiales">??</div>
+      <div class="sidebar__user-info">
+        <span class="sidebar__user-name" data-profile="nom">Chargement…</span>
+        <span class="sidebar__user-role" data-profile="cohorte-label">Assistant de Direction</span>
+      </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="sidebar__nav" aria-label="Menu de formation">
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Mon parcours</span>
+        <a href="dashboard.html" class="sidebar__link" data-page="dashboard.html">
+          <i data-lucide="layout-dashboard" aria-hidden="true"></i>
+          <span>Tableau de bord</span>
+        </a>
+        <a href="test-positionnement.html" class="sidebar__link" data-page="test-positionnement.html">
+          <i data-lucide="clipboard-check" aria-hidden="true"></i>
+          <span>Test de positionnement</span>
+        </a>
+        <a href="consignes.html" class="sidebar__link" data-page="consignes.html">
+          <i data-lucide="clipboard-list" aria-hidden="true"></i>
+          <span>Consignes &amp; REAC</span>
+        </a>
+        <a href="introduction.html" class="sidebar__link" data-page="introduction.html">
+          <i data-lucide="book-open" aria-hidden="true"></i>
+          <span>Introduction</span>
+        </a>
+      </div>
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Modules</span>
+        <a href="module0.html" class="sidebar__link" data-page="module0.html">
+          <i data-lucide="volume-2" aria-hidden="true"></i>
+          <span>Module 0 — Phonétique</span>
+        </a>
+        <a href="module1.html" class="sidebar__link" data-page="module1.html">
+          <i data-lucide="message-square" aria-hidden="true"></i>
+          <span>Module 1 — Communication</span>
+        </a>
+        <a href="module2.html" class="sidebar__link" data-page="module2.html">
+          <i data-lucide="briefcase" aria-hidden="true"></i>
+          <span>Module 2 — Expertise</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Footer -->
+    <div class="sidebar__footer">
+      <button class="sidebar__logout" data-action="logout" type="button" id="btnLogout">
+        <i data-lucide="log-out" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </button>
+    </div>
+
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar" role="banner">
+      <div class="topbar__left">
+        <button class="btn btn-ghost btn-icon topbar__menu-toggle" id="sidebarToggle"
+          aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+        <nav class="topbar__breadcrumb" aria-label="Fil d'Ariane">
+          <span>RD-Vous</span>
+          <i data-lucide="chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">Introduction</span>
+        </nav>
+      </div>
+      <div class="topbar__right">
+        <button type="button" id="themeToggle" class="btn btn-ghost btn-icon"
+          aria-label="Basculer thème clair / sombre" aria-pressed="false">
+          <i data-lucide="sun" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-content" role="main" id="mainContent">
+      
+      <div class="page-header animate-fade-up">
+        <div>
+          <div style="margin-bottom:var(--space-3);">
+            <span class="badge badge--cohorte">AD</span>
+          </div>
+          <h1 class="page-header__title">L'anglais de direction : communiquer au plus haut niveau</h1>
+          <p class="page-header__subtitle">Bienvenue dans votre parcours RD-Vous · Assistant de Direction</p>
+        </div>
+      </div>
+
+      <div class="card animate-fade-up delay-1"
+        style="border-left:3px solid var(--cohorte-color,var(--action-primary));margin-bottom:var(--space-6);">
+        
+          <p style="font-size:var(--font-body1-size);line-height:1.8;margin-bottom:var(--space-4);">
+            L'assistant de direction utilise l'anglais au niveau B2 dans ses activités quotidiennes.
+            Le REAC TP-01293 intègre la compétence anglaise à toutes les activités professionnelles :
+            agenda, réunions, projets, événements, communication.
+          </p>
+          <p style="font-size:var(--font-body2-size);color:var(--text-secondary);line-height:1.8;margin-bottom:var(--space-6);">
+            Ce parcours de 105 heures vous amène de vos bases (A1) à une maîtrise professionnelle
+            avancée (B2) : gestion d'agenda international, comptes rendus bilingues, organisation
+            d'événements en anglais.
+          </p>
+          <h3 style="font-family:var(--font-heading);font-size:var(--font-h5-size);margin-bottom:var(--space-4);">
+            Ce que vous serez capable de faire
+          </h3>
+          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:var(--space-3);">
+            <li style="display:flex;gap:var(--space-3);align-items:flex-start;">
+              <i data-lucide="check-circle" style="width:18px;height:18px;color:var(--cohorte-color,var(--action-primary));flex-shrink:0;margin-top:2px;"></i>
+              <span>Gérer l'agenda et les déplacements de la direction en anglais (CP1 — B2)</span>
+            </li>
+            <li style="display:flex;gap:var(--space-3);align-items:flex-start;">
+              <i data-lucide="check-circle" style="width:18px;height:18px;color:var(--cohorte-color,var(--action-primary));flex-shrink:0;margin-top:2px;"></i>
+              <span>Rédiger des comptes rendus de réunion en anglais (CP1)</span>
+            </li>
+            <li style="display:flex;gap:var(--space-3);align-items:flex-start;">
+              <i data-lucide="check-circle" style="width:18px;height:18px;color:var(--cohorte-color,var(--action-primary));flex-shrink:0;margin-top:2px;"></i>
+              <span>Assurer l'interface orale avec les partenaires internationaux (CP4 — B2)</span>
+            </li>
+            <li style="display:flex;gap:var(--space-3);align-items:flex-start;">
+              <i data-lucide="check-circle" style="width:18px;height:18px;color:var(--cohorte-color,var(--action-primary));flex-shrink:0;margin-top:2px;"></i>
+              <span>Organiser des événements et communications d'entreprise (CP7, CP8)</span>
+            </li>
+          </ul>
+      </div>
+
+      <div class="card animate-fade-up delay-2" style="text-align:center;padding:var(--space-8);">
+        <div style="font-size:48px;margin-bottom:var(--space-4);">🇬🇧</div>
+        <h2 style="font-family:var(--font-heading);font-size:var(--font-h4-size);
+          color:var(--text-primary);margin-bottom:var(--space-3);">Prêt à commencer ?</h2>
+        <p style="color:var(--text-muted);margin-bottom:var(--space-5);font-size:var(--font-body2-size);">
+          Commencez par le test de positionnement pour évaluer votre niveau de départ.
+        </p>
+        <div style="display:flex;gap:var(--space-3);justify-content:center;flex-wrap:wrap;">
+          <a href="test-positionnement.html" class="btn btn-primary">
+            <i data-lucide="clipboard-check" aria-hidden="true"></i>
+            Faire le test de positionnement
+          </a>
+          <a href="module0.html" class="btn btn-ghost">
+            <i data-lucide="play-circle" aria-hidden="true"></i>
+            Démarrer Module 0
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../../js/theme.js"></script>
+  <script type="module">
+    import { initShell } from '../../js/shell.js';
+    document.addEventListener('DOMContentLoaded', async () => {
+      await initShell({
+        roles: ['stagiaire', 'admin', 'formateur'],
+        cohortes: ['AD'],
+      });
+    });
+  </script>
+</body>
+</html>

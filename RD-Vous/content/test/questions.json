@@ -1,0 +1,2835 @@
+{
+  "version": "1.0",
+  "titre": "English Placement Test",
+  "sous_titre": "RD-Vous · Évaluation de niveau",
+  "duree_estimee": "45-60 min",
+  "audio_config": {
+    "base_url": "https://iomzcbmyzjwtswrkvxqk.supabase.co/storage/v1/object/public/rdvous-audio/test-positionnement/",
+    "fallback_url": "../../assets/audio/test/"
+  },
+  "parties": [
+    {
+      "id": "p1",
+      "num": 1,
+      "titre": "Young Learners",
+      "sous_titre": "Let's get to know you!",
+      "couleur": "#059669",
+      "niveau": "A1",
+      "icone": "smile",
+      "intro": "Welcome! This first part is all about YOU. No wrong answers — just be yourself! / Bienvenue ! Cette partie parle de TOI. Il n'y a pas de mauvaises réponses !",
+      "questions": [
+        {
+          "id": "p1q1",
+          "type": "upload_textarea",
+          "points": 2,
+          "enonce_en": "Open a text editor and write what you do on a rainy day. Upload your document OR write directly below.",
+          "enonce_fr": "Ouvre un éditeur de texte et écris ce que tu fais un jour de pluie. Téléverse ton document OU écris directement ci-dessous.",
+          "has_upload": true,
+          "accept": ".doc,.docx,.pdf,.txt",
+          "placeholder_en": "On a rainy day, I usually...",
+          "placeholder_fr": "Un jour de pluie, je...",
+          "correction_en": "We look for vocabulary, sentence structure and creativity. There is no single correct answer.",
+          "correction_fr": "On observe le vocabulaire, la structure des phrases et la créativité. Il n'y a pas de réponse unique."
+        },
+        {
+          "id": "p1q2",
+          "type": "audio_record",
+          "points": 3,
+          "enonce_en": "Record yourself introducing you! Say your name, age, job/studies and something you like.",
+          "enonce_fr": "Enregistre-toi en te présentant ! Dis ton prénom, ton âge, ton travail/études et quelque chose que tu aimes.",
+          "exemple": "\"My name is Rodulfo, I'm 31 years old, I work as a trainer and I love music.\"",
+          "duration_max": 90,
+          "correction_en": "We evaluate: pronunciation, fluency and vocabulary range.",
+          "correction_fr": "On évalue : la prononciation, la fluidité et la richesse du vocabulaire."
+        },
+        {
+          "id": "p1q3",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "What is the correct way to introduce yourself?",
+          "enonce_fr": "Quelle est la façon correcte de se présenter ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "My name is Emma.",
+              "fr": "Je m'appelle Emma."
+            },
+            {
+              "id": "b",
+              "en": "I name Emma.",
+              "fr": "Nom Emma."
+            },
+            {
+              "id": "c",
+              "en": "Name me is Emma.",
+              "fr": "Moi nom Emma."
+            },
+            {
+              "id": "d",
+              "en": "Emma is my the name.",
+              "fr": "Emma est mon le prénom."
+            }
+          ],
+          "correct": "a",
+          "correction_en": "'My name is...' is THE standard way to introduce yourself in English.",
+          "correction_fr": "'My name is...' est LA façon standard de se présenter en anglais."
+        },
+        {
+          "id": "p1q4",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "'I have 10 years old' is correct English.",
+          "enonce_fr": "'I have 10 years old' est un anglais correct.",
+          "correct": "false",
+          "correction_en": "FALSE! In English we say 'I AM 10 years old' (to be), not 'I HAVE' like in French.",
+          "correction_fr": "FAUX ! En anglais on dit 'I AM 10 years old' (to be), pas 'I HAVE' comme en français."
+        },
+        {
+          "id": "p1q5",
+          "type": "fill_blank",
+          "points": 1,
+          "enonce_en": "Complete: 'Good ___, my name is Emma and I ___ from France.'",
+          "enonce_fr": "Complète : 'Good ___, my name is Emma and I ___ from France.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "morning",
+                "afternoon",
+                "evening",
+                "day"
+              ],
+              "placeholder": "morning/afternoon..."
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "am",
+                "come"
+              ],
+              "placeholder": "am / come"
+            }
+          ],
+          "correction_en": "Good [morning/afternoon/evening], my name is Emma and I [am/come] from France.",
+          "correction_fr": "Good [morning/afternoon/evening], my name is Emma and I [am/come] from France."
+        },
+        {
+          "id": "p1q6",
+          "type": "matching",
+          "points": 2,
+          "enonce_en": "Match the greeting to the correct time of day.",
+          "enonce_fr": "Associe chaque salutation au bon moment de la journée.",
+          "pairs": [
+            {
+              "left": "Good morning",
+              "right_en": "6am – 12pm",
+              "right_fr": "6h – 12h"
+            },
+            {
+              "left": "Good afternoon",
+              "right_en": "12pm – 6pm",
+              "right_fr": "12h – 18h"
+            },
+            {
+              "left": "Good evening",
+              "right_en": "6pm – midnight",
+              "right_fr": "18h – minuit"
+            },
+            {
+              "left": "Good night",
+              "right_en": "Before sleeping",
+              "right_fr": "Avant de dormir"
+            }
+          ],
+          "correction_en": "Morning = early hours, Afternoon = midday onwards, Evening = after 6pm, Night = before sleeping.",
+          "correction_fr": "Morning = matin, Afternoon = après-midi, Evening = soirée, Night = avant de dormir."
+        },
+        {
+          "id": "p1q7",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Which sentences are CORRECT? (Select all that apply)",
+          "enonce_fr": "Quelles phrases sont CORRECTES ? (Sélectionne tout ce qui s'applique)",
+          "options": [
+            {
+              "id": "a",
+              "en": "She is a teacher.",
+              "fr": "Elle est professeure."
+            },
+            {
+              "id": "b",
+              "en": "He have a dog.",
+              "fr": "Il a un chien."
+            },
+            {
+              "id": "c",
+              "en": "They are from Spain.",
+              "fr": "Ils viennent d'Espagne."
+            },
+            {
+              "id": "d",
+              "en": "I likes pizza.",
+              "fr": "J'aimes la pizza."
+            },
+            {
+              "id": "e",
+              "en": "We live in Paris.",
+              "fr": "Nous vivons à Paris."
+            }
+          ],
+          "correct": [
+            "a",
+            "c",
+            "e"
+          ],
+          "correction_en": "A, C, E are correct. B: 'He HAS a dog' (not have). D: 'I LIKE pizza' (no -s with I).",
+          "correction_fr": "A, C, E sont correctes. B : 'He HAS a dog' (pas have). D : 'I LIKE pizza' (pas de -s avec I)."
+        },
+        {
+          "id": "p1q8",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Put the words in the correct order to make a sentence.",
+          "enonce_fr": "Remets les mots dans le bon ordre pour former une phrase.",
+          "words": [
+            "is",
+            "My",
+            "Emma",
+            "name",
+            "years",
+            "old",
+            "and",
+            "I",
+            "am",
+            "25"
+          ],
+          "correct_order": [
+            "My",
+            "name",
+            "is",
+            "Emma",
+            "and",
+            "I",
+            "am",
+            "25",
+            "years",
+            "old"
+          ],
+          "correction_en": "My name is Emma and I am 25 years old.",
+          "correction_fr": "My name is Emma and I am 25 years old."
+        },
+        {
+          "id": "p1q9",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "What day comes after Monday?",
+          "enonce_fr": "Quel jour vient après lundi ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "Sunday",
+              "fr": "Dimanche"
+            },
+            {
+              "id": "b",
+              "en": "Wednesday",
+              "fr": "Mercredi"
+            },
+            {
+              "id": "c",
+              "en": "Tuesday",
+              "fr": "Mardi"
+            },
+            {
+              "id": "d",
+              "en": "Friday",
+              "fr": "Vendredi"
+            }
+          ],
+          "correct": "c",
+          "correction_en": "Days: Monday → TUESDAY → Wednesday → Thursday → Friday → Saturday → Sunday.",
+          "correction_fr": "Jours : Monday (lundi) → TUESDAY (mardi) → Wednesday → Thursday → Friday → Saturday → Sunday."
+        },
+        {
+          "id": "p1q10",
+          "type": "textarea_short",
+          "points": 2,
+          "enonce_en": "Describe your ideal weekend in 3-5 sentences.",
+          "enonce_fr": "Décris ton week-end idéal en 3-5 phrases.",
+          "placeholder_en": "On my ideal weekend, I...",
+          "placeholder_fr": "Lors de mon week-end idéal, je...",
+          "min_words": 15,
+          "correction_en": "We look for: simple present tense, vocabulary (activities, places), variety of sentences.",
+          "correction_fr": "On observe : présent simple, vocabulaire (activités, lieux), variété des phrases."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "num": 2,
+      "titre": "General English",
+      "sous_titre": "Grammar, Vocabulary & Reading",
+      "couleur": "#2563eb",
+      "niveau": "A2",
+      "icone": "book-open",
+      "intro": "This section tests your general English knowledge. Read carefully! / Cette section teste tes connaissances générales. Lis attentivement !",
+      "questions": [
+        {
+          "id": "p2q1",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "She ___ to work every day by bus.",
+          "enonce_fr": "Elle ___ au travail en bus tous les jours.",
+          "options": [
+            {
+              "id": "a",
+              "en": "go",
+              "fr": "va"
+            },
+            {
+              "id": "b",
+              "en": "goes",
+              "fr": "va"
+            },
+            {
+              "id": "c",
+              "en": "going",
+              "fr": "va"
+            },
+            {
+              "id": "d",
+              "en": "goed",
+              "fr": "va"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "He/She/It + simple present = add -S. She GOES.",
+          "correction_fr": "He/She/It + présent simple = on ajoute -S. She GOES."
+        },
+        {
+          "id": "p2q2",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "The past tense of 'buy' is 'buyed'.",
+          "enonce_fr": "Le passé de 'buy' est 'buyed'.",
+          "correct": "false",
+          "correction_en": "FALSE! 'Buy' is irregular: buy → BOUGHT. Other examples: go→went, take→took, see→saw.",
+          "correction_fr": "FAUX ! 'Buy' est irrégulier : buy → BOUGHT. Autres : go→went, take→took, see→saw."
+        },
+        {
+          "id": "p2q3",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Complete: 'I arrive ___ work ___ 9 o'clock ___ Monday.'",
+          "enonce_fr": "Complète : 'I arrive ___ work ___ 9 o'clock ___ Monday.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "at"
+              ],
+              "placeholder": "at/in/on"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "at"
+              ],
+              "placeholder": "at/in/on"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "on"
+              ],
+              "placeholder": "at/in/on"
+            }
+          ],
+          "correction_en": "AT work, AT 9 o'clock (specific time), ON Monday (specific day). Rule: AT=time/place, ON=day, IN=month/year.",
+          "correction_fr": "AT work, AT 9 o'clock (heure précise), ON Monday (jour précis). Règle : AT=heure/lieu, ON=jour, IN=mois/année."
+        },
+        {
+          "id": "p2q4",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Arrange from most formal to least formal:",
+          "enonce_fr": "Classe du plus formel au moins formel :",
+          "words": [
+            "Hey!",
+            "Dear Sir/Madam,",
+            "Hi there,",
+            "Good morning,"
+          ],
+          "correct_order": [
+            "Dear Sir/Madam,",
+            "Good morning,",
+            "Hi there,",
+            "Hey!"
+          ],
+          "correction_en": "Most formal → least: Dear Sir/Madam (letters) → Good morning (professional) → Hi there (casual) → Hey! (very informal).",
+          "correction_fr": "Plus formel → moins formel : Dear Sir/Madam (courriers) → Good morning (professionnel) → Hi there (familier) → Hey! (très informel)."
+        },
+        {
+          "id": "p2q5",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Which sentences use Present Continuous CORRECTLY?",
+          "enonce_fr": "Quelles phrases utilisent le Present Continuous CORRECTEMENT ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "I am studying English right now.",
+              "fr": "J'étudie l'anglais en ce moment."
+            },
+            {
+              "id": "b",
+              "en": "She is usually going to the gym.",
+              "fr": "Elle va habituellement à la salle."
+            },
+            {
+              "id": "c",
+              "en": "They are watching a movie tonight.",
+              "fr": "Ils regardent un film ce soir."
+            },
+            {
+              "id": "d",
+              "en": "We are always eating breakfast.",
+              "fr": "Nous mangeons toujours le petit-déjeuner."
+            }
+          ],
+          "correct": [
+            "a",
+            "c"
+          ],
+          "correction_en": "A and C are correct. 'Usually' and 'always' (frequency adverbs) go with Simple Present, not Continuous.",
+          "correction_fr": "A et C sont correctes. 'Usually' et 'always' (adverbes de fréquence) vont avec le Present Simple, pas le Continuous."
+        },
+        {
+          "id": "p2q6",
+          "type": "matching",
+          "points": 2,
+          "enonce_en": "Match the word with its opposite (antonym).",
+          "enonce_fr": "Associe le mot à son contraire (antonyme).",
+          "pairs": [
+            {
+              "left": "Hot",
+              "right_en": "Cold",
+              "right_fr": "Froid"
+            },
+            {
+              "left": "Fast",
+              "right_en": "Slow",
+              "right_fr": "Lent"
+            },
+            {
+              "left": "Open",
+              "right_en": "Closed",
+              "right_fr": "Fermé"
+            },
+            {
+              "left": "Early",
+              "right_en": "Late",
+              "right_fr": "Tard"
+            },
+            {
+              "left": "Cheap",
+              "right_en": "Expensive",
+              "right_fr": "Cher"
+            }
+          ],
+          "correction_en": "Hot↔Cold, Fast↔Slow, Open↔Closed, Early↔Late, Cheap↔Expensive.",
+          "correction_fr": "Hot↔Cold (chaud/froid), Fast↔Slow (rapide/lent), Open↔Closed (ouvert/fermé), Early↔Late (tôt/tard), Cheap↔Expensive."
+        },
+        {
+          "id": "p2q7",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Email opening: '___ Mr Smith, I am ___ to you regarding the meeting ___ Tuesday.'",
+          "enonce_fr": "Ouverture d'email : '___ Mr Smith, I am ___ to you regarding the meeting ___ Tuesday.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "Dear"
+              ],
+              "placeholder": "Dear/Hello/Hi"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "writing"
+              ],
+              "placeholder": "write/writing"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "on"
+              ],
+              "placeholder": "on/at/in"
+            }
+          ],
+          "correction_en": "Dear Mr Smith, I am WRITING to you regarding the meeting ON Tuesday.",
+          "correction_fr": "Dear Mr Smith, I am WRITING to you regarding the meeting ON Tuesday. ('Dear' = formule standard, 'writing' = gérondif, 'on' = jour)"
+        },
+        {
+          "id": "p2q8",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "Which sentence is grammatically CORRECT?",
+          "enonce_fr": "Quelle phrase est grammaticalement CORRECTE ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "There is many people in the room.",
+              "fr": "Il y a beaucoup de personnes."
+            },
+            {
+              "id": "b",
+              "en": "There are many people in the room.",
+              "fr": "Il y a beaucoup de personnes."
+            },
+            {
+              "id": "c",
+              "en": "There have many people in the room.",
+              "fr": "Il y a beaucoup de personnes."
+            },
+            {
+              "id": "d",
+              "en": "There were many people in the room now.",
+              "fr": "Il y avait beaucoup de personnes maintenant."
+            }
+          ],
+          "correct": "b",
+          "correction_en": "'There ARE' with plural nouns (people = plural). 'There IS' = singular (There is a person).",
+          "correction_fr": "'There ARE' avec les noms pluriels (people = pluriel). 'There IS' = singulier (There is a person)."
+        },
+        {
+          "id": "p2q9",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Build a question — arrange these words:",
+          "enonce_fr": "Construis une question — réarrange ces mots :",
+          "words": [
+            "you",
+            "have",
+            "Where",
+            "working",
+            "been"
+          ],
+          "correct_order": [
+            "Where",
+            "have",
+            "you",
+            "been",
+            "working"
+          ],
+          "correction_en": "Where have you been working? (Q-word + have/has + subject + past participle = Present Perfect question)",
+          "correction_fr": "Where have you been working? (Mot Q + have/has + sujet + participe passé = question au Present Perfect)"
+        },
+        {
+          "id": "p2q10",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "'I didn't went to the party' is correct English.",
+          "enonce_fr": "'I didn't went to the party' est un anglais correct.",
+          "correct": "false",
+          "correction_en": "FALSE! After 'didn't', use base form: 'I didn't GO'. The auxiliary 'did' already carries the past.",
+          "correction_fr": "FAUX ! Après 'didn't', on utilise la base verbale : 'I didn't GO'. L'auxiliaire 'did' porte déjà le passé."
+        },
+        {
+          "id": "p2q11",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "You ___ wear a seatbelt in a car. It's the law.",
+          "enonce_fr": "You ___ porter une ceinture de sécurité en voiture. C'est la loi.",
+          "options": [
+            {
+              "id": "a",
+              "en": "should",
+              "fr": "devrait"
+            },
+            {
+              "id": "b",
+              "en": "must",
+              "fr": "doit"
+            },
+            {
+              "id": "c",
+              "en": "might",
+              "fr": "pourrait"
+            },
+            {
+              "id": "d",
+              "en": "could",
+              "fr": "pourrait"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "MUST = legal/strong obligation. SHOULD = advice. MIGHT/COULD = possibility.",
+          "correction_fr": "MUST = obligation légale/forte. SHOULD = conseil. MIGHT/COULD = possibilité."
+        },
+        {
+          "id": "p2q12",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "If I ___ (have) more time, I ___ (travel) the world.",
+          "enonce_fr": "If I ___ (have) more time, I ___ (travel) the world.",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "had"
+              ],
+              "placeholder": "have/had"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "would travel"
+              ],
+              "placeholder": "will/would travel"
+            }
+          ],
+          "correction_en": "Conditional 2: If + PAST SIMPLE + would + base verb. 'If I HAD time, I WOULD TRAVEL.' = imaginary/hypothetical.",
+          "correction_fr": "Conditionnel 2 : If + PRÉTÉRIT + would + base verbale. 'If I HAD time, I WOULD TRAVEL.' = hypothétique/imaginaire."
+        },
+        {
+          "id": "p2q13",
+          "type": "matching",
+          "points": 2,
+          "enonce_en": "Match the phrasal verb to its meaning.",
+          "enonce_fr": "Associe le verbe à particule à son sens.",
+          "pairs": [
+            {
+              "left": "Call off",
+              "right_en": "Cancel",
+              "right_fr": "Annuler"
+            },
+            {
+              "left": "Put off",
+              "right_en": "Postpone",
+              "right_fr": "Reporter"
+            },
+            {
+              "left": "Turn down",
+              "right_en": "Refuse",
+              "right_fr": "Refuser"
+            },
+            {
+              "left": "Look into",
+              "right_en": "Investigate",
+              "right_fr": "Enquêter sur"
+            },
+            {
+              "left": "Follow up",
+              "right_en": "Continue / Check",
+              "right_fr": "Donner suite"
+            }
+          ],
+          "correction_en": "Business phrasal verbs: call off = cancel, put off = postpone, turn down = refuse, look into = investigate, follow up = give further attention.",
+          "correction_fr": "Verbes à particules business : call off = annuler, put off = reporter, turn down = refuser, look into = enquêter, follow up = donner suite."
+        },
+        {
+          "id": "p2q14",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Which sentences express FUTURE plans? (Multiple correct)",
+          "enonce_fr": "Quelles phrases expriment des projets FUTURS ? (Plusieurs bonnes réponses)",
+          "options": [
+            {
+              "id": "a",
+              "en": "I am going to visit London next month.",
+              "fr": "Je vais visiter Londres le mois prochain."
+            },
+            {
+              "id": "b",
+              "en": "I visited London yesterday.",
+              "fr": "J'ai visité Londres hier."
+            },
+            {
+              "id": "c",
+              "en": "I will call you tomorrow.",
+              "fr": "Je t'appellerai demain."
+            },
+            {
+              "id": "d",
+              "en": "I am meeting the client on Friday.",
+              "fr": "Je rencontre le client vendredi."
+            },
+            {
+              "id": "e",
+              "en": "She went to Paris last year.",
+              "fr": "Elle est allée à Paris l'année dernière."
+            }
+          ],
+          "correct": [
+            "a",
+            "c",
+            "d"
+          ],
+          "correction_en": "A (going to = planned), C (will = spontaneous/prediction), D (Present Continuous = arranged). B and E are past.",
+          "correction_fr": "A (going to = planifié), C (will = spontané/prédiction), D (Present Continuous = arrangé). B et E sont au passé."
+        },
+        {
+          "id": "p2q15",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "'ASAP' means:",
+          "enonce_fr": "'ASAP' signifie :",
+          "options": [
+            {
+              "id": "a",
+              "en": "As Soon As Possible",
+              "fr": "Dès que possible"
+            },
+            {
+              "id": "b",
+              "en": "As Simple As Possible",
+              "fr": "Aussi simple que possible"
+            },
+            {
+              "id": "c",
+              "en": "Always Send All Papers",
+              "fr": "Toujours envoyer tous les documents"
+            },
+            {
+              "id": "d",
+              "en": "A Standard Action Plan",
+              "fr": "Un plan d'action standard"
+            }
+          ],
+          "correct": "a",
+          "correction_en": "ASAP = As Soon As Possible. Very common in professional emails: 'Please reply ASAP.'",
+          "correction_fr": "ASAP = As Soon As Possible (Dès que possible). Très courant en emails pro : 'Please reply ASAP.'"
+        },
+        {
+          "id": "p2q16",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Complete the passive: 'The report ___ (write) by the manager last week.'",
+          "enonce_fr": "Complète le passif : 'The report ___ (write) by the manager last week.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "was written"
+              ],
+              "placeholder": "was/were + past participle"
+            }
+          ],
+          "correction_en": "Passive past: was/were + past participle. 'The report WAS WRITTEN.' (write → written = irregular verb)",
+          "correction_fr": "Passif passé : was/were + participe passé. 'The report WAS WRITTEN.' (write → written = verbe irrégulier)"
+        },
+        {
+          "id": "p2q17",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "The comparative of 'good' is 'more good'.",
+          "enonce_fr": "Le comparatif de 'good' est 'more good'.",
+          "correct": "false",
+          "correction_en": "FALSE! 'Good' is irregular: good → BETTER → best. Similarly: bad→worse→worst.",
+          "correction_fr": "FAUX ! 'Good' est irrégulier : good → BETTER → best. De même : bad→worse→worst."
+        },
+        {
+          "id": "p2q18",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Order these sentences to make a coherent paragraph.",
+          "enonce_fr": "Classe ces phrases pour former un paragraphe cohérent.",
+          "words": [
+            "Finally, she sent the report to her manager.",
+            "First, she collected all the data.",
+            "Sarah had a busy day at work.",
+            "Then, she analysed the results."
+          ],
+          "correct_order": [
+            "Sarah had a busy day at work.",
+            "First, she collected all the data.",
+            "Then, she analysed the results.",
+            "Finally, she sent the report to her manager."
+          ],
+          "correction_en": "Context → First step → Then → Finally. Discourse markers (First, Then, Finally) signal order.",
+          "correction_fr": "Contexte → Première étape → Ensuite → Enfin. Les marqueurs (First, Then, Finally) indiquent l'ordre."
+        },
+        {
+          "id": "p2q19",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "The meeting was ___ because the manager was ill.",
+          "enonce_fr": "La réunion a été ___ parce que le manager était malade.",
+          "options": [
+            {
+              "id": "a",
+              "en": "cancelled",
+              "fr": "annulée"
+            },
+            {
+              "id": "b",
+              "en": "postponed",
+              "fr": "reportée"
+            },
+            {
+              "id": "c",
+              "en": "delayed",
+              "fr": "retardée"
+            },
+            {
+              "id": "d",
+              "en": "All are possible",
+              "fr": "Toutes sont possibles"
+            }
+          ],
+          "correct": "d",
+          "correction_en": "All possible: CANCELLED (won't happen), POSTPONED (rescheduled), DELAYED (late start). Context matters!",
+          "correction_fr": "Toutes possibles : CANCELLED (n'aura pas lieu), POSTPONED (reportée), DELAYED (commence en retard). Le contexte compte !"
+        },
+        {
+          "id": "p2q20",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Email closing: 'Please do not ___ to contact me if you have any ___. I look ___ to hearing from you.'",
+          "enonce_fr": "Clôture d'email : 'Please do not ___ to contact me if you have any ___. I look ___ to hearing from you.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "hesitate"
+              ],
+              "placeholder": "hesitate/wait"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "questions",
+                "queries",
+                "concerns"
+              ],
+              "placeholder": "questions/queries"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "forward"
+              ],
+              "placeholder": "forward/ahead"
+            }
+          ],
+          "correction_en": "'Please do not HESITATE... any QUESTIONS... I look FORWARD to hearing from you.' — Standard professional email closing.",
+          "correction_fr": "'Please do not HESITATE... any QUESTIONS... I look FORWARD to hearing from you.' — Clôture d'email professionnel standard."
+        },
+        {
+          "id": "p2q21",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "Which word does NOT belong? Quick / Fast / Rapid / Slow",
+          "enonce_fr": "Quel mot n'appartient PAS au groupe ? Quick / Fast / Rapid / Slow",
+          "options": [
+            {
+              "id": "a",
+              "en": "Quick",
+              "fr": "Rapide"
+            },
+            {
+              "id": "b",
+              "en": "Fast",
+              "fr": "Rapide"
+            },
+            {
+              "id": "c",
+              "en": "Rapid",
+              "fr": "Rapide"
+            },
+            {
+              "id": "d",
+              "en": "Slow",
+              "fr": "Lent"
+            }
+          ],
+          "correct": "d",
+          "correction_en": "SLOW is the odd one out — it is the opposite. Quick, Fast and Rapid are synonyms.",
+          "correction_fr": "SLOW est l'intrus — c'est le contraire. Quick, Fast et Rapid sont des synonymes."
+        },
+        {
+          "id": "p2q22",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "'Although' and 'However' work the same way in a sentence.",
+          "enonce_fr": "'Although' et 'However' fonctionnent de la même façon dans une phrase.",
+          "correct": "false",
+          "correction_en": "FALSE! ALTHOUGH introduces a clause (Although it was late, he worked). HOWEVER is a transition adverb (It was late. However, he worked). Different positions!",
+          "correction_fr": "FAUX ! ALTHOUGH introduit une subordonnée (Although it was late, he worked). HOWEVER est un adverbe de transition (It was late. However, he worked). Positions différentes !"
+        },
+        {
+          "id": "p2q23",
+          "type": "matching",
+          "points": 2,
+          "enonce_en": "Match the tense to its time expression.",
+          "enonce_fr": "Associe le temps à son marqueur temporel.",
+          "pairs": [
+            {
+              "left": "Present Perfect",
+              "right_en": "already / yet / since",
+              "right_fr": "already / yet / since"
+            },
+            {
+              "left": "Past Simple",
+              "right_en": "yesterday / last year / ago",
+              "right_fr": "yesterday / last year / ago"
+            },
+            {
+              "left": "Present Continuous",
+              "right_en": "right now / at the moment",
+              "right_fr": "right now / at the moment"
+            },
+            {
+              "left": "Future Simple",
+              "right_en": "tomorrow / next week",
+              "right_fr": "tomorrow / next week"
+            }
+          ],
+          "correction_en": "Time markers: already/yet → Present Perfect; yesterday/ago → Past Simple; right now → Continuous; tomorrow → Future.",
+          "correction_fr": "Marqueurs : already/yet → Present Perfect ; yesterday/ago → Past Simple ; right now → Continu ; tomorrow → Futur."
+        },
+        {
+          "id": "p2q24",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "Most professional way to disagree in a meeting:",
+          "enonce_fr": "Façon la plus professionnelle d'être en désaccord en réunion :",
+          "options": [
+            {
+              "id": "a",
+              "en": "That's completely wrong!",
+              "fr": "C'est complètement faux !"
+            },
+            {
+              "id": "b",
+              "en": "I see your point, however I think we should consider...",
+              "fr": "Je vois votre point, cependant je pense qu'on devrait considérer..."
+            },
+            {
+              "id": "c",
+              "en": "No, you're wrong.",
+              "fr": "Non, tu as tort."
+            },
+            {
+              "id": "d",
+              "en": "Whatever.",
+              "fr": "N'importe quoi."
+            }
+          ],
+          "correct": "b",
+          "correction_en": "B: acknowledge the other view, then introduce yours with 'however'. Key diplomatic skill in professional English.",
+          "correction_fr": "B : reconnaître l'autre point de vue, puis introduire le sien avec 'however'. Compétence diplomatique clé en anglais professionnel."
+        },
+        {
+          "id": "p2q25",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "'I ___ (not/see) this film yet. Have you ___ (watch) it?'",
+          "enonce_fr": "'I ___ (not/see) this film yet. Have you ___ (watch) it?'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "haven't seen",
+                "have not seen"
+              ],
+              "placeholder": "haven't seen"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "watched",
+                "seen"
+              ],
+              "placeholder": "watched/seen"
+            }
+          ],
+          "correction_en": "I HAVEN'T SEEN this film yet. Have you WATCHED/SEEN it? — Present Perfect with 'yet' for negatives/questions about completed actions.",
+          "correction_fr": "I HAVEN'T SEEN this film yet. Have you WATCHED/SEEN it? — Present Perfect avec 'yet' pour négations/questions sur actions jusqu'à maintenant."
+        },
+        {
+          "id": "p2q26",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Which expressions give advice? (Multiple correct)",
+          "enonce_fr": "Quelles expressions donnent un conseil ? (Plusieurs réponses correctes)",
+          "options": [
+            {
+              "id": "a",
+              "en": "You should see a doctor.",
+              "fr": "Tu devrais voir un médecin."
+            },
+            {
+              "id": "b",
+              "en": "I went to the doctor.",
+              "fr": "Je suis allé chez le médecin."
+            },
+            {
+              "id": "c",
+              "en": "If I were you, I'd apply for that job.",
+              "fr": "À ta place, je postulerais à ce poste."
+            },
+            {
+              "id": "d",
+              "en": "Why don't you try a different approach?",
+              "fr": "Pourquoi n'essaies-tu pas une approche différente ?"
+            },
+            {
+              "id": "e",
+              "en": "I must finish the report today.",
+              "fr": "Je dois finir le rapport aujourd'hui."
+            }
+          ],
+          "correct": [
+            "a",
+            "c",
+            "d"
+          ],
+          "correction_en": "A (should), C (If I were you = conditional advice), D (Why don't you = suggestion). B = past statement; E = personal obligation.",
+          "correction_fr": "A (should), C (If I were you = conseil conditionnel), D (Why don't you = suggestion). B = déclaration passé ; E = obligation personnelle."
+        },
+        {
+          "id": "p2q27",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Order the parts of a professional email:",
+          "enonce_fr": "Classe les parties d'un email professionnel :",
+          "words": [
+            "Sign off (Regards,)",
+            "Subject line",
+            "Closing sentence",
+            "Greeting (Dear...)",
+            "Main message body"
+          ],
+          "correct_order": [
+            "Subject line",
+            "Greeting (Dear...)",
+            "Main message body",
+            "Closing sentence",
+            "Sign off (Regards,)"
+          ],
+          "correction_en": "Email structure: Subject → Greeting → Body → Closing → Sign off.",
+          "correction_fr": "Structure email : Objet → Salutation → Corps → Clôture → Signature."
+        },
+        {
+          "id": "p2q28",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "In British English, 'colour' is correct (not 'color').",
+          "enonce_fr": "En anglais britannique, 'colour' est correct (pas 'color').",
+          "correct": "true",
+          "correction_en": "TRUE! British: colour, favourite, centre, organise. American: color, favorite, center, organize.",
+          "correction_fr": "VRAI ! Britannique : colour, favourite, centre, organise. Américain : color, favorite, center, organize."
+        },
+        {
+          "id": "p2q29",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "'I have been working here ___ five years.'",
+          "enonce_fr": "'I have been working here ___ five years.'",
+          "options": [
+            {
+              "id": "a",
+              "en": "since",
+              "fr": "depuis"
+            },
+            {
+              "id": "b",
+              "en": "for",
+              "fr": "pendant"
+            },
+            {
+              "id": "c",
+              "en": "during",
+              "fr": "pendant"
+            },
+            {
+              "id": "d",
+              "en": "ago",
+              "fr": "il y a"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "FOR + duration (five years, two months). SINCE + starting point (since 2019, since Monday).",
+          "correction_fr": "FOR + durée (five years, two months). SINCE + point de départ (since 2019, since Monday)."
+        },
+        {
+          "id": "p2q30",
+          "type": "textarea_short",
+          "points": 3,
+          "enonce_en": "Write 4-6 sentences about a challenge you faced at work/school and how you solved it.",
+          "enonce_fr": "Écris 4-6 phrases sur un défi au travail/école et comment tu l'as résolu.",
+          "placeholder_en": "A challenge I faced was...",
+          "placeholder_fr": "Un défi que j'ai rencontré était...",
+          "min_words": 35,
+          "correction_en": "We evaluate: past tenses, problem-solution structure, linking words (However, Therefore), vocabulary range.",
+          "correction_fr": "On évalue : temps du passé, structure problème-solution, mots de liaison (However, Therefore), richesse du vocabulaire."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "num": 3,
+      "titre": "For Schools",
+      "sous_titre": "Academic & Institutional English",
+      "couleur": "#7c3aed",
+      "niveau": "B1",
+      "icone": "graduation-cap",
+      "intro": "This section focuses on academic English and formal communication. / Cette section porte sur l'anglais académique et la communication formelle.",
+      "questions": [
+        {
+          "id": "p3q1",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "In an academic essay, which phrase introduces a counter-argument?",
+          "enonce_fr": "Dans un essai académique, quelle expression introduit un contre-argument ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "Furthermore,",
+              "fr": "De plus,"
+            },
+            {
+              "id": "b",
+              "en": "In conclusion,",
+              "fr": "En conclusion,"
+            },
+            {
+              "id": "c",
+              "en": "On the other hand,",
+              "fr": "D'un autre côté,"
+            },
+            {
+              "id": "d",
+              "en": "As a result,",
+              "fr": "Par conséquent,"
+            }
+          ],
+          "correct": "c",
+          "correction_en": "'On the other hand' introduces a contrasting viewpoint. Furthermore adds; As a result = consequence; In conclusion closes.",
+          "correction_fr": "'On the other hand' introduit un point de vue contrastant. Furthermore ajoute ; As a result = conséquence ; In conclusion conclut."
+        },
+        {
+          "id": "p3q2",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Academic email: '___ Professor Johnson, I am ___ in your research. Would it be ___ to schedule a meeting?'",
+          "enonce_fr": "Email académique : '___ Professor Johnson, I am ___ in your research. Would it be ___ to schedule a meeting?'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "Dear"
+              ],
+              "placeholder": "Dear/Hello"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "interested"
+              ],
+              "placeholder": "interested/involved"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "possible",
+                "convenient"
+              ],
+              "placeholder": "possible/convenient"
+            }
+          ],
+          "correction_en": "Dear Professor Johnson, I am INTERESTED in your research. Would it be POSSIBLE/CONVENIENT to schedule a meeting?",
+          "correction_fr": "Dear Professor Johnson, I am INTERESTED in your research. Would it be POSSIBLE/CONVENIENT to schedule a meeting?"
+        },
+        {
+          "id": "p3q3",
+          "type": "matching",
+          "points": 3,
+          "enonce_en": "Match the academic word with its definition.",
+          "enonce_fr": "Associe le mot académique à sa définition.",
+          "pairs": [
+            {
+              "left": "Hypothesis",
+              "right_en": "A proposed explanation to be tested",
+              "right_fr": "Une explication proposée à tester"
+            },
+            {
+              "left": "Methodology",
+              "right_en": "The methods used in research",
+              "right_fr": "Les méthodes utilisées dans la recherche"
+            },
+            {
+              "left": "Bibliography",
+              "right_en": "List of sources consulted",
+              "right_fr": "Liste des sources consultées"
+            },
+            {
+              "left": "Abstract",
+              "right_en": "Brief summary of a paper",
+              "right_fr": "Résumé succinct d'un article"
+            }
+          ],
+          "correction_en": "Hypothesis = theory to test, Methodology = how you did it, Bibliography = sources, Abstract = summary at the start.",
+          "correction_fr": "Hypothesis = théorie à tester, Methodology = comment tu as fait, Bibliography = sources, Abstract = résumé en début d'article."
+        },
+        {
+          "id": "p3q4",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "In a formal report, contractions like 'don't' and 'can't' are acceptable.",
+          "enonce_fr": "Dans un rapport formel, les contractions comme 'don't' et 'can't' sont acceptables.",
+          "correct": "false",
+          "correction_en": "FALSE! Formal academic writing uses full forms: 'do not', 'cannot'. Contractions = informal/spoken English only.",
+          "correction_fr": "FAUX ! L'écriture académique formelle utilise les formes complètes : 'do not', 'cannot'. Contractions = anglais informel/oral uniquement."
+        },
+        {
+          "id": "p3q5",
+          "type": "drag_drop",
+          "points": 3,
+          "enonce_en": "Order the sections of a research paper:",
+          "enonce_fr": "Classe les sections d'un article de recherche :",
+          "words": [
+            "Discussion",
+            "Results",
+            "Conclusion",
+            "Introduction",
+            "Abstract",
+            "Methodology"
+          ],
+          "correct_order": [
+            "Abstract",
+            "Introduction",
+            "Methodology",
+            "Results",
+            "Discussion",
+            "Conclusion"
+          ],
+          "correction_en": "Standard research paper: Abstract → Introduction → Methodology → Results → Discussion → Conclusion.",
+          "correction_fr": "Article de recherche standard : Abstract → Introduction → Methodology → Results → Discussion → Conclusion."
+        },
+        {
+          "id": "p3q6",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "Most appropriate subject line for a formal email to a school?",
+          "enonce_fr": "Objet le plus approprié pour un email formel à une école ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "Hey!! About my enrollment",
+              "fr": "Coucou !! Au sujet de mon inscription"
+            },
+            {
+              "id": "b",
+              "en": "Request for Information Regarding Enrollment Procedures",
+              "fr": "Demande d'informations concernant les procédures d'inscription"
+            },
+            {
+              "id": "c",
+              "en": "URGENT please read immediately",
+              "fr": "URGENT lire immédiatement"
+            },
+            {
+              "id": "d",
+              "en": "question",
+              "fr": "question"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "B is professional: clear, specific, appropriate capitalisation, no exclamations.",
+          "correction_fr": "B est professionnel : clair, précis, majuscules appropriées, pas de points d'exclamation."
+        },
+        {
+          "id": "p3q7",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Which phrases show cause and effect? (Multiple correct)",
+          "enonce_fr": "Quelles expressions montrent cause et effet ? (Plusieurs réponses correctes)",
+          "options": [
+            {
+              "id": "a",
+              "en": "As a result of the research,",
+              "fr": "Suite aux recherches,"
+            },
+            {
+              "id": "b",
+              "en": "Meanwhile,",
+              "fr": "Entre-temps,"
+            },
+            {
+              "id": "c",
+              "en": "Due to budget constraints,",
+              "fr": "En raison de contraintes budgétaires,"
+            },
+            {
+              "id": "d",
+              "en": "Consequently,",
+              "fr": "Par conséquent,"
+            },
+            {
+              "id": "e",
+              "en": "In contrast,",
+              "fr": "En revanche,"
+            }
+          ],
+          "correct": [
+            "a",
+            "c",
+            "d"
+          ],
+          "correction_en": "Cause/effect: 'As a result of', 'Due to', 'Consequently'. Meanwhile = time contrast; In contrast = comparison.",
+          "correction_fr": "Cause/effet : 'As a result of', 'Due to', 'Consequently'. Meanwhile = contraste temporel ; In contrast = comparaison."
+        },
+        {
+          "id": "p3q8",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Formal request: 'I would be ___ if you could send the form. I would like to ___ whether the deadline has been extended.'",
+          "enonce_fr": "Demande formelle : 'I would be ___ if you could send the form. I would like to ___ whether the deadline has been extended.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "grateful",
+                "appreciative"
+              ],
+              "placeholder": "grateful/appreciative"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "enquire",
+                "know",
+                "ask",
+                "confirm"
+              ],
+              "placeholder": "enquire/know"
+            }
+          ],
+          "correction_en": "'I would be GRATEFUL if...' and 'I would like to ENQUIRE whether...' — classic formal British English request structures.",
+          "correction_fr": "'I would be GRATEFUL if...' et 'I would like to ENQUIRE whether...' — structures classiques de demande formelle en anglais britannique."
+        },
+        {
+          "id": "p3q9",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "'I think' and 'I believe' are ideal phrases for academic writing.",
+          "enonce_fr": "'I think' et 'I believe' sont des expressions idéales pour l'écriture académique.",
+          "correct": "false",
+          "correction_en": "FALSE! Academic writing avoids personal pronouns. Use: 'It can be argued that...', 'Research suggests...', 'Evidence indicates...'",
+          "correction_fr": "FAUX ! L'écriture académique évite les pronoms personnels. On utilise : 'It can be argued that...', 'Research suggests...'"
+        },
+        {
+          "id": "p3q10",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "A 'synopsis' is:",
+          "enonce_fr": "Un 'synopsis' est :",
+          "options": [
+            {
+              "id": "a",
+              "en": "A list of references",
+              "fr": "Une liste de références"
+            },
+            {
+              "id": "b",
+              "en": "A brief summary of a longer work",
+              "fr": "Un résumé bref d'une œuvre plus longue"
+            },
+            {
+              "id": "c",
+              "en": "The main body of an essay",
+              "fr": "Le corps principal d'un essai"
+            },
+            {
+              "id": "d",
+              "en": "A type of footnote",
+              "fr": "Un type de note de bas de page"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "A SYNOPSIS = brief overview/summary of a longer text (book, report, film). Similar to 'abstract' in academic papers.",
+          "correction_fr": "Un SYNOPSIS = aperçu/résumé bref d'un texte plus long (livre, rapport, film). Similaire à 'abstract' dans les articles académiques."
+        },
+        {
+          "id": "p3q11",
+          "type": "matching",
+          "points": 2,
+          "enonce_en": "Match the punctuation to its use in formal writing.",
+          "enonce_fr": "Associe le signe de ponctuation à son utilisation en écriture formelle.",
+          "pairs": [
+            {
+              "left": "Semicolon (;)",
+              "right_en": "Connect two independent related clauses",
+              "right_fr": "Relier deux propositions indépendantes liées"
+            },
+            {
+              "left": "Colon (:)",
+              "right_en": "Introduce a list or explanation",
+              "right_fr": "Introduire une liste ou une explication"
+            },
+            {
+              "left": "Em dash (—)",
+              "right_en": "Add emphasis or an aside",
+              "right_fr": "Ajouter une emphase ou une parenthèse"
+            },
+            {
+              "left": "Ellipsis (...)",
+              "right_en": "Show omission or trailing thought",
+              "right_fr": "Indiquer une omission ou une pensée inachevée"
+            }
+          ],
+          "correction_en": "Semicolons link ideas; colons introduce lists; em dashes emphasise — like this; ellipses suggest omission...",
+          "correction_fr": "Les points-virgules lient des idées ; les deux-points introduisent des listes ; les tirets soulignent — comme ceci ; les points de suspension suggèrent une omission..."
+        },
+        {
+          "id": "p3q12",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Academic report: 'The findings ___ that further research is ___. It ___ be noted that the sample size was limited.'",
+          "enonce_fr": "Rapport académique : 'The findings ___ that further research is ___. It ___ be noted that the sample size was limited.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "suggest",
+                "indicate",
+                "show"
+              ],
+              "placeholder": "suggest/indicate"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "necessary",
+                "required",
+                "needed"
+              ],
+              "placeholder": "necessary/required"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "should",
+                "must",
+                "can"
+              ],
+              "placeholder": "should/must"
+            }
+          ],
+          "correction_en": "'The findings SUGGEST that further research is NECESSARY. It SHOULD be noted...' — impersonal, cautious academic language.",
+          "correction_fr": "'The findings SUGGEST that further research is NECESSARY. It SHOULD be noted...' — langage académique impersonnel et prudent."
+        },
+        {
+          "id": "p3q13",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Order these discourse markers from introduction to conclusion:",
+          "enonce_fr": "Classe ces marqueurs du début à la conclusion :",
+          "words": [
+            "To conclude,",
+            "Firstly,",
+            "Moreover,",
+            "In addition,",
+            "To begin with,"
+          ],
+          "correct_order": [
+            "To begin with,",
+            "Firstly,",
+            "In addition,",
+            "Moreover,",
+            "To conclude,"
+          ],
+          "correction_en": "Essay flow: To begin with / Firstly → In addition / Moreover → To conclude.",
+          "correction_fr": "Flux d'essai : To begin with / Firstly → In addition / Moreover → To conclude."
+        },
+        {
+          "id": "p3q14",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "'Plagiarism' means:",
+          "enonce_fr": "'Plagiarism' signifie :",
+          "options": [
+            {
+              "id": "a",
+              "en": "Citing too many sources",
+              "fr": "Citer trop de sources"
+            },
+            {
+              "id": "b",
+              "en": "Using someone else's work without attribution",
+              "fr": "Utiliser le travail de quelqu'un sans attribution"
+            },
+            {
+              "id": "c",
+              "en": "Writing in a very formal style",
+              "fr": "Écrire dans un style très formel"
+            },
+            {
+              "id": "d",
+              "en": "Paraphrasing correctly",
+              "fr": "Paraphraser correctement"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "Plagiarism = presenting someone else's ideas/words as your own without credit. A serious academic offence.",
+          "correction_fr": "Le plagiat = présenter les idées/mots de quelqu'un d'autre comme les siens sans attribution. Une faute académique grave."
+        },
+        {
+          "id": "p3q15",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "A 'thesis statement' appears at the end of an introduction to state the essay's main argument.",
+          "enonce_fr": "Un 'thesis statement' apparaît à la fin d'une introduction pour énoncer l'argument principal.",
+          "correct": "true",
+          "correction_en": "TRUE! The thesis statement is typically the LAST sentence of your introduction — it clearly states your main argument.",
+          "correction_fr": "VRAI ! Le thesis statement est généralement la DERNIÈRE phrase de votre introduction — il énonce clairement votre argument principal."
+        },
+        {
+          "id": "p3q16",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Which are correct in-text citations? (Multiple correct)",
+          "enonce_fr": "Quelles sont des citations intégrées correctes ? (Plusieurs réponses correctes)",
+          "options": [
+            {
+              "id": "a",
+              "en": "According to Smith (2020), the results were significant.",
+              "fr": "Selon Smith (2020), les résultats étaient significatifs."
+            },
+            {
+              "id": "b",
+              "en": "The results were significant (Smith, 2020).",
+              "fr": "Les résultats étaient significatifs (Smith, 2020)."
+            },
+            {
+              "id": "c",
+              "en": "Smith said the results were significant.",
+              "fr": "Smith a dit que les résultats étaient significatifs."
+            },
+            {
+              "id": "d",
+              "en": "The results were significant (see page 45).",
+              "fr": "Les résultats étaient significatifs (voir page 45)."
+            }
+          ],
+          "correct": [
+            "a",
+            "b"
+          ],
+          "correction_en": "A and B are standard APA/MLA citations. C lacks the date. D doesn't identify the author.",
+          "correction_fr": "A et B sont des citations APA/MLA standard. C manque la date. D n'identifie pas l'auteur."
+        },
+        {
+          "id": "p3q17",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Motivation letter: 'I am writing to express my ___ for the Master's in Finance. I ___ that my background ___ make me an ideal candidate.'",
+          "enonce_fr": "Lettre de motivation : 'I am writing to express my ___ for the Master's in Finance. I ___ that my background ___ make me an ideal candidate.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "interest",
+                "application",
+                "enthusiasm"
+              ],
+              "placeholder": "interest/enthusiasm"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "believe",
+                "feel",
+                "consider"
+              ],
+              "placeholder": "believe/feel"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "would",
+                "could",
+                "should"
+              ],
+              "placeholder": "would/could"
+            }
+          ],
+          "correction_en": "'I am writing to express my INTEREST... I BELIEVE that my background WOULD make me an ideal candidate.'",
+          "correction_fr": "'I am writing to express my INTEREST... I BELIEVE that my background WOULD make me an ideal candidate.'"
+        },
+        {
+          "id": "p3q18",
+          "type": "matching",
+          "points": 2,
+          "enonce_en": "Match the academic task type to its description.",
+          "enonce_fr": "Associe le type de tâche académique à sa description.",
+          "pairs": [
+            {
+              "left": "Case study",
+              "right_en": "In-depth analysis of a specific example",
+              "right_fr": "Analyse approfondie d'un exemple spécifique"
+            },
+            {
+              "left": "Literature review",
+              "right_en": "Summary of existing research on a topic",
+              "right_fr": "Résumé des recherches existantes sur un sujet"
+            },
+            {
+              "left": "Critical analysis",
+              "right_en": "Evaluate strengths and weaknesses",
+              "right_fr": "Évaluer les forces et les faiblesses"
+            },
+            {
+              "left": "Executive summary",
+              "right_en": "Brief overview for decision-makers",
+              "right_fr": "Aperçu bref pour les décideurs"
+            }
+          ],
+          "correction_en": "Case study = specific example; Literature review = existing knowledge survey; Critical analysis = evaluate; Executive summary = brief for leaders.",
+          "correction_fr": "Case study = exemple spécifique ; Literature review = tour du savoir ; Critical analysis = évaluer ; Executive summary = bref pour les décideurs."
+        },
+        {
+          "id": "p3q19",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "Best way to begin an academic presentation?",
+          "enonce_fr": "Meilleure façon de commencer une présentation académique ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "So... yeah... today I'll talk about stuff.",
+              "fr": "Alors... ouais... aujourd'hui je vais parler de trucs."
+            },
+            {
+              "id": "b",
+              "en": "Good morning everyone. Today I will be presenting my findings on...",
+              "fr": "Bonjour à tous. Aujourd'hui je vais vous présenter mes résultats sur..."
+            },
+            {
+              "id": "c",
+              "en": "I guess you all know what I'm going to talk about.",
+              "fr": "Vous savez sûrement de quoi je vais parler."
+            },
+            {
+              "id": "d",
+              "en": "Right, let's just get this over with.",
+              "fr": "Bon, allons-y pour en finir."
+            }
+          ],
+          "correct": "b",
+          "correction_en": "B is professional and structured: greeting + time reference + clear purpose statement.",
+          "correction_fr": "B est professionnel et structuré : salutation + référence temporelle + énoncé clair du sujet."
+        },
+        {
+          "id": "p3q20",
+          "type": "textarea_short",
+          "points": 4,
+          "enonce_en": "Write 5-7 sentences evaluating advantages AND disadvantages of online learning. Use academic language.",
+          "enonce_fr": "Écris 5-7 phrases évaluant les avantages ET inconvénients de l'apprentissage en ligne. Utilise un langage académique.",
+          "placeholder_en": "Online learning offers several advantages. Firstly...",
+          "placeholder_fr": "L'apprentissage en ligne présente plusieurs avantages. Premièrement...",
+          "min_words": 55,
+          "correction_en": "We evaluate: academic vocabulary, impersonal structures, argument balance, linking words (However, On the other hand), grammar.",
+          "correction_fr": "On évalue : vocabulaire académique, structures impersonnelles, équilibre des arguments, mots de liaison (However, On the other hand), grammaire."
+        },
+        {
+          "id": "p3q21",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "'Albeit' means:",
+          "enonce_fr": "'Albeit' signifie :",
+          "options": [
+            {
+              "id": "a",
+              "en": "Therefore",
+              "fr": "Par conséquent"
+            },
+            {
+              "id": "b",
+              "en": "Although / even though",
+              "fr": "Bien que / même si"
+            },
+            {
+              "id": "c",
+              "en": "Furthermore",
+              "fr": "De plus"
+            },
+            {
+              "id": "d",
+              "en": "Meanwhile",
+              "fr": "Entre-temps"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "ALBEIT = although / even if. Formal usage: 'The results were positive, albeit limited in scope.'",
+          "correction_fr": "ALBEIT = bien que / même si. Usage formel : 'The results were positive, albeit limited in scope.'"
+        },
+        {
+          "id": "p3q22",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "In formal academic writing, 'data' is always singular ('the data is').",
+          "enonce_fr": "Dans l'écriture académique formelle, 'data' est toujours singulier ('the data is').",
+          "correct": "false",
+          "correction_en": "FALSE! In academic English, 'data' is plural of 'datum': 'The data ARE clear.' In everyday English, singular is accepted.",
+          "correction_fr": "FAUX ! En anglais académique, 'data' est le pluriel de 'datum' : 'The data ARE clear.' En anglais courant, le singulier est accepté."
+        },
+        {
+          "id": "p3q23",
+          "type": "matching",
+          "points": 2,
+          "enonce_en": "Match the reporting verb to its nuance.",
+          "enonce_fr": "Associe le verbe de rapport à sa nuance.",
+          "pairs": [
+            {
+              "left": "argues",
+              "right_en": "States an opinion that may be debated",
+              "right_fr": "Énonce une opinion débattable"
+            },
+            {
+              "left": "demonstrates",
+              "right_en": "Shows with clear evidence",
+              "right_fr": "Montre avec des preuves claires"
+            },
+            {
+              "left": "suggests",
+              "right_en": "Proposes cautiously, not certain",
+              "right_fr": "Propose avec prudence, pas certain"
+            },
+            {
+              "left": "concludes",
+              "right_en": "States final finding",
+              "right_fr": "Énonce la conclusion finale"
+            }
+          ],
+          "correction_en": "Reporting verbs carry different certainty levels. 'Demonstrates' is strongest (proven); 'suggests' is weakest (possible).",
+          "correction_fr": "Les verbes de rapport portent différents niveaux de certitude. 'Demonstrates' est le plus fort (prouvé) ; 'suggests' est le plus faible (possible)."
+        },
+        {
+          "id": "p3q24",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "The purpose of a 'literature review' is to:",
+          "enonce_fr": "L'objectif d'une 'literature review' est de :",
+          "options": [
+            {
+              "id": "a",
+              "en": "List all the books you have read",
+              "fr": "Lister tous les livres que vous avez lus"
+            },
+            {
+              "id": "b",
+              "en": "Critically evaluate existing research on your topic",
+              "fr": "Évaluer de façon critique les recherches existantes sur votre sujet"
+            },
+            {
+              "id": "c",
+              "en": "Write your own opinion about literature",
+              "fr": "Écrire votre propre opinion sur la littérature"
+            },
+            {
+              "id": "d",
+              "en": "Summarise only one key source",
+              "fr": "Résumer une seule source clé"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "A literature review CRITICALLY evaluates existing research — shows gaps, agreements, disagreements, justifies your own research.",
+          "correction_fr": "Une literature review ÉVALUE DE FAÇON CRITIQUE les recherches existantes — montre les lacunes, accords, désaccords, justifie votre propre recherche."
+        },
+        {
+          "id": "p3q25",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "'The first approach has merits. ___, it is not without limitations. ___, a hybrid model may be more effective.'",
+          "enonce_fr": "'The first approach has merits. ___, it is not without limitations. ___, a hybrid model may be more effective.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "However",
+                "Nevertheless",
+                "Yet",
+                "That said"
+              ],
+              "placeholder": "However/Nevertheless"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "Therefore",
+                "Consequently",
+                "Thus",
+                "Hence",
+                "As a result"
+              ],
+              "placeholder": "Therefore/Consequently"
+            }
+          ],
+          "correction_en": "HOWEVER/NEVERTHELESS = contrast. THEREFORE/CONSEQUENTLY/THUS = result/conclusion.",
+          "correction_fr": "HOWEVER/NEVERTHELESS = contraste. THEREFORE/CONSEQUENTLY/THUS = résultat/conclusion."
+        },
+        {
+          "id": "p3q26",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Order the stages of writing an academic essay:",
+          "enonce_fr": "Classe les étapes de rédaction d'un essai académique :",
+          "words": [
+            "Edit and proofread",
+            "Write the body paragraphs",
+            "Research and take notes",
+            "Plan/outline",
+            "Write conclusion",
+            "Write introduction"
+          ],
+          "correct_order": [
+            "Research and take notes",
+            "Plan/outline",
+            "Write introduction",
+            "Write the body paragraphs",
+            "Write conclusion",
+            "Edit and proofread"
+          ],
+          "correction_en": "Academic writing process: Research → Plan → Introduction → Body → Conclusion → Edit. Never skip the planning stage!",
+          "correction_fr": "Processus d'écriture académique : Recherche → Plan → Introduction → Corps → Conclusion → Révision. Ne sautez jamais l'étape de planification !"
+        },
+        {
+          "id": "p3q27",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Characteristics of formal academic language? (Multiple correct)",
+          "enonce_fr": "Caractéristiques du langage académique formel ? (Plusieurs réponses correctes)",
+          "options": [
+            {
+              "id": "a",
+              "en": "Use of passive voice",
+              "fr": "Utilisation de la voix passive"
+            },
+            {
+              "id": "b",
+              "en": "Frequent use of slang",
+              "fr": "Utilisation fréquente d'argot"
+            },
+            {
+              "id": "c",
+              "en": "Hedging language (suggests, may, could)",
+              "fr": "Langage de précaution (suggests, may, could)"
+            },
+            {
+              "id": "d",
+              "en": "Personal anecdotes as main evidence",
+              "fr": "Anecdotes personnelles comme preuves principales"
+            },
+            {
+              "id": "e",
+              "en": "Precise, specific vocabulary",
+              "fr": "Vocabulaire précis et spécifique"
+            }
+          ],
+          "correct": [
+            "a",
+            "c",
+            "e"
+          ],
+          "correction_en": "Formal academic: passive voice, hedging (uncertainty markers), precise vocabulary. Avoids slang and personal anecdotes.",
+          "correction_fr": "Académique formel : voix passive, langage de précaution, vocabulaire précis. Évite l'argot et les anecdotes personnelles."
+        },
+        {
+          "id": "p3q28",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "'Nonetheless' and 'Nevertheless' have the same meaning.",
+          "enonce_fr": "'Nonetheless' et 'Nevertheless' ont le même sens.",
+          "correct": "true",
+          "correction_en": "TRUE! Both mean 'despite that / in spite of what was said'. They are interchangeable formal contrast words.",
+          "correction_fr": "VRAI ! Les deux signifient 'malgré cela / en dépit de ce qui a été dit'. Ce sont des mots de contraste formels interchangeables."
+        },
+        {
+          "id": "p3q29",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "Best academic phrase to introduce an example?",
+          "enonce_fr": "Meilleure expression académique pour introduire un exemple ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "Like I said before,",
+              "fr": "Comme je l'ai dit avant,"
+            },
+            {
+              "id": "b",
+              "en": "For instance,",
+              "fr": "Par exemple,"
+            },
+            {
+              "id": "c",
+              "en": "You know what I mean,",
+              "fr": "Vous voyez ce que je veux dire,"
+            },
+            {
+              "id": "d",
+              "en": "Obviously,",
+              "fr": "Évidemment,"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "'For instance' and 'For example' (e.g.) are the standard academic phrases for examples. Avoid informal markers.",
+          "correction_fr": "'For instance' et 'For example' (e.g.) sont les expressions académiques standard pour les exemples. Évitez les marqueurs informels."
+        },
+        {
+          "id": "p3q30",
+          "type": "textarea_short",
+          "points": 4,
+          "enonce_en": "Write a short abstract (4-6 sentences) for a study on social media and student performance. Include: purpose, method, findings (hypothetical), conclusion.",
+          "enonce_fr": "Rédige un court abstract (4-6 phrases) pour une étude sur les réseaux sociaux et les performances des étudiants. Inclure : objectif, méthode, résultats (hypothétiques), conclusion.",
+          "placeholder_en": "This study examines the impact of...",
+          "placeholder_fr": "Cette étude examine l'impact de...",
+          "min_words": 55,
+          "correction_en": "A good abstract: This study investigates... A survey of X students was conducted... Results suggest... These findings indicate...",
+          "correction_fr": "Un bon abstract : This study investigates... A survey of X students was conducted... Results suggest... These findings indicate..."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "num": 4,
+      "titre": "Business English",
+      "sous_titre": "Professional English + Listening Exercise",
+      "couleur": "#dc2626",
+      "niveau": "B2",
+      "icone": "briefcase",
+      "intro": "This final section tests your Business English including a listening exercise. / Cette section finale teste votre anglais professionnel avec un exercice d'écoute.",
+      "audio_principal": {
+        "id": "sarah-mark",
+        "fichier": "partie4-sarah-mark.wav",
+        "titre": "Sarah and Mark — Professional Dialogue",
+        "description_en": "Listen to Sarah and Mark discussing a client crisis. You can play, pause and replay as many times as you need.",
+        "description_fr": "Écoutez Sarah et Mark gérer une crise client. Vous pouvez jouer, mettre en pause et réécouter autant que nécessaire.",
+        "transcript": "Sarah: Mark, I just got off the phone with the Henderson account. They're threatening to cancel their contract. Mark: What happened? Sarah: Apparently there was a miscommunication about the delivery schedule. They expected the shipment last Tuesday, but it didn't arrive until Friday. Mark: That's a significant delay. Did we inform them in advance? Sarah: Unfortunately not. The logistics team didn't flag the issue until it was too late. Mark: Right. We need to handle this carefully. Sarah, I'd like you to schedule a call with Mr Henderson for this afternoon. Prepare a formal apology and a revised delivery schedule. Sarah: Understood. Should I also offer some form of compensation? Mark: Yes, I think a 10% discount on their next order would be appropriate given the circumstances. Make sure you document everything and copy me on the email.",
+        "questions_audio": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "questions": [
+        {
+          "id": "p4q1",
+          "type": "choix_unique",
+          "points": 2,
+          "tag": "audio",
+          "enonce_en": "🎧 AUDIO — Why is the Henderson client threatening to cancel?",
+          "enonce_fr": "🎧 AUDIO — Pourquoi le client Henderson menace-t-il d'annuler ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "The product quality was poor",
+              "fr": "La qualité du produit était mauvaise"
+            },
+            {
+              "id": "b",
+              "en": "There was a problem with the delivery schedule",
+              "fr": "Il y avait un problème avec le calendrier de livraison"
+            },
+            {
+              "id": "c",
+              "en": "The price was too high",
+              "fr": "Le prix était trop élevé"
+            },
+            {
+              "id": "d",
+              "en": "They found a better supplier",
+              "fr": "Ils ont trouvé un meilleur fournisseur"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "Sarah says: 'There was a miscommunication about the delivery schedule. They expected the shipment last Tuesday, but it didn't arrive until Friday.'",
+          "correction_fr": "Sarah dit : 'There was a miscommunication about the delivery schedule. They expected the shipment last Tuesday, but it didn't arrive until Friday.'"
+        },
+        {
+          "id": "p4q2",
+          "type": "vrai_faux",
+          "points": 2,
+          "tag": "audio",
+          "enonce_en": "🎧 AUDIO — The logistics team warned Sarah about the delay in advance.",
+          "enonce_fr": "🎧 AUDIO — L'équipe logistique a prévenu Sarah du retard à l'avance.",
+          "correct": "false",
+          "correction_en": "FALSE. Sarah says: 'The logistics team didn't flag the issue until it was too late.' They were NOT warned in advance.",
+          "correction_fr": "FAUX. Sarah dit : 'The logistics team didn't flag the issue until it was too late.' Ils n'ont PAS été prévenus à l'avance."
+        },
+        {
+          "id": "p4q3",
+          "type": "choix_multiple",
+          "points": 3,
+          "tag": "audio",
+          "enonce_en": "🎧 AUDIO — What actions does Mark ask Sarah to take? (Multiple correct)",
+          "enonce_fr": "🎧 AUDIO — Quelles actions Mark demande-t-il à Sarah ? (Plusieurs réponses correctes)",
+          "options": [
+            {
+              "id": "a",
+              "en": "Schedule a call with Mr Henderson this afternoon",
+              "fr": "Planifier un appel avec M. Henderson cet après-midi"
+            },
+            {
+              "id": "b",
+              "en": "Prepare a formal apology",
+              "fr": "Préparer des excuses formelles"
+            },
+            {
+              "id": "c",
+              "en": "Cancel the contract immediately",
+              "fr": "Annuler le contrat immédiatement"
+            },
+            {
+              "id": "d",
+              "en": "Prepare a revised delivery schedule",
+              "fr": "Préparer un calendrier de livraison révisé"
+            },
+            {
+              "id": "e",
+              "en": "Offer a 10% discount on the next order",
+              "fr": "Offrir une remise de 10% sur la prochaine commande"
+            }
+          ],
+          "correct": [
+            "a",
+            "b",
+            "d",
+            "e"
+          ],
+          "correction_en": "Mark says: schedule call + formal apology + revised delivery schedule + 10% discount. He did NOT say cancel the contract.",
+          "correction_fr": "Mark dit : planifier appel + excuses formelles + calendrier révisé + remise 10%. Il n'a PAS dit d'annuler le contrat."
+        },
+        {
+          "id": "p4q4",
+          "type": "fill_blank",
+          "points": 2,
+          "tag": "audio",
+          "enonce_en": "🎧 AUDIO — Complete Mark's instruction: 'Make sure you ___ everything and ___ me on the email.'",
+          "enonce_fr": "🎧 AUDIO — Complète l'instruction de Mark : 'Make sure you ___ everything and ___ me on the email.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "document",
+                "note",
+                "record"
+              ],
+              "placeholder": "document/note"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "copy",
+                "cc",
+                "include"
+              ],
+              "placeholder": "copy/cc"
+            }
+          ],
+          "correction_en": "'Make sure you DOCUMENT everything and COPY me on the email.' — 'Copy on email' = CC (carbon copy).",
+          "correction_fr": "'Make sure you DOCUMENT everything and COPY me on the email.' — 'Copy on email' = CC (copie carbone)."
+        },
+        {
+          "id": "p4q5",
+          "type": "choix_unique",
+          "points": 2,
+          "tag": "audio",
+          "enonce_en": "🎧 AUDIO — What does 'flag the issue' mean?",
+          "enonce_fr": "🎧 AUDIO — Que signifie 'flag the issue' ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "To ignore the problem",
+              "fr": "Ignorer le problème"
+            },
+            {
+              "id": "b",
+              "en": "To report or draw attention to the problem",
+              "fr": "Signaler ou attirer l'attention sur le problème"
+            },
+            {
+              "id": "c",
+              "en": "To solve the problem immediately",
+              "fr": "Résoudre le problème immédiatement"
+            },
+            {
+              "id": "d",
+              "en": "To create the problem",
+              "fr": "Créer le problème"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "'To flag an issue' = to highlight or bring attention to a problem. Common professional phrase: 'I wanted to flag a potential issue.'",
+          "correction_fr": "'To flag an issue' = signaler ou mettre en évidence un problème. Expression professionnelle courante : 'I wanted to flag a potential issue.'"
+        },
+        {
+          "id": "p4q6",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "Best subject line for a client complaint response?",
+          "enonce_fr": "Meilleur objet pour une réponse à une réclamation client ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "RE: Delivery Issue — Our Sincerest Apologies",
+              "fr": "RE: Problème de livraison — Toutes nos excuses"
+            },
+            {
+              "id": "b",
+              "en": "Oops! Sorry about that",
+              "fr": "Oups ! Désolé pour ça"
+            },
+            {
+              "id": "c",
+              "en": "RE: Complaint",
+              "fr": "RE: Réclamation"
+            },
+            {
+              "id": "d",
+              "en": "Problems with delivery",
+              "fr": "Problèmes avec la livraison"
+            }
+          ],
+          "correct": "a",
+          "correction_en": "A is professional: references the original email (RE:), identifies the issue, signals an apologetic tone immediately.",
+          "correction_fr": "A est professionnel : référence l'email original (RE:), identifie le problème, signale immédiatement un ton d'excuse."
+        },
+        {
+          "id": "p4q7",
+          "type": "fill_blank",
+          "points": 3,
+          "enonce_en": "Formal apology: 'Dear Mr Henderson, I am writing to ___ sincerely for the delay. Please accept our ___ apologies. We fully ___ the inconvenience and assure you this does not ___ our usual standards.'",
+          "enonce_fr": "Excuses formelles : 'Dear Mr Henderson, I am writing to ___ sincerely for the delay. Please accept our ___ apologies. We fully ___ the inconvenience and assure you this does not ___ our usual standards.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "apologise",
+                "apologize"
+              ],
+              "placeholder": "apologise"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "sincerest",
+                "deepest",
+                "most sincere"
+              ],
+              "placeholder": "sincerest/deepest"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "understand",
+                "acknowledge",
+                "recognise",
+                "recognize"
+              ],
+              "placeholder": "acknowledge"
+            },
+            {
+              "id": "b4",
+              "correct": [
+                "reflect",
+                "represent"
+              ],
+              "placeholder": "reflect/represent"
+            }
+          ],
+          "correction_en": "'I am writing to APOLOGISE... our SINCEREST/DEEPEST apologies... We fully ACKNOWLEDGE the inconvenience... does not REFLECT our usual standards.'",
+          "correction_fr": "'I am writing to APOLOGISE... our SINCEREST/DEEPEST apologies... We fully ACKNOWLEDGE the inconvenience... does not REFLECT our usual standards.'"
+        },
+        {
+          "id": "p4q8",
+          "type": "matching",
+          "points": 3,
+          "enonce_en": "Match the business acronym to its meaning.",
+          "enonce_fr": "Associe l'acronyme commercial à sa signification.",
+          "pairs": [
+            {
+              "left": "KPI",
+              "right_en": "Key Performance Indicator",
+              "right_fr": "Indicateur clé de performance"
+            },
+            {
+              "left": "ROI",
+              "right_en": "Return on Investment",
+              "right_fr": "Retour sur investissement"
+            },
+            {
+              "left": "B2B",
+              "right_en": "Business to Business",
+              "right_fr": "Entreprise à entreprise"
+            },
+            {
+              "left": "SLA",
+              "right_en": "Service Level Agreement",
+              "right_fr": "Accord de niveau de service"
+            },
+            {
+              "left": "CRM",
+              "right_en": "Customer Relationship Management",
+              "right_fr": "Gestion de la relation client"
+            }
+          ],
+          "correction_en": "Essential business acronyms: KPI (performance metrics), ROI (investment value), B2B (business model), SLA (service contract), CRM (client system).",
+          "correction_fr": "Acronymes essentiels : KPI (métriques performance), ROI (valeur investissement), B2B (modèle commercial), SLA (contrat service), CRM (système client)."
+        },
+        {
+          "id": "p4q9",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Appropriate phrases for business negotiation? (Multiple correct)",
+          "enonce_fr": "Expressions appropriées pour une négociation professionnelle ? (Plusieurs réponses correctes)",
+          "options": [
+            {
+              "id": "a",
+              "en": "Would you be willing to consider a slight reduction in price?",
+              "fr": "Seriez-vous prêt à envisager une légère réduction de prix ?"
+            },
+            {
+              "id": "b",
+              "en": "Your price is ridiculous, lower it.",
+              "fr": "Votre prix est ridicule, baissez-le."
+            },
+            {
+              "id": "c",
+              "en": "We could potentially meet in the middle on this.",
+              "fr": "Nous pourrions potentiellement nous retrouver à mi-chemin."
+            },
+            {
+              "id": "d",
+              "en": "Take it or leave it.",
+              "fr": "C'est à prendre ou à laisser."
+            },
+            {
+              "id": "e",
+              "en": "What if we explored a longer-term partnership?",
+              "fr": "Et si nous explorions un partenariat à plus long terme ?"
+            }
+          ],
+          "correct": [
+            "a",
+            "c",
+            "e"
+          ],
+          "correction_en": "Professional negotiation uses diplomatic, tentative language: 'Would you be willing...', 'We could potentially...', 'What if we...'. Avoid aggressive ultimatums.",
+          "correction_fr": "La négociation professionnelle utilise un langage diplomatique et prudent. Évitez le langage agressif ou ultimatif."
+        },
+        {
+          "id": "p4q10",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Order these steps for handling a client complaint professionally:",
+          "enonce_fr": "Classe ces étapes pour gérer une réclamation client professionnellement :",
+          "words": [
+            "Follow up to ensure satisfaction",
+            "Acknowledge the problem and apologise",
+            "Offer a solution or compensation",
+            "Listen actively to the complaint",
+            "Document and escalate if needed"
+          ],
+          "correct_order": [
+            "Listen actively to the complaint",
+            "Acknowledge the problem and apologise",
+            "Document and escalate if needed",
+            "Offer a solution or compensation",
+            "Follow up to ensure satisfaction"
+          ],
+          "correction_en": "Professional complaint handling: Listen → Acknowledge/Apologise → Document/Escalate → Solve → Follow up. Never skip listening!",
+          "correction_fr": "Gestion pro des réclamations : Écouter → Reconnaître/S'excuser → Documenter/Escalader → Résoudre → Suivi. Ne sautez jamais l'étape d'écoute !"
+        },
+        {
+          "id": "p4q11",
+          "type": "fill_blank",
+          "points": 2,
+          "enonce_en": "Meeting opener: 'The ___ objective is to review Q3 performance. Let's try to ___ to schedule. I'll ___ by presenting last quarter's figures.'",
+          "enonce_fr": "Ouverture de réunion : 'The ___ objective is to review Q3 performance. Let's try to ___ to schedule. I'll ___ by presenting last quarter's figures.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "main",
+                "primary",
+                "key"
+              ],
+              "placeholder": "main/primary"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "stick",
+                "keep",
+                "adhere"
+              ],
+              "placeholder": "stick/keep"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "start",
+                "begin",
+                "kick off"
+              ],
+              "placeholder": "start/begin"
+            }
+          ],
+          "correction_en": "'The MAIN/PRIMARY objective... let's try to STICK to schedule... I'll START/BEGIN by...' — Standard professional meeting language.",
+          "correction_fr": "'The MAIN/PRIMARY objective... let's try to STICK to schedule... I'll START/BEGIN by...' — Langage de réunion professionnel standard."
+        },
+        {
+          "id": "p4q12",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "In business emails, 'Kind regards' is more formal than 'Yours sincerely'.",
+          "enonce_fr": "Dans les emails pro, 'Kind regards' est plus formel que 'Yours sincerely'.",
+          "correct": "false",
+          "correction_en": "FALSE! Formality scale: Yours faithfully > Yours sincerely > Kind regards > Best regards > Best.",
+          "correction_fr": "FAUX ! Échelle de formalité : Yours faithfully > Yours sincerely > Kind regards > Best regards > Best."
+        },
+        {
+          "id": "p4q13",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "'The bottom line' in business means:",
+          "enonce_fr": "'The bottom line' en affaires signifie :",
+          "options": [
+            {
+              "id": "a",
+              "en": "The last line of a contract",
+              "fr": "La dernière ligne d'un contrat"
+            },
+            {
+              "id": "b",
+              "en": "The net profit or the most important conclusion",
+              "fr": "Le bénéfice net ou la conclusion la plus importante"
+            },
+            {
+              "id": "c",
+              "en": "A type of financial report",
+              "fr": "Un type de rapport financier"
+            },
+            {
+              "id": "d",
+              "en": "The minimum price accepted",
+              "fr": "Le prix minimum accepté"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "'The bottom line' = net profit/loss, OR 'the most important point': 'The bottom line is we need to cut costs.'",
+          "correction_fr": "'The bottom line' = bénéfice/perte net, OU 'le point le plus important' : 'The bottom line is we need to cut costs.'"
+        },
+        {
+          "id": "p4q14",
+          "type": "matching",
+          "points": 3,
+          "enonce_en": "Match the negotiation phrase to its function.",
+          "enonce_fr": "Associe l'expression de négociation à sa fonction.",
+          "pairs": [
+            {
+              "left": "I understand your position, however...",
+              "right_en": "Acknowledge then redirect",
+              "right_fr": "Reconnaître puis rediriger"
+            },
+            {
+              "left": "Could we perhaps split the difference?",
+              "right_en": "Propose a compromise",
+              "right_fr": "Proposer un compromis"
+            },
+            {
+              "left": "I'm afraid that's not something we can accommodate.",
+              "right_en": "Polite refusal",
+              "right_fr": "Refus poli"
+            },
+            {
+              "left": "What would it take to move forward today?",
+              "right_en": "Explore closing conditions",
+              "right_fr": "Explorer les conditions de clôture"
+            }
+          ],
+          "correction_en": "Negotiation pillars: acknowledge+redirect, compromise, polite refusal, closing questions.",
+          "correction_fr": "Piliers de la négociation : reconnaître+rediriger, compromis, refus poli, questions de clôture."
+        },
+        {
+          "id": "p4q15",
+          "type": "fill_blank",
+          "points": 3,
+          "enonce_en": "Sales pitch: 'Our solution is specifically ___ to address the ___ you're facing. Based on your ___, we estimate a 30% efficiency gain.'",
+          "enonce_fr": "Pitch commercial : 'Our solution is specifically ___ to address the ___ you're facing. Based on your ___, we estimate a 30% efficiency gain.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "designed",
+                "tailored",
+                "built"
+              ],
+              "placeholder": "designed/tailored"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "challenges",
+                "issues",
+                "problems",
+                "pain points"
+              ],
+              "placeholder": "challenges/issues"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "needs",
+                "requirements",
+                "feedback"
+              ],
+              "placeholder": "needs/requirements"
+            }
+          ],
+          "correction_en": "'Our solution is specifically DESIGNED/TAILORED to address the CHALLENGES... Based on your NEEDS/REQUIREMENTS...' — Customer-centric B2 sales language.",
+          "correction_fr": "'Our solution is specifically DESIGNED/TAILORED to address the CHALLENGES... Based on your NEEDS/REQUIREMENTS...' — Langage commercial B2 centré client."
+        },
+        {
+          "id": "p4q16",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Phrases used in business presentations to show data? (Multiple correct)",
+          "enonce_fr": "Expressions pour montrer des données en présentation ? (Plusieurs réponses correctes)",
+          "options": [
+            {
+              "id": "a",
+              "en": "As you can see from this chart...",
+              "fr": "Comme vous pouvez le voir sur ce graphique..."
+            },
+            {
+              "id": "b",
+              "en": "Whatever, just look at the numbers.",
+              "fr": "Peu importe, regardez juste les chiffres."
+            },
+            {
+              "id": "c",
+              "en": "This slide illustrates the trend over the past three quarters.",
+              "fr": "Cette diapositive illustre la tendance sur les trois derniers trimestres."
+            },
+            {
+              "id": "d",
+              "en": "I would like to draw your attention to...",
+              "fr": "Je voudrais attirer votre attention sur..."
+            },
+            {
+              "id": "e",
+              "en": "The data clearly demonstrates that...",
+              "fr": "Les données montrent clairement que..."
+            }
+          ],
+          "correct": [
+            "a",
+            "c",
+            "d",
+            "e"
+          ],
+          "correction_en": "A, C, D, E are standard presentation phrases. B is too informal/rude for a professional context.",
+          "correction_fr": "A, C, D, E sont des phrases de présentation standard. B est trop informel/impoli en contexte professionnel."
+        },
+        {
+          "id": "p4q17",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "'Per annum' means per month.",
+          "enonce_fr": "'Per annum' signifie par mois.",
+          "correct": "false",
+          "correction_en": "FALSE! 'Per annum' = PER YEAR (Latin). 'Salary: £45,000 per annum.' Per month = 'monthly' or 'per month'.",
+          "correction_fr": "FAUX ! 'Per annum' = PAR AN (latin). 'Salary: £45,000 per annum.' Par mois = 'monthly' ou 'per month'."
+        },
+        {
+          "id": "p4q18",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Order the stages of a sales process:",
+          "enonce_fr": "Classe les étapes d'un processus de vente :",
+          "words": [
+            "Close the deal",
+            "Prospect identification",
+            "Needs analysis",
+            "Proposal / Pitch",
+            "Follow-up",
+            "Qualification"
+          ],
+          "correct_order": [
+            "Prospect identification",
+            "Qualification",
+            "Needs analysis",
+            "Proposal / Pitch",
+            "Close the deal",
+            "Follow-up"
+          ],
+          "correction_en": "Sales funnel: Identify → Qualify → Analyse needs → Pitch → Close → Follow up.",
+          "correction_fr": "Entonnoir de vente : Identifier → Qualifier → Analyser besoins → Pitcher → Conclure → Suivi."
+        },
+        {
+          "id": "p4q19",
+          "type": "fill_blank",
+          "points": 3,
+          "enonce_en": "Meeting minutes: 'Action item: Sarah to ___ revised delivery schedule. ___ by: 17 November. ___ party: Henderson Account.'",
+          "enonce_fr": "Compte rendu : 'Action item: Sarah to ___ revised delivery schedule. ___ by: 17 November. ___ party: Henderson Account.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "prepare",
+                "send",
+                "submit",
+                "circulate"
+              ],
+              "placeholder": "prepare/send"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "Due",
+                "Deadline",
+                "Complete"
+              ],
+              "placeholder": "Due/Deadline"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "Affected",
+                "Concerned",
+                "Relevant",
+                "Notified"
+              ],
+              "placeholder": "Affected/Notified"
+            }
+          ],
+          "correction_en": "Minutes format: Action: [Person] to PREPARE [deliverable]. DUE by: [date]. AFFECTED party: [client].",
+          "correction_fr": "Format compte rendu : Action : [Personne] to PREPARE [livrable]. DUE by : [date]. AFFECTED party : [client]."
+        },
+        {
+          "id": "p4q20",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "'To take something offline' in a meeting means:",
+          "enonce_fr": "'To take something offline' en réunion signifie :",
+          "options": [
+            {
+              "id": "a",
+              "en": "To disconnect from the internet",
+              "fr": "Se déconnecter d'internet"
+            },
+            {
+              "id": "b",
+              "en": "To discuss separately, outside the main meeting",
+              "fr": "Discuter séparément, en dehors de la réunion principale"
+            },
+            {
+              "id": "c",
+              "en": "To cancel a video conference",
+              "fr": "Annuler une visioconférence"
+            },
+            {
+              "id": "d",
+              "en": "To remove a file from the shared drive",
+              "fr": "Supprimer un fichier du lecteur partagé"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "'Let's take this offline' = discuss this separately in a private conversation rather than in the current group meeting.",
+          "correction_fr": "'Let's take this offline' = discutons de cela séparément en conversation privée plutôt que dans la réunion de groupe actuelle."
+        },
+        {
+          "id": "p4q21",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "Best phrase to introduce bad news to a client?",
+          "enonce_fr": "Meilleure expression pour annoncer une mauvaise nouvelle à un client ?",
+          "options": [
+            {
+              "id": "a",
+              "en": "Bad news: we can't deliver.",
+              "fr": "Mauvaise nouvelle : on ne peut pas livrer."
+            },
+            {
+              "id": "b",
+              "en": "Unfortunately, I regret to inform you that...",
+              "fr": "Malheureusement, j'ai le regret de vous informer que..."
+            },
+            {
+              "id": "c",
+              "en": "You're not going to like this, but...",
+              "fr": "Vous n'allez pas aimer ça, mais..."
+            },
+            {
+              "id": "d",
+              "en": "Too bad, there's a problem.",
+              "fr": "Dommage, il y a un problème."
+            }
+          ],
+          "correct": "b",
+          "correction_en": "'I regret to inform you...' is the formal business standard. Always soften with 'Unfortunately' + formal verb of regret.",
+          "correction_fr": "'I regret to inform you...' est le standard commercial formel. Toujours adoucir avec 'Unfortunately' + verbe de regret formel."
+        },
+        {
+          "id": "p4q22",
+          "type": "matching",
+          "points": 2,
+          "enonce_en": "Match the Incoterm to its meaning (International Trade).",
+          "enonce_fr": "Associe l'Incoterm à sa signification (Commerce International).",
+          "pairs": [
+            {
+              "left": "FOB",
+              "right_en": "Free On Board — seller pays until goods loaded",
+              "right_fr": "Le vendeur paie jusqu'au chargement"
+            },
+            {
+              "left": "CIF",
+              "right_en": "Cost, Insurance & Freight — seller pays to destination port",
+              "right_fr": "Le vendeur paie jusqu'au port de destination"
+            },
+            {
+              "left": "EXW",
+              "right_en": "Ex Works — buyer bears all costs from seller's premises",
+              "right_fr": "L'acheteur supporte tous les coûts depuis les locaux du vendeur"
+            },
+            {
+              "left": "DDP",
+              "right_en": "Delivered Duty Paid — seller bears all costs to buyer's door",
+              "right_fr": "Le vendeur supporte tous les coûts jusqu'à la porte de l'acheteur"
+            }
+          ],
+          "correction_en": "Incoterms determine who pays what. FOB and CIF are most common. EXW = minimum seller responsibility, DDP = maximum.",
+          "correction_fr": "Les Incoterms déterminent qui paie quoi. FOB et CIF sont les plus courants. EXW = responsabilité minimale vendeur, DDP = maximale."
+        },
+        {
+          "id": "p4q23",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "A 'pro forma invoice' is a legally binding payment request.",
+          "enonce_fr": "Une 'pro forma invoice' est une demande de paiement juridiquement contraignante.",
+          "correct": "false",
+          "correction_en": "FALSE! A pro forma invoice is a PRELIMINARY document — it shows the expected price but is NOT a final billing document.",
+          "correction_fr": "FAUX ! Une pro forma invoice est un document PRÉLIMINAIRE — elle montre le prix prévu mais n'est PAS un document de facturation final."
+        },
+        {
+          "id": "p4q24",
+          "type": "fill_blank",
+          "points": 3,
+          "enonce_en": "Executive summary: 'This report ___ the key findings of our Q3 analysis. The data ___ significant growth opportunities, ___ by a 23% increase in inbound enquiries.'",
+          "enonce_fr": "Résumé exécutif : 'This report ___ the key findings of our Q3 analysis. The data ___ significant growth opportunities, ___ by a 23% increase in inbound enquiries.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "presents",
+                "summarises",
+                "summarizes",
+                "outlines"
+              ],
+              "placeholder": "presents/outlines"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "reveals",
+                "highlights",
+                "shows",
+                "indicates"
+              ],
+              "placeholder": "reveals/highlights"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "evidenced",
+                "supported",
+                "confirmed"
+              ],
+              "placeholder": "evidenced/supported"
+            }
+          ],
+          "correction_en": "'This report PRESENTS/OUTLINES... data REVEALS/HIGHLIGHTS... EVIDENCED/SUPPORTED by...' — High-register business reporting language.",
+          "correction_fr": "'This report PRESENTS/OUTLINES... data REVEALS/HIGHLIGHTS... EVIDENCED/SUPPORTED by...' — Langage de rapport business de haut niveau."
+        },
+        {
+          "id": "p4q25",
+          "type": "choix_multiple",
+          "points": 2,
+          "enonce_en": "Phrases that show ACTIVE LISTENING in a meeting? (Multiple correct)",
+          "enonce_fr": "Expressions qui montrent une ÉCOUTE ACTIVE en réunion ? (Plusieurs réponses correctes)",
+          "options": [
+            {
+              "id": "a",
+              "en": "If I understand you correctly, you're saying that...",
+              "fr": "Si je vous comprends bien, vous dites que..."
+            },
+            {
+              "id": "b",
+              "en": "I already know all of this.",
+              "fr": "Je sais déjà tout ça."
+            },
+            {
+              "id": "c",
+              "en": "That's an interesting point. Could you elaborate on...",
+              "fr": "C'est un point intéressant. Pourriez-vous développer..."
+            },
+            {
+              "id": "d",
+              "en": "So to summarise your position...",
+              "fr": "Donc pour résumer votre position..."
+            },
+            {
+              "id": "e",
+              "en": "Can we talk about something else?",
+              "fr": "Peut-on parler d'autre chose ?"
+            }
+          ],
+          "correct": [
+            "a",
+            "c",
+            "d"
+          ],
+          "correction_en": "Active listening: paraphrase (If I understand...), follow-up (Could you elaborate...), synthesis (So to summarise...). Shows engagement and respect.",
+          "correction_fr": "Écoute active : paraphrase (If I understand...), question de suivi (Could you elaborate...), synthèse (So to summarise...). Montre engagement et respect."
+        },
+        {
+          "id": "p4q26",
+          "type": "choix_unique",
+          "points": 1,
+          "enonce_en": "'Going forward' in business means:",
+          "enonce_fr": "'Going forward' en affaires signifie :",
+          "options": [
+            {
+              "id": "a",
+              "en": "Moving physically to a new location",
+              "fr": "Se déplacer physiquement vers un nouvel endroit"
+            },
+            {
+              "id": "b",
+              "en": "From this point in time onwards",
+              "fr": "À partir de maintenant"
+            },
+            {
+              "id": "c",
+              "en": "Increasing sales targets",
+              "fr": "Augmenter les objectifs de ventes"
+            },
+            {
+              "id": "d",
+              "en": "Forwarding an email",
+              "fr": "Transférer un email"
+            }
+          ],
+          "correct": "b",
+          "correction_en": "'Going forward' = from now on / in the future. 'Going forward, we will send weekly updates.'",
+          "correction_fr": "'Going forward' = à partir de maintenant / dans le futur. 'Going forward, we will send weekly updates.'"
+        },
+        {
+          "id": "p4q27",
+          "type": "drag_drop",
+          "points": 2,
+          "enonce_en": "Order these to build a professional cold email:",
+          "enonce_fr": "Classe ces éléments pour construire un email commercial à froid :",
+          "words": [
+            "I would welcome the opportunity to discuss this further.",
+            "Dear Ms Chen,",
+            "I am contacting you because our logistics solution could significantly benefit DataTech.",
+            "I am [Name] from GlobalShip, a leading provider of supply chain solutions.",
+            "Would you be available for a 20-minute call next week?"
+          ],
+          "correct_order": [
+            "Dear Ms Chen,",
+            "I am [Name] from GlobalShip, a leading provider of supply chain solutions.",
+            "I am contacting you because our logistics solution could significantly benefit DataTech.",
+            "I would welcome the opportunity to discuss this further.",
+            "Would you be available for a 20-minute call next week?"
+          ],
+          "correction_en": "Cold email: Greeting → Who you are → Why you're writing → Next step → Specific call-to-action.",
+          "correction_fr": "Email à froid : Salutation → Qui vous êtes → Pourquoi vous écrivez → Prochaine étape → Appel à l'action."
+        },
+        {
+          "id": "p4q28",
+          "type": "vrai_faux",
+          "points": 1,
+          "enonce_en": "'Leverage' as a verb means 'to use strategically for maximum benefit'.",
+          "enonce_fr": "'Leverage' comme verbe signifie 'utiliser stratégiquement pour un bénéfice maximum'.",
+          "correct": "true",
+          "correction_en": "TRUE! 'To leverage' = to use strategically. 'We should leverage our existing client relationships to enter new markets.'",
+          "correction_fr": "VRAI ! 'To leverage' = utiliser stratégiquement. 'We should leverage our existing client relationships to enter new markets.'"
+        },
+        {
+          "id": "p4q29",
+          "type": "fill_blank",
+          "points": 3,
+          "enonce_en": "Business proposal: 'We ___ to deliver a comprehensive solution within the agreed ___. Our team has extensive ___ in similar projects and we are ___ to meet all requirements.'",
+          "enonce_fr": "Proposition commerciale : 'We ___ to deliver a comprehensive solution within the agreed ___. Our team has extensive ___ in similar projects and we are ___ to meet all requirements.'",
+          "blanks": [
+            {
+              "id": "b1",
+              "correct": [
+                "propose",
+                "undertake",
+                "commit",
+                "aim"
+              ],
+              "placeholder": "propose/commit"
+            },
+            {
+              "id": "b2",
+              "correct": [
+                "timeframe",
+                "timeline",
+                "deadline",
+                "schedule"
+              ],
+              "placeholder": "timeframe/timeline"
+            },
+            {
+              "id": "b3",
+              "correct": [
+                "experience",
+                "expertise",
+                "knowledge"
+              ],
+              "placeholder": "experience/expertise"
+            },
+            {
+              "id": "b4",
+              "correct": [
+                "committed",
+                "prepared",
+                "ready",
+                "positioned"
+              ],
+              "placeholder": "committed/ready"
+            }
+          ],
+          "correction_en": "'We PROPOSE/UNDERTAKE to deliver... within the agreed TIMEFRAME... extensive EXPERIENCE/EXPERTISE... we are COMMITTED to meet...'",
+          "correction_fr": "'We PROPOSE/UNDERTAKE to deliver... within the agreed TIMEFRAME... extensive EXPERIENCE/EXPERTISE... we are COMMITTED to meet...'"
+        },
+        {
+          "id": "p4q30",
+          "type": "textarea_short",
+          "points": 5,
+          "enonce_en": "You are Sarah. Write the formal apology email to Mr Henderson (from the audio). Include: apology, explanation, solution (revised schedule + 10% discount), assurance. (6-8 sentences, formal register)",
+          "enonce_fr": "Vous êtes Sarah. Rédigez l'email d'excuses formel à M. Henderson (de l'audio). Inclure : excuses, explication, solution (calendrier révisé + remise 10%), assurance. (6-8 phrases, registre formel)",
+          "placeholder_en": "Dear Mr Henderson,\n\nI am writing to apologise sincerely...",
+          "placeholder_fr": "Dear Mr Henderson,\n\nI am writing to apologise sincerely...",
+          "min_words": 80,
+          "correction_en": "Model: Dear Mr Henderson, I am writing to apologise sincerely for the delay in your recent delivery. I fully acknowledge the inconvenience this has caused... Please find attached a revised delivery schedule... As a gesture of goodwill, we would like to offer a 10% discount on your next order... I assure you that this does not reflect our usual standards of service...",
+          "correction_fr": "Modèle : Dear Mr Henderson, I am writing to apologise sincerely for the delay in your recent delivery. I fully acknowledge the inconvenience this has caused... Please find attached a revised delivery schedule... As a gesture of goodwill, we would like to offer a 10% discount on your next order... I assure you that this does not reflect our usual standards of service..."
+        }
+      ]
+    }
+  ]
+}

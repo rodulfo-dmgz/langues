@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Console Admin — RD-Vous</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/icon.svg">
+  <script>
+    (function(){
+      const t = localStorage.getItem('rd-theme');
+      const s = window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if ((t || s) === 'dark') document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+<div class="app-shell" id="appShell">
+
+  <aside class="sidebar" id="sidebar" role="navigation" aria-label="Navigation principale">
+    <a href="../index.html" class="sidebar__brand" aria-label="Retour à l'accueil">
+      <img src="../assets/icons/icon.svg" alt="" class="sidebar__brand-logo" aria-hidden="true">
+      <div class="sidebar__brand-text">
+        <span class="sidebar__brand-name">RD-Vous</span>
+        <span class="sidebar__brand-sub" data-profile="cohorte-label">Administration</span>
+      </div>
+    </a>
+    <div class="sidebar__user" aria-label="Profil utilisateur">
+      <div class="sidebar__user-avatar" data-profile="initiales">??</div>
+      <div class="sidebar__user-info">
+        <span class="sidebar__user-name" data-profile="nom">Admin</span>
+        <span class="sidebar__user-role">Administrateur</span>
+      </div>
+    </div>
+    <nav class="sidebar__nav">
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Console</span>
+        <a href="dashboard.html" class="sidebar__link active" data-page="dashboard.html">
+          <i data-lucide="layout-dashboard" aria-hidden="true"></i>
+          <span>Vue d'ensemble</span>
+        </a>
+      </div>
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Accès rapide</span>
+        <a href="../stagiaire/ac/dashboard.html" class="sidebar__link">
+          <i data-lucide="trending-up" aria-hidden="true"></i>
+          <span>Cohorte AC</span>
+        </a>
+        <a href="../stagiaire/ad/dashboard.html" class="sidebar__link">
+          <i data-lucide="briefcase" aria-hidden="true"></i>
+          <span>Cohorte AD</span>
+        </a>
+      </div>
+    </nav>
+    <div class="sidebar__footer">
+      <button class="sidebar__logout" data-action="logout" type="button" id="btnLogout">
+        <i data-lucide="log-out" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </button>
+    </div>
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar" role="banner">
+      <div class="topbar__left">
+        <button class="btn btn-ghost btn-icon topbar__menu-toggle" id="sidebarToggle"
+          aria-label="Ouvrir le menu" aria-expanded="false">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+        <nav class="topbar__breadcrumb">
+          <span>RD-Vous</span>
+          <i data-lucide="chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">Console Admin</span>
+        </nav>
+      </div>
+      <div class="topbar__right">
+        <button type="button" id="themeToggle" class="btn btn-ghost btn-icon"
+          aria-label="Basculer thème" aria-pressed="false">
+          <i data-lucide="sun" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-content" role="main" id="mainContent">
+
+      <div class="page-header animate-fade-up">
+        <div>
+          <h1 class="page-header__title">Console d'administration</h1>
+          <p class="page-header__subtitle">Gestion utilisateurs · Suivi progression · Rôles & cohortes</p>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div style="display:flex;gap:var(--space-2);margin-bottom:var(--space-6);flex-wrap:wrap;"
+        role="tablist" aria-label="Sections admin">
+        <button class="btn btn-primary" id="tab-stagiaires" role="tab"
+          aria-selected="true" aria-controls="panel-stagiaires"
+          onclick="showTab('stagiaires',this)">
+          <i data-lucide="users" aria-hidden="true"></i> Stagiaires
+        </button>
+        <button class="btn btn-ghost" id="tab-progression" role="tab"
+          aria-selected="false" aria-controls="panel-progression"
+          onclick="showTab('progression',this)">
+          <i data-lucide="trending-up" aria-hidden="true"></i> Progression
+        </button>
+        <button class="btn btn-ghost" id="tab-roles" role="tab"
+          aria-selected="false" aria-controls="panel-roles"
+          onclick="showTab('roles',this)">
+          <i data-lucide="settings" aria-hidden="true"></i> Rôles &amp; Cohortes
+        </button>
+      </div>
+
+      <!-- Panel : Stagiaires -->
+      <div id="panel-stagiaires" role="tabpanel" aria-labelledby="tab-stagiaires">
+        <div class="section__header" style="margin-bottom:var(--space-4);">
+          <h2 class="section__title">
+            <i data-lucide="users" aria-hidden="true"></i> Stagiaires actifs
+          </h2>
+          <select id="filterCohorte" class="form-select" style="width:auto;"
+            onchange="loadUsers()">
+            <option value="">Toutes les cohortes</option>
+            <option value="AC">AC — Assistant Commercial</option>
+            <option value="AD">AD — Assistant de Direction</option>
+          </select>
+        </div>
+        <div class="card card--flat" style="padding:0;overflow:hidden;">
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Stagiaire</th>
+                  <th>Cohorte</th>
+                  <th>Niveau</th>
+                  <th>Compte</th>
+                </tr>
+              </thead>
+              <tbody id="usersTableBody">
+                <tr><td colspan="4" style="text-align:center;padding:var(--space-8);
+                  color:var(--text-muted);">Chargement…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel : Progression -->
+      <div id="panel-progression" role="tabpanel" aria-labelledby="tab-progression"
+        style="display:none;">
+        <div class="section__header" style="margin-bottom:var(--space-4);">
+          <h2 class="section__title">
+            <i data-lucide="trending-up" aria-hidden="true"></i> Progression globale
+          </h2>
+          <select id="filterProgCohorte" class="form-select" style="width:auto;"
+            onchange="loadProgression()">
+            <option value="">Toutes les cohortes</option>
+            <option value="AC">AC</option>
+            <option value="AD">AD</option>
+          </select>
+        </div>
+        <div class="card card--flat" style="padding:0;overflow:hidden;">
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Stagiaire</th>
+                  <th style="text-align:center;">Module 0</th>
+                  <th style="text-align:center;">Module 1</th>
+                  <th style="text-align:center;">Module 2</th>
+                  <th>Progression</th>
+                </tr>
+              </thead>
+              <tbody id="progTableBody">
+                <tr><td colspan="5" style="text-align:center;padding:var(--space-8);
+                  color:var(--text-muted);">Chargement…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel : Rôles & Cohortes -->
+      <div id="panel-roles" role="tabpanel" aria-labelledby="tab-roles" style="display:none;">
+        <div class="section__header" style="margin-bottom:var(--space-4);">
+          <h2 class="section__title">
+            <i data-lucide="settings" aria-hidden="true"></i> Modifier un rôle ou une cohorte
+          </h2>
+        </div>
+        <div class="card" style="max-width:560px;">
+          <div class="form-group" style="margin-bottom:var(--space-4);">
+            <label for="roleEmail" class="form-label">Email du stagiaire</label>
+            <input type="email" id="roleEmail" class="form-input"
+              placeholder="prenom.nom@exemple.fr">
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);
+            margin-bottom:var(--space-4);">
+            <div class="form-group">
+              <label for="roleSelect" class="form-label">Nouveau rôle</label>
+              <select id="roleSelect" class="form-select">
+                <option value="">— Inchangé —</option>
+                <option value="stagiaire">Stagiaire</option>
+                <option value="formateur">Formateur</option>
+                <option value="admin">Admin</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cohorteSelect" class="form-label">Nouvelle cohorte</label>
+              <select id="cohorteSelect" class="form-select">
+                <option value="">— Inchangé —</option>
+                <option value="AC">AC — Assistant Commercial</option>
+                <option value="AD">AD — Assistant de Direction</option>
+                <option value="ARH">ARH (DASHBOA_RD)</option>
+                <option value="SA">SA (DASHBOA_RD)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:var(--space-5);">
+            <label for="activationSelect" class="form-label">Activation du compte</label>
+            <select id="activationSelect" class="form-select">
+              <option value="">— Inchangé —</option>
+              <option value="true">Activé</option>
+              <option value="false">Désactivé</option>
+            </select>
+          </div>
+          <button onclick="applyRoleChange()" class="btn btn-primary" id="btnApplyRole">
+            <i data-lucide="save" aria-hidden="true"></i>
+            Appliquer les modifications
+          </button>
+          <div id="roleMsg" style="margin-top:var(--space-3);font-size:var(--font-body2-size);
+            display:none;" role="alert"></div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/theme.js"></script>
+<script type="module">
+  import { initShell } from '../js/shell.js';
+  import { sb }        from '../js/supabase.js';
+
+  let _sb = sb;
+
+  document.addEventListener('DOMContentLoaded', async () => {
+    await initShell({ roles: ['admin', 'formateur'] });
+    loadUsers();
+  });
+
+  window.showTab = function(tab, btn) {
+    ['stagiaires','progression','roles'].forEach(t => {
+      const p = document.getElementById('panel-' + t);
+      const b = document.getElementById('tab-' + t);
+      if (p) p.style.display = t === tab ? 'block' : 'none';
+      if (b) {
+        b.classList.toggle('btn-primary', t === tab);
+        b.classList.toggle('btn-ghost', t !== tab);
+        b.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+      }
+    });
+    if (tab === 'progression') loadProgression();
+  };
+
+  window.loadUsers = async function() {
+    const cohorte = document.getElementById('filterCohorte').value;
+    let q = _sb.from('tb_kpi_users').select('*').eq('role','stagiaire').order('nom');
+    if (cohorte) q = q.eq('cohorte', cohorte);
+    const { data: users } = await q;
+
+    const colors = { AC:'#f97316', AD:'#1e3a5f', ARH:'#059669', SA:'#7c3aed' };
+    const tbody = document.getElementById('usersTableBody');
+    tbody.innerHTML = (users || []).map(u => {
+      const c = colors[u.cohorte] || '#666';
+      return `<tr>
+        <td>
+          <strong>${u.prenom} ${u.nom}</strong>
+          <div style="font-size:var(--font-caption-size);color:var(--text-muted);">${u.adresse_mail}</div>
+        </td>
+        <td>
+          <span class="badge" style="background:${c}20;color:${c};font-weight:700;">
+            ${u.cohorte || '—'}
+          </span>
+        </td>
+        <td><span class="badge badge--neutral">${u.niveau_adaptatif || '—'}</span></td>
+        <td>
+          <span class="badge ${u.is_activated ? 'badge--success' : 'badge--danger'}">
+            ${u.is_activated ? 'Actif' : 'Inactif'}
+          </span>
+        </td>
+      </tr>`;
+    }).join('') || '<tr><td colspan="4" style="text-align:center;padding:var(--space-8);color:var(--text-muted);">Aucun stagiaire.</td></tr>';
+  };
+
+  window.loadProgression = async function() {
+    const cohorte = document.getElementById('filterProgCohorte').value;
+    let q = _sb.from('tb_kpi_users').select('id,prenom,nom,cohorte').eq('role','stagiaire').order('nom');
+    if (cohorte) q = q.eq('cohorte', cohorte);
+    const { data: users } = await q;
+    const { data: progs } = await _sb.from('tb_rdvous_progression').select('*');
+
+    const statusColors = { valide:'#16a34a', termine:'#d97706', en_cours:'#3b82f6', non_commence:'#9ca3af' };
+    const statusIcons  = { valide:'✓', termine:'≈', en_cours:'→', non_commence:'—' };
+
+    const tbody = document.getElementById('progTableBody');
+    tbody.innerHTML = (users || []).map(u => {
+      const up = (progs || []).filter(p => p.user_id === u.id);
+      const cols = [0,1,2].map(n => {
+        const p  = up.find(p => p.module_code === (u.cohorte || 'AC') + '_M' + n);
+        const st = p ? p.statut : 'non_commence';
+        const cl = statusColors[st] || '#9ca3af';
+        return `<td style="text-align:center;">
+          <span style="font-weight:700;color:${cl};">${statusIcons[st] || '—'}</span>
+          ${p && p.score_pct ? `<br><span style="font-size:10px;color:var(--text-muted);">${parseFloat(p.score_pct).toFixed(0)}%</span>` : ''}
+        </td>`;
+      }).join('');
+      const done = up.filter(p => ['valide','termine'].includes(p.statut)).length;
+      const pct  = Math.round((done / 3) * 100);
+      return `<tr>
+        <td><strong>${u.prenom} ${u.nom}</strong></td>
+        ${cols}
+        <td>
+          <div class="progress progress--sm" style="min-width:80px;">
+            <div class="progress__fill" style="width:${pct}%;"></div>
+          </div>
+          <span style="font-size:10px;color:var(--text-muted);">${pct}%</span>
+        </td>
+      </tr>`;
+    }).join('') || '<tr><td colspan="5" style="text-align:center;padding:var(--space-8);color:var(--text-muted);">Aucune donnée.</td></tr>';
+  };
+
+  window.applyRoleChange = async function() {
+    const email  = document.getElementById('roleEmail').value.trim().toLowerCase();
+    const role   = document.getElementById('roleSelect').value;
+    const cohorte= document.getElementById('cohorteSelect').value;
+    const activ  = document.getElementById('activationSelect').value;
+    const msg    = document.getElementById('roleMsg');
+
+    if (!email) { showMsg('Veuillez entrer un email.', false); return; }
+
+    const updates = { updated_at: new Date().toISOString() };
+    if (role)    updates.role         = role;
+    if (cohorte) updates.cohorte      = cohorte;
+    if (activ)   updates.is_activated = activ === 'true';
+
+    if (Object.keys(updates).length === 1) { showMsg('Aucune modification sélectionnée.', false); return; }
+
+    const { data, error } = await _sb.from('tb_kpi_users')
+      .update(updates).eq('adresse_mail', email).select().maybeSingle();
+
+    if (error || !data) {
+      showMsg('Erreur : ' + (error?.message || 'Utilisateur introuvable.'), false);
+    } else {
+      showMsg(`✓ Modifications appliquées pour ${data.prenom} ${data.nom}`, true);
+      loadUsers();
+    }
+  };
+
+  function showMsg(text, ok) {
+    const el = document.getElementById('roleMsg');
+    el.textContent = text;
+    el.style.display = 'block';
+    el.style.color = ok ? 'var(--semantic-success)' : 'var(--semantic-danger)';
+    setTimeout(() => { el.style.display = 'none'; }, 5000);
+  }
+</script>
+</body>
+</html>

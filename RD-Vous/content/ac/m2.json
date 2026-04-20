@@ -1,0 +1,338 @@
+{
+  "module": 2,
+  "cohorte": "AC",
+  "titre": "Trade Fairs, Sales Support & Supply Chain English",
+  "duree": "40h",
+  "niveau_cible": "B1 → B2",
+  "description": "Contribuer activement à l'organisation d'actions commerciales et à la gestion de la chaîne logistique.",
+  "sequences": [
+    {
+      "num": 1,
+      "titre": "Supply Chain & Sales Data Communication",
+      "duree": "20h",
+      "objectif": "Maîtriser les échanges écrits et oraux liés à la supply chain et aux données commerciales (CP2, CP5).",
+      "seances": [
+        {
+          "num": 15,
+          "titre": "Describing Stock & Sales Figures",
+          "duree": "5h",
+          "bloom": "Analyser",
+          "methode": "Démonstrative",
+          "contenu": "Rise/fall/peak/level off + adverbes sharply/slightly ; comparatifs ; graphiques de ventes",
+          "competences": ["CO", "EO", "EE", "CE"],
+          "evaluation": "Exercice écrit",
+          "activites": [
+            "Commenter un tableau de bord commercial",
+            "Rédiger une phrase de commentaire sous graphique",
+            "Lire un rapport de ventes simplifié",
+            "Écoute d'un briefing commercial",
+            "Jeu : qui commente le graphique le mieux ?"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Commenter des chiffres et graphiques en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Verbes et adverbes de tendance",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Tableau de bord commercial à commenter",
+              "type": "xlsx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Briefing commercial - données trimestrielles",
+            "duree": ""
+          }
+        },
+        {
+          "num": 16,
+          "titre": "Coordinating with Suppliers & Logistics",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "methode": "Inductive",
+          "contenu": "Supplier, lead time, shipment, delay, Incoterms FOB/CIF ; must/have to ; relances fournisseurs",
+          "competences": ["CO", "EO", "EE", "CE", "IO"],
+          "evaluation": "Jeu de rôle noté",
+          "activites": [
+            "Lire un échange email fournisseur international",
+            "Répondre à un fournisseur sur un retard",
+            "Appel de relance fournisseur en binôme",
+            "Écoute d'un message vocal logistique",
+            "Quiz Incoterms en contexte"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Incoterms et échanges fournisseurs en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Guide Incoterms simplifié AC",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Templates emails fournisseur international",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Message vocal : mise à jour expédition",
+            "duree": ""
+          }
+        },
+        {
+          "num": 17,
+          "titre": "Alerting the Sales Team on Issues",
+          "duree": "5h",
+          "bloom": "Évaluer",
+          "methode": "Participative",
+          "contenu": "Might/could/should ; shortage, customs, strike ; mémo d'alerte ; annonce en réunion",
+          "competences": ["EE", "EO", "CO"],
+          "evaluation": "Production écrite",
+          "activites": [
+            "Étude de cas : 'Le conteneur est bloqué à la douane'",
+            "Rédiger un mémo d'alerte à l'équipe commerciale",
+            "Annoncer le problème en réunion (2 min)",
+            "Écoute d'un appel d'urgence fournisseur",
+            "Lire un article sur une perturbation supply chain"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Alerter et proposer des solutions en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Modèle mémo d'alerte supply chain",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Vocabulaire aléas logistiques",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Appel urgence : retard douane",
+            "duree": ""
+          }
+        },
+        {
+          "num": 18,
+          "titre": "Customer Loyalty Actions (CP5)",
+          "duree": "5h",
+          "bloom": "Synthétiser",
+          "methode": "Classe inversée",
+          "contenu": "Discount, special offer, loyalty program ; impératif et futur ; newsletters commerciales",
+          "competences": ["EE", "CE", "EO", "CO"],
+          "evaluation": "Email noté",
+          "activites": [
+            "Analyser des newsletters commerciales anglaises",
+            "Rédiger un email promotionnel de fidélisation",
+            "Lire une newsletter commerciale B1",
+            "Présenter une offre en 1 minute",
+            "Écoute d'un message promotionnel vocal"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Rédiger un email de fidélisation en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Exemples newsletters B1 annotées",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Template email fidélisation client",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Message promotionnel : offre spéciale",
+            "duree": ""
+          }
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titre": "Trade Fair Participation & Event English",
+      "duree": "20h",
+      "objectif": "Contribuer à la préparation et à l'animation d'un salon professionnel en anglais (CP8).",
+      "seances": [
+        {
+          "num": 19,
+          "titre": "Preparing for a Trade Fair (CP8)",
+          "duree": "5h",
+          "bloom": "Créer",
+          "methode": "Démonstrative",
+          "contenu": "Booth, stand, brochure, business card, lead, badge ; présent simple et can",
+          "competences": ["EE", "EO", "CE", "CO"],
+          "evaluation": "Production de matériel",
+          "activites": [
+            "Analyser des exemples de stands virtuels",
+            "Créer une fiche contact bilingue",
+            "Répéter un pitch de 30 secondes",
+            "Lire un plan de salon professionnel",
+            "Écoute d'un briefing de stand"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Préparer son stand pour un salon international",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Modèle fiche contact salon RGPD",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Template pitch 30 secondes",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Briefing de stand : consignes formateur",
+            "duree": ""
+          }
+        },
+        {
+          "num": 20,
+          "titre": "Welcoming Visitors at the Booth (CP8)",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "methode": "Participative",
+          "contenu": "Formules d'accueil et prise de congé ; questions ouvertes/fermées ; could/would",
+          "competences": ["CO", "EO", "IO", "EE"],
+          "evaluation": "Grille observation (B1 requis)",
+          "activites": [
+            "Jeu de rôle accueil stand avec figurants",
+            "Compréhension des demandes visiteurs",
+            "Remplir la fiche contact en direct",
+            "Lire un badge visiteur étranger",
+            "Identifier le besoin et orienter vers le commercial"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Accueillir un visiteur étranger sur votre stand",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Phrases accueil stand B1+",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Grille d'évaluation accueil salon",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Demandes types de visiteurs salon",
+            "duree": ""
+          }
+        },
+        {
+          "num": 21,
+          "titre": "Post-Event Follow-up & Lead Management",
+          "duree": "5h",
+          "bloom": "Analyser",
+          "methode": "Inductive",
+          "contenu": "Follow-up, lead, prospect, to get back to someone ; passé simple rappel de rencontre",
+          "competences": ["EE", "CE", "EO", "CO"],
+          "evaluation": "Email noté",
+          "activites": [
+            "Comparer des emails de suivi efficaces/inefficaces",
+            "Rédiger un email de suivi personnalisé",
+            "Lire une fiche contact annotée",
+            "Simulation d'appel de suivi (call-back)",
+            "Écoute d'un message vocal de prospect"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Email de suivi post-salon : les bonnes pratiques",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Template email follow-up salon",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Comparatif emails efficaces/inefficaces",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Message vocal prospect post-salon",
+            "duree": ""
+          }
+        },
+        {
+          "num": 22,
+          "titre": "B1+ Final Simulation – Full Commercial Scenario",
+          "duree": "5h",
+          "bloom": "Créer / Évaluer",
+          "methode": "Évaluation sommative",
+          "contenu": "Tous les contenus modules 1 et 2 : CP2, CP3, CP4, CP8",
+          "competences": ["CO", "CE", "EO", "EE", "IO"],
+          "evaluation": "Grille REAC + CECRL B1",
+          "activites": [
+            "Salon virtuel : accueillir 3 visiteurs de profils différents (CP8)",
+            "Traitement d'une commande internationale avec retard (CP2/CP3)",
+            "Relance d'un impayé niveau 2 (CP4)",
+            "Rédiger email de suivi post-salon",
+            "Compte-rendu oral de 2 minutes pour le directeur commercial"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Simulation finale : scénario commercial complet",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Grille d'évaluation finale B1",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Scénario simulation complète",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Briefing scénario final",
+            "duree": ""
+          }
+        }
+      ]
+    }
+  ]
+}

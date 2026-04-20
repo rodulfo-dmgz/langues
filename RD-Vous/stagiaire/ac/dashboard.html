@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord — Assistant Commercial — RD-Vous</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon.svg">
+  <script>
+    (function(){
+      const t = localStorage.getItem('rd-theme');
+      const s = window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if ((t || s) === 'dark') document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="../../css/main.css">
+</head>
+<body>
+<div class="app-shell" id="appShell">
+
+  <aside class="sidebar" id="sidebar" role="navigation" aria-label="Navigation principale">
+
+    <!-- Brand -->
+    <a href="../../index.html" class="sidebar__brand" aria-label="Retour à l'accueil">
+      <img src="../../assets/icons/icon.svg" alt="" class="sidebar__brand-logo" aria-hidden="true">
+      <div class="sidebar__brand-text">
+        <span class="sidebar__brand-name">RD-Vous</span>
+        <span class="sidebar__brand-sub" data-profile="cohorte-label">Assistant Commercial</span>
+      </div>
+    </a>
+
+    <!-- User -->
+    <div class="sidebar__user" aria-label="Profil utilisateur">
+      <div class="sidebar__user-avatar" aria-hidden="true" data-profile="initiales">??</div>
+      <div class="sidebar__user-info">
+        <span class="sidebar__user-name" data-profile="nom">Chargement…</span>
+        <span class="sidebar__user-role" data-profile="cohorte-label">Assistant Commercial</span>
+      </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="sidebar__nav" aria-label="Menu de formation">
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Mon parcours</span>
+        <a href="dashboard.html" class="sidebar__link" data-page="dashboard.html">
+          <i data-lucide="layout-dashboard" aria-hidden="true"></i>
+          <span>Tableau de bord</span>
+        </a>
+        <a href="test-positionnement.html" class="sidebar__link" data-page="test-positionnement.html">
+          <i data-lucide="clipboard-check" aria-hidden="true"></i>
+          <span>Test de positionnement</span>
+        </a>
+        <a href="consignes.html" class="sidebar__link" data-page="consignes.html">
+          <i data-lucide="clipboard-list" aria-hidden="true"></i>
+          <span>Consignes &amp; REAC</span>
+        </a>
+        <a href="introduction.html" class="sidebar__link" data-page="introduction.html">
+          <i data-lucide="book-open" aria-hidden="true"></i>
+          <span>Introduction</span>
+        </a>
+      </div>
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Modules</span>
+        <a href="module0.html" class="sidebar__link" data-page="module0.html">
+          <i data-lucide="volume-2" aria-hidden="true"></i>
+          <span>Module 0 — Phonétique</span>
+        </a>
+        <a href="module1.html" class="sidebar__link" data-page="module1.html">
+          <i data-lucide="message-square" aria-hidden="true"></i>
+          <span>Module 1 — Communication</span>
+        </a>
+        <a href="module2.html" class="sidebar__link" data-page="module2.html">
+          <i data-lucide="briefcase" aria-hidden="true"></i>
+          <span>Module 2 — Expertise</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Footer -->
+    <div class="sidebar__footer">
+      <button class="sidebar__logout" data-action="logout" type="button" id="btnLogout">
+        <i data-lucide="log-out" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </button>
+    </div>
+
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar" role="banner">
+      <div class="topbar__left">
+        <button class="btn btn-ghost btn-icon topbar__menu-toggle" id="sidebarToggle"
+          aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+        <nav class="topbar__breadcrumb" aria-label="Fil d'Ariane">
+          <span>RD-Vous</span>
+          <i data-lucide="chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">Tableau de bord</span>
+        </nav>
+      </div>
+      <div class="topbar__right">
+        <button type="button" id="themeToggle" class="btn btn-ghost btn-icon"
+          aria-label="Basculer thème clair / sombre" aria-pressed="false">
+          <i data-lucide="sun" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-content" role="main" id="mainContent">
+
+      <!-- Welcome banner -->
+      <div class="welcome-banner animate-fade-up">
+        <div class="welcome-banner__tag">
+          <i data-lucide="award" aria-hidden="true"></i>
+          <span>AC — Assistant Commercial</span>
+        </div>
+        <h1 class="welcome-banner__title">
+          Bonjour, <span data-profile="prenom">…</span> !
+        </h1>
+        <p class="welcome-banner__message">
+          Bienvenue sur votre plateforme d'anglais professionnel.
+          Votre objectif : atteindre le niveau B1/B2 du CECRL en 105 heures.
+        </p>
+        <div class="welcome-banner__actions">
+          <a href="test-positionnement.html" class="btn btn-cta">
+            <i data-lucide="clipboard-check" aria-hidden="true"></i>
+            Test de positionnement
+          </a>
+          <a href="module0.html" class="btn">
+            <i data-lucide="play-circle" aria-hidden="true"></i>
+            Démarrer Module 0
+          </a>
+        </div>
+      </div>
+
+      <!-- KPIs progression globale -->
+      <section class="section animate-fade-up delay-1" aria-labelledby="section-kpi">
+        <div class="section__header">
+          <h2 class="section__title" id="section-kpi">
+            <i data-lucide="bar-chart-2" aria-hidden="true"></i>
+            Ma progression
+          </h2>
+        </div>
+        <div class="kpi-grid kpi-grid--4">
+
+          <article class="kpi-card">
+            <div class="kpi-card__icon">
+              <i data-lucide="target" aria-hidden="true"></i>
+            </div>
+            <span class="kpi-card__label">Modules complétés</span>
+            <div class="kpi-card__value" id="kpiModules">— / 3</div>
+            <div class="kpi-card__desc">sur 3 modules</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-card__icon">
+              <i data-lucide="layers" aria-hidden="true"></i>
+            </div>
+            <span class="kpi-card__label">Séances validées</span>
+            <div class="kpi-card__value" id="kpiSeances">— / 22</div>
+            <div class="kpi-card__desc">sur 22 séances</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-card__icon">
+              <i data-lucide="trophy" aria-hidden="true"></i>
+            </div>
+            <span class="kpi-card__label">Score moyen</span>
+            <div class="kpi-card__value" id="kpiScore">—</div>
+            <div class="kpi-card__desc">modules terminés</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-card__icon">
+              <i data-lucide="award" aria-hidden="true"></i>
+            </div>
+            <span class="kpi-card__label">Niveau CECRL</span>
+            <div class="kpi-card__value" id="kpiNiveau" style="font-size:var(--font-h4-size);">—</div>
+            <div class="kpi-card__desc">niveau estimé</div>
+          </article>
+
+        </div>
+
+        <!-- Barre globale -->
+        <div class="card card--flat" style="margin-top:var(--space-4);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-3);">
+            <span style="font-size:var(--font-body2-size);font-weight:var(--font-weight-semibold);">
+              Progression globale du parcours
+            </span>
+            <span id="globalPct" style="font-family:var(--font-heading);font-weight:var(--font-weight-bold);
+              color:var(--cohorte-color,var(--action-primary));">0%</span>
+          </div>
+          <div class="progress">
+            <div class="progress__fill" id="globalBar" style="width:0%;"></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;margin-top:var(--space-2);
+            font-size:var(--font-caption-size);color:var(--text-muted);">
+            <span>A1</span><span>A2</span><span>B1</span><span>B2</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Modules -->
+      <section class="section animate-fade-up delay-2" aria-labelledby="section-modules">
+        <div class="section__header">
+          <h2 class="section__title" id="section-modules">
+            <i data-lucide="book-open" aria-hidden="true"></i>
+            Mes modules
+          </h2>
+          <a href="test-positionnement.html" class="btn btn-ghost btn-sm">
+            <i data-lucide="clipboard-check" aria-hidden="true"></i>
+            Test de positionnement
+          </a>
+        </div>
+        <div class="kpi-grid kpi-grid--3">
+          
+            <a href="module0.html" class="kpi-card card--interactive" style="text-decoration:none;">
+              <div class="kpi-card__icon">
+                <i data-lucide="volume-2" aria-hidden="true"></i>
+              </div>
+              <span class="kpi-card__label">Module 0 · A1→A2</span>
+              <div class="kpi-card__value" style="font-size:var(--font-h5-size);">Phonetics & Commercial Survival</div>
+              <div class="kpi-card__desc">25h · 6 séances</div>
+              <div style="margin-top:var(--space-4);">
+                <div style="display:flex;justify-content:space-between;
+                  font-size:var(--font-caption-size);color:var(--text-muted);margin-bottom:var(--space-2);">
+                  <span>Progression</span>
+                  <span id="prog-m0">—</span>
+                </div>
+                <div class="progress">
+                  <div class="progress__fill" id="progbar-m0" style="width:0%;"></div>
+                </div>
+              </div>
+            </a>
+            <a href="module1.html" class="kpi-card card--interactive" style="text-decoration:none;">
+              <div class="kpi-card__icon">
+                <i data-lucide="message-square" aria-hidden="true"></i>
+              </div>
+              <span class="kpi-card__label">Module 1 · A2→B1</span>
+              <div class="kpi-card__value" style="font-size:var(--font-h5-size);">Core Commercial Communication</div>
+              <div class="kpi-card__desc">40h · 8 séances</div>
+              <div style="margin-top:var(--space-4);">
+                <div style="display:flex;justify-content:space-between;
+                  font-size:var(--font-caption-size);color:var(--text-muted);margin-bottom:var(--space-2);">
+                  <span>Progression</span>
+                  <span id="prog-m1">—</span>
+                </div>
+                <div class="progress">
+                  <div class="progress__fill" id="progbar-m1" style="width:0%;"></div>
+                </div>
+              </div>
+            </a>
+            <a href="module2.html" class="kpi-card card--interactive" style="text-decoration:none;">
+              <div class="kpi-card__icon">
+                <i data-lucide="briefcase" aria-hidden="true"></i>
+              </div>
+              <span class="kpi-card__label">Module 2 · B1→B2</span>
+              <div class="kpi-card__value" style="font-size:var(--font-h5-size);">Trade Fairs & Supply Chain English</div>
+              <div class="kpi-card__desc">40h · 8 séances</div>
+              <div style="margin-top:var(--space-4);">
+                <div style="display:flex;justify-content:space-between;
+                  font-size:var(--font-caption-size);color:var(--text-muted);margin-bottom:var(--space-2);">
+                  <span>Progression</span>
+                  <span id="prog-m2">—</span>
+                </div>
+                <div class="progress">
+                  <div class="progress__fill" id="progbar-m2" style="width:0%;"></div>
+                </div>
+              </div>
+            </a>
+        </div>
+      </section>
+
+      <!-- CTA démarrage -->
+      <section class="section animate-fade-up delay-3">
+        <div class="card" style="border-left:3px solid var(--cohorte-color,var(--action-primary));">
+          <div style="display:flex;align-items:center;justify-content:space-between;
+            flex-wrap:wrap;gap:var(--space-4);">
+            <div>
+              <h3 style="font-family:var(--font-heading);font-size:var(--font-h5-size);
+                font-weight:var(--font-weight-bold);color:var(--text-primary);margin-bottom:var(--space-2);">
+                Commencez par évaluer votre niveau
+              </h3>
+              <p style="font-size:var(--font-body2-size);color:var(--text-secondary);">
+                Le test de positionnement permet d'adapter votre parcours à votre niveau réel.
+                Il n'est pas noté et dure environ 45 minutes.
+              </p>
+            </div>
+            <div style="display:flex;gap:var(--space-3);flex-wrap:wrap;">
+              <a href="test-positionnement.html" class="btn btn-primary">
+                <i data-lucide="play-circle" aria-hidden="true"></i>
+                Faire le test
+              </a>
+              <a href="module0.html" class="btn btn-ghost">
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+                Module 0
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../../js/theme.js"></script>
+  <script type="module">
+    import { initShell } from '../../js/shell.js';
+    document.addEventListener('DOMContentLoaded', async () => {
+      await initShell({
+        roles: ['stagiaire', 'admin', 'formateur'],
+        cohortes: ['AC'],
+      });
+    });
+  </script>
+<script type="module">
+  import { sb } from '../../js/supabase.js';
+  // Charger progression après initShell
+  document.addEventListener('DOMContentLoaded', async () => {
+    // On attend que le shell ait injecté le profil
+    await new Promise(r => setTimeout(r, 300));
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session) return;
+    const { data: user } = await sb.from('tb_kpi_users').select('id,cohorte,niveau_adaptatif')
+      .eq('auth_id', session.user.id).maybeSingle();
+    if (!user) return;
+
+    // Niveau
+    const nlMap = {debutant:'A1',standard:'A2',avance:'B1',renforcement:'A1'};
+    if (user.niveau_adaptatif) {
+      document.getElementById('kpiNiveau').textContent = nlMap[user.niveau_adaptatif] || '—';
+    }
+
+    // Progression
+    const { data: progs } = await sb.from('tb_rdvous_progression')
+      .select('*').eq('user_id', user.id);
+    if (!progs) return;
+
+    const cohorteProgs = progs.filter(p => p.module_code.startsWith('AC_M'));
+    const done = cohorteProgs.filter(p => ['valide','termine'].includes(p.statut));
+    const validated = cohorteProgs.filter(p => p.statut === 'valide');
+
+    document.getElementById('kpiModules').textContent = done.length + ' / 3';
+    document.getElementById('kpiSeances').textContent = (validated.length * 7) + ' / 22';
+
+    const scores = cohorteProgs.filter(p => p.score_pct !== null).map(p => parseFloat(p.score_pct));
+    if (scores.length) {
+      const avg = Math.round(scores.reduce((a,b) => a+b, 0) / scores.length);
+      document.getElementById('kpiScore').textContent = avg + '%';
+    }
+
+    const pct = Math.round((validated.length / 3) * 100);
+    document.getElementById('globalPct').textContent = pct + '%';
+    document.getElementById('globalBar').style.width = pct + '%';
+
+    // Barres par module
+    for (let i = 0; i <= 2; i++) {
+      const mp = cohorteProgs.find(p => p.module_code === 'AC_M' + i);
+      const mpct = mp ? (mp.statut==='valide' ? 100 : mp.statut==='termine' ? 75 : mp.statut==='en_cours' ? 30 : 0) : 0;
+      const pEl = document.getElementById('prog-m'+i);
+      const bEl = document.getElementById('progbar-m'+i);
+      if (pEl) pEl.textContent = mpct + '%';
+      if (bEl) bEl.style.width = mpct + '%';
+    }
+  });
+</script>
+</body>
+</html>

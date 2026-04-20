@@ -1,0 +1,361 @@
+{
+  "module": 1,
+  "cohorte": "AD",
+  "titre": "Professional Communication Essentials",
+  "duree": "40h",
+  "niveau_cible": "A2 → B1",
+  "description": "Gérer l'interface quotidienne de l'équipe de direction en anglais (CP1, CP4).",
+  "sequences": [
+    {
+      "num": 1,
+      "titre": "Telephone & Remote Communication",
+      "duree": "20h",
+      "objectif": "Maîtriser la communication téléphonique et à distance pour l'assistant de direction.",
+      "seances": [
+        {
+          "num": 7,
+          "titre": "Taking & Leaving Messages",
+          "duree": "5h",
+          "bloom": "Analyser",
+          "contenu": "Formules téléphoniques ; nom/raison/urgence/numéro ; messages vocaux",
+          "methode": "Inductive",
+          "competences": [
+            "CO",
+            "EO",
+            "EE"
+          ],
+          "evaluation": "Fiche message complétée",
+          "activites": [
+            "Écoute 3 appels de difficulté croissante",
+            "Repérage formules standard",
+            "Simulation appels avec accents variés (US/UK/AUS)",
+            "Rédaction messages téléphoniques Post-it/email",
+            "Évaluation : message vocal parfait"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Prendre et laisser des messages professionnels",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Fiche message direction modèle",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Formules téléphoniques B1",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 8,
+          "titre": "Making Appointments & Rescheduling",
+          "duree": "5h",
+          "bloom": "Créer",
+          "contenu": "Present simple/continuous pour futur ; expressions de temps ; alternative propositions",
+          "methode": "Classe inversée",
+          "competences": [
+            "CO",
+            "EO",
+            "EE",
+            "IO"
+          ],
+          "evaluation": "Jeu de rôle enregistré",
+          "activites": [
+            "Révision futur avec will/going to/présent continu",
+            "Jeu de rôle : assistant vs client pressé",
+            "Email confirmation rendez-vous",
+            "Gérer 3 agendas simultanés en anglais",
+            "Négocier créneaux horaires"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Organiser l'agenda du directeur en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Modèle email confirmation RDV direction",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 9,
+          "titre": "Handling Difficult Calls & Complaints",
+          "duree": "5h",
+          "bloom": "Évaluer",
+          "contenu": "Hedge words : seems/appears/I'm afraid ; registre formel vs empathique",
+          "methode": "Déductive",
+          "competences": [
+            "CO",
+            "EO",
+            "IO"
+          ],
+          "evaluation": "Grille observation",
+          "activites": [
+            "Explication hedge words avec exemples",
+            "Désamorcer une plainte téléphonique partenaire",
+            "Écoute fine de l'humeur de l'interlocuteur",
+            "Jeu de rôle : appel difficile directeur absent",
+            "Script de sortie de crise en anglais"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Appels difficiles et gestion des plaintes",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Hedge words et adoucisseurs B1",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Script sortie de crise",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 10,
+          "titre": "Email Etiquette & Netiquette",
+          "duree": "5h",
+          "bloom": "Créer",
+          "contenu": "Structure email : objet/formule/corps/signature ; réponse à demande complexe",
+          "methode": "Participative",
+          "competences": [
+            "EE",
+            "CE"
+          ],
+          "evaluation": "Production écrite notée",
+          "activites": [
+            "Atelier correction collective d'emails maladroits",
+            "Demande de renseignements hôtel Londres pour déplacement DG",
+            "Analyse charte graphique entreprise internationale",
+            "Écrire un email délégation en absence du DG",
+            "Email de remerciement post-réunion"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Email professionnel : structure et netiquette",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Template emails direction B1",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Charte email professionnel",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titre": "Operational Support & Business Travel",
+      "duree": "20h",
+      "objectif": "Organiser les déplacements et réunions de l'équipe de direction en anglais.",
+      "seances": [
+        {
+          "num": 11,
+          "titre": "Travel Arrangements",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "contenu": "Reservation, flexible ticket, check-in, itinerary ; confirmation par téléphone",
+          "methode": "Démonstrative",
+          "competences": [
+            "CO",
+            "EO",
+            "EE",
+            "CE"
+          ],
+          "evaluation": "Production écrite",
+          "activites": [
+            "Navigation Booking.com/site aéroport en anglais",
+            "Comprendre conditions billet flexible",
+            "Mail confirmation itinéraire au manager",
+            "Appel hôtel en anglais pour réservation",
+            "Rédiger planning déplacement international"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Organiser les déplacements du directeur en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Vocabulaire voyages d'affaires B1",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Template email confirmation déplacement",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 12,
+          "titre": "Organizing Meetings & Logistics",
+          "duree": "5h",
+          "bloom": "Synthétiser",
+          "contenu": "Agenda (ordre du jour), attendees, AOB, minutes ; structure canonique",
+          "methode": "Inductive",
+          "competences": [
+            "CE",
+            "EE",
+            "EO"
+          ],
+          "evaluation": "Production écrite",
+          "activites": [
+            "Comparer plusieurs agendas pour extraire la structure",
+            "Rédiger l'ordre du jour réunion mensuelle",
+            "Annoncer l'ordre du jour en visioconférence",
+            "Email de convocation réunion internationale",
+            "Gestion des contraintes des participants (fuseaux)"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Ordre du jour et organisation de réunions",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Template agenda réunion direction",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Structure ordre du jour canonique",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 13,
+          "titre": "Writing Meeting Minutes",
+          "duree": "6h",
+          "bloom": "Analyser",
+          "contenu": "State/add/remind/suggest ; action items ; comptes rendus en anglais",
+          "methode": "Classe inversée",
+          "competences": [
+            "CO",
+            "EE",
+            "CE"
+          ],
+          "evaluation": "Compte rendu noté",
+          "activites": [
+            "Apprendre les verbes introducteurs",
+            "Écoute extrait réunion projet refonte site web",
+            "Distinguer info clé vs bavardage",
+            "Rédiger Minutes format Action Items",
+            "Diffuser le compte rendu en anglais"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Rédiger un compte rendu de réunion en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Modèle Minutes avec Action Items",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Verbes introducteurs de compte rendu",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 14,
+          "titre": "Welcoming International Visitors",
+          "duree": "4h",
+          "bloom": "Appliquer",
+          "contenu": "Small talk : How was your flight? ; distance physique ; normes culturelles UK/US",
+          "methode": "Participative",
+          "competences": [
+            "CO",
+            "EO",
+            "IO"
+          ],
+          "evaluation": "Observation formateur",
+          "activites": [
+            "Mise en situation accueil pied ascenseur",
+            "Small talk : How was your flight? + 5 variantes",
+            "Lire fiche interculturelle UK/USA",
+            "Gérer un visiteur anglophone avec retard",
+            "Protocole accueil VIP en anglais"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Accueillir des visiteurs internationaux",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Fiche interculturelle UK/USA direction",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        }
+      ]
+    }
+  ]
+}

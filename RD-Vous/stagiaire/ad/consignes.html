@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consignes & REAC — Assistant de Direction — RD-Vous</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon.svg">
+  <script>
+    (function(){
+      const t = localStorage.getItem('rd-theme');
+      const s = window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if ((t || s) === 'dark') document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="../../css/main.css">
+</head>
+<body>
+<div class="app-shell" id="appShell">
+
+  <aside class="sidebar" id="sidebar" role="navigation" aria-label="Navigation principale">
+
+    <!-- Brand -->
+    <a href="../../index.html" class="sidebar__brand" aria-label="Retour à l'accueil">
+      <img src="../../assets/icons/icon.svg" alt="" class="sidebar__brand-logo" aria-hidden="true">
+      <div class="sidebar__brand-text">
+        <span class="sidebar__brand-name">RD-Vous</span>
+        <span class="sidebar__brand-sub" data-profile="cohorte-label">Assistant de Direction</span>
+      </div>
+    </a>
+
+    <!-- User -->
+    <div class="sidebar__user" aria-label="Profil utilisateur">
+      <div class="sidebar__user-avatar" aria-hidden="true" data-profile="initiales">??</div>
+      <div class="sidebar__user-info">
+        <span class="sidebar__user-name" data-profile="nom">Chargement…</span>
+        <span class="sidebar__user-role" data-profile="cohorte-label">Assistant de Direction</span>
+      </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="sidebar__nav" aria-label="Menu de formation">
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Mon parcours</span>
+        <a href="dashboard.html" class="sidebar__link" data-page="dashboard.html">
+          <i data-lucide="layout-dashboard" aria-hidden="true"></i>
+          <span>Tableau de bord</span>
+        </a>
+        <a href="test-positionnement.html" class="sidebar__link" data-page="test-positionnement.html">
+          <i data-lucide="clipboard-check" aria-hidden="true"></i>
+          <span>Test de positionnement</span>
+        </a>
+        <a href="consignes.html" class="sidebar__link" data-page="consignes.html">
+          <i data-lucide="clipboard-list" aria-hidden="true"></i>
+          <span>Consignes &amp; REAC</span>
+        </a>
+        <a href="introduction.html" class="sidebar__link" data-page="introduction.html">
+          <i data-lucide="book-open" aria-hidden="true"></i>
+          <span>Introduction</span>
+        </a>
+      </div>
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Modules</span>
+        <a href="module0.html" class="sidebar__link" data-page="module0.html">
+          <i data-lucide="volume-2" aria-hidden="true"></i>
+          <span>Module 0 — Phonétique</span>
+        </a>
+        <a href="module1.html" class="sidebar__link" data-page="module1.html">
+          <i data-lucide="message-square" aria-hidden="true"></i>
+          <span>Module 1 — Communication</span>
+        </a>
+        <a href="module2.html" class="sidebar__link" data-page="module2.html">
+          <i data-lucide="briefcase" aria-hidden="true"></i>
+          <span>Module 2 — Expertise</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Footer -->
+    <div class="sidebar__footer">
+      <button class="sidebar__logout" data-action="logout" type="button" id="btnLogout">
+        <i data-lucide="log-out" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </button>
+    </div>
+
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar" role="banner">
+      <div class="topbar__left">
+        <button class="btn btn-ghost btn-icon topbar__menu-toggle" id="sidebarToggle"
+          aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+        <nav class="topbar__breadcrumb" aria-label="Fil d'Ariane">
+          <span>RD-Vous</span>
+          <i data-lucide="chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">Consignes & REAC</span>
+        </nav>
+      </div>
+      <div class="topbar__right">
+        <button type="button" id="themeToggle" class="btn btn-ghost btn-icon"
+          aria-label="Basculer thème clair / sombre" aria-pressed="false">
+          <i data-lucide="sun" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-content" role="main" id="mainContent">
+      
+      <div class="page-header animate-fade-up">
+        <div>
+          <div style="margin-bottom:var(--space-3);">
+            <span class="badge badge--cohorte">AD</span>
+            <span class="badge badge--neutral">REAC TP-01293 v04 · 2024</span>
+          </div>
+          <h1 class="page-header__title">Consignes &amp; Référentiel REAC</h1>
+          <p class="page-header__subtitle">Assistant de Direction · Parcours d'anglais professionnel</p>
+        </div>
+      </div>
+
+      <!-- Architecture des 3 modules -->
+      <section class="section animate-fade-up delay-1" aria-labelledby="sec-arch">
+        <div class="section__header">
+          <h2 class="section__title" id="sec-arch">
+            <i data-lucide="layers" aria-hidden="true"></i> Architecture du parcours
+          </h2>
+        </div>
+        <div class="kpi-grid kpi-grid--3">
+          <div class="kpi-card">
+            <div class="kpi-card__icon"><i data-lucide="volume-2" aria-hidden="true"></i></div>
+            <span class="kpi-card__label">Module 0 · A1→A2</span>
+            <div class="kpi-card__value" style="font-size:var(--font-h5-size);">Phonetics Foundation</div>
+            <div class="kpi-card__desc">25h · 6 séances · Prérequis phonétiques</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__icon"><i data-lucide="message-square" aria-hidden="true"></i></div>
+            <span class="kpi-card__label">Module 1 · A2→B1</span>
+            <div class="kpi-card__value" style="font-size:var(--font-h5-size);">Communication Essentials</div>
+            <div class="kpi-card__desc">40h · 8 séances · CP1, CP4</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__icon"><i data-lucide="briefcase" aria-hidden="true"></i></div>
+            <span class="kpi-card__label">Module 2 · B1→B2</span>
+            <div class="kpi-card__value" style="font-size:var(--font-h5-size);">Professional Expertise</div>
+            <div class="kpi-card__desc">40h · 8 séances · CP1, CP6, CP7, CP8</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Focus Module 0 -->
+      <section class="section animate-fade-up delay-2" aria-labelledby="sec-m0">
+        <div class="section__header">
+          <h2 class="section__title" id="sec-m0">
+            <i data-lucide="volume-2" aria-hidden="true"></i> Focus Module 0 — Phonétique
+          </h2>
+        </div>
+        <div class="card">
+          <p style="font-size:var(--font-body2-size);color:var(--text-secondary);line-height:1.8;margin-bottom:var(--space-5);">
+            Le Module 0 peut être réalisé <strong>en autonomie</strong> si votre niveau est déjà A2.
+            Il reste recommandé pour corriger les interférences phonétiques du français.
+          </p>
+          <div style="display:flex;flex-direction:column;gap:var(--space-3);">
+            <div style="display:flex;gap:var(--space-3);align-items:flex-start;">
+              <span class="badge badge--cohorte">/θ/ /ð/</span>
+              <span style="font-size:var(--font-body2-size);color:var(--text-secondary);">
+                Sons TH (think, this) — souvent remplacés par /s/ ou /z/ chez les francophones.
+              </span>
+            </div>
+            <div style="display:flex;gap:var(--space-3);align-items:flex-start;">
+              <span class="badge badge--cohorte">/h/</span>
+              <span style="font-size:var(--font-body2-size);color:var(--text-secondary);">
+                H aspiré — muet en français, aspiré en anglais (head, hotel, have).
+              </span>
+            </div>
+            <div style="display:flex;gap:var(--space-3);align-items:flex-start;">
+              <span class="badge badge--cohorte">/iː/ /ɪ/</span>
+              <span style="font-size:var(--font-body2-size);color:var(--text-secondary);">
+                Distinction ship/sheep, bit/beat — essentielle en contexte commercial.
+              </span>
+            </div>
+            <div style="display:flex;gap:var(--space-3);align-items:flex-start;">
+              <span class="badge badge--cohorte">Accent</span>
+              <span style="font-size:var(--font-body2-size);color:var(--text-secondary);">
+                REcord (nom) vs reCORD (verbe) — l'accent tonique change le sens.
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Compétences REAC -->
+      <section class="section animate-fade-up delay-3" aria-labelledby="sec-reac">
+        <div class="section__header">
+          <h2 class="section__title" id="sec-reac">
+            <i data-lucide="award" aria-hidden="true"></i> Compétences REAC ciblées
+          </h2>
+          <span class="badge badge--neutral">REAC TP-01293 v04 · 2024</span>
+        </div>
+        <div class="card card--flat">
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Module</th>
+                  <th>Compétences REAC</th>
+                  <th>Niveau CECRL</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Module 0</strong></td>
+                  <td>Prérequis phonétiques — tous CP</td>
+                  <td><span class="badge badge--cohorte">A1 → A2</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Module 1</strong></td>
+                  <td>CP1, CP4 · Communication quotidienne</td>
+                  <td><span class="badge badge--cohorte">A2 → B1</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Module 2</strong></td>
+                  <td>CP1, CP6, CP7, CP8 · Expertise professionnelle</td>
+                  <td><span class="badge badge--cohorte">B1 → B2</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../../js/theme.js"></script>
+  <script type="module">
+    import { initShell } from '../../js/shell.js';
+    document.addEventListener('DOMContentLoaded', async () => {
+      await initShell({
+        roles: ['stagiaire', 'admin', 'formateur'],
+        cohortes: ['AD'],
+      });
+    });
+  </script>
+</body>
+</html>

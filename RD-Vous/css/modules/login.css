@@ -1,0 +1,193 @@
+/**
+ * DASHBOA_RD — Page Login
+ */
+
+@layer modules {
+
+  .login-page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-6);
+    background: var(--surface-app);
+  }
+
+  .login-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 960px;
+    min-height: 560px;
+    border-radius: var(--radius-2xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+    animation: fadeInScale 0.5s var(--ease-out);
+  }
+
+  /* ── Brand card (gauche) ────────────────────────────────────── */
+  .login-brand-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-10);
+    background: linear-gradient(135deg,
+      var(--color-primary-800),
+      var(--color-primary-600),
+      var(--color-secondary-700)
+    );
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Effet visuel de fond */
+  .login-brand-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 20% 80%, rgba(28, 160, 152, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(255, 87, 10, 0.15) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .login-brand-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+    opacity: 0.6;
+  }
+
+  .login-brand-content {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .login-brand__logo {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto var(--space-6);
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.2));
+    animation: float 3s ease-in-out infinite;
+    object-fit: contain;
+  }
+
+    @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .login-brand__name {
+    font-family: var(--font-heading);
+    font-size: var(--font-h2-size);
+    font-weight: var(--font-weight-bold);
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    margin-bottom: var(--space-2);
+    animation: fadeInUp 0.6s var(--ease-out) 0.2s both;
+  }
+
+  .login-brand__tagline {
+    font-family: var(--font-subtitle);
+    font-size: var(--font-caption-size);
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: var(--space-2);
+    animation: fadeInUp 0.6s var(--ease-out) 0.25s both;
+  }
+
+  .login-brand__slogan {
+    font-family: var(--font-body);
+    font-size: var(--font-body2-size);
+    color: rgba(255, 255, 255, 0.75);
+    letter-spacing: 0.01em;
+    animation: fadeInUp 0.6s var(--ease-out) 0.3s both;
+  }
+
+  /* ── Form card (droite) ─────────────────────────────────────── */
+  .login-form-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: var(--space-10) var(--space-8);
+    background: var(--surface-base);
+    position: relative;
+  }
+
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    max-width: 380px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .login-form__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-h3-size);
+    font-weight: var(--font-weight-bold);
+    color: var(--text-primary);
+    margin-bottom: var(--space-1);
+  }
+
+  .login-form__subtitle {
+    font-size: var(--font-body2-size);
+    color: var(--text-muted);
+    margin: 0;
+  }
+
+  .login-submit {
+    width: 100%;
+    padding: var(--space-3) var(--space-6);
+    margin-top: var(--space-2);
+    font-size: var(--font-body1-size);
+  }
+
+  .forgot-password-link {
+    text-align: center;
+    font-size: var(--font-body2-size);
+    color: var(--text-link);
+    cursor: pointer;
+    transition: color var(--transition-fast);
+    display: block;
+  }
+
+  .forgot-password-link:hover { color: var(--text-link-hover); }
+
+  /* ── Responsive ─────────────────────────────────────────────── */
+  @media (max-width: 768px) {
+    .login-layout {
+      grid-template-columns: 1fr;
+      max-width: 480px;
+    }
+
+    .login-brand-card {
+      padding: var(--space-8) var(--space-6);
+    }
+
+    .login-brand__logo {
+      width: 64px;
+      height: 64px;
+      margin-bottom: var(--space-4);
+    }
+
+    .login-brand__name { font-size: var(--font-h3-size); }
+
+    .login-form-card {
+      padding: var(--space-8) var(--space-6);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .login-page-wrapper { padding: var(--space-3); }
+    .login-form-card    { padding: var(--space-6) var(--space-4); }
+  }
+}

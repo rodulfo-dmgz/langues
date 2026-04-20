@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RD-Vous — Prenez RD-Vous avec l'anglais</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+
+  <!-- Thème avant tout (évite le flash) -->
+  <script>
+    (function(){
+      const t = localStorage.getItem('rd-theme');
+      const s = window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if ((t || s) === 'dark') document.documentElement.classList.add('dark');
+    })();
+  </script>
+
+  <!-- Lucide -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <a href="#loginForm" class="skip-link">Aller au formulaire de connexion</a>
+
+  <div class="login-page-wrapper">
+    <div class="login-layout">
+
+     <!-- ── Colonne gauche : Brand ── -->
+      <section class="login-brand-card" aria-label="Identité DASHBOA_RD">
+        <div class="login-brand-content">
+          <img src="assets/images/logo.svg" alt="DASHBOA_RD" class="login-brand__logo">
+          <h1 class="login-brand__name">RD - VOUS</h1>
+          <p class="login-brand__tagline">Anglais Professionnel</p>
+          <p class="login-brand__slogan">Prenez RD-Vous avec l'anglais</p>
+        </div>
+      </section>
+
+      <!-- ── Colonne droite : Formulaire ── -->
+      <section class="login-form-card" aria-labelledby="formTitle">
+
+        <!-- Toggle thème -->
+        <button type="button" id="themeToggle"
+          class="btn btn-ghost btn-icon"
+          style="position:absolute; top:var(--space-4); right:var(--space-4);"
+          aria-label="Basculer thème clair / sombre" aria-pressed="false">
+          <i data-lucide="sun"></i>
+        </button>
+
+        <form id="loginForm" class="login-form" novalidate>
+
+          <div>
+            <h2 id="formTitle" class="login-form__title">Connexion</h2>
+            <p class="login-form__subtitle">Accédez à votre espace de formation</p>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email" class="form-label form-label--required">Adresse email</label>
+            <div class="input-icon-wrapper">
+              <i data-lucide="mail" class="input-prefix-icon" aria-hidden="true"></i>
+              <input type="email" id="email" name="email"
+                class="form-input form-input--icon-left"
+                placeholder="prenom.nom@entreprise.fr"
+                autocomplete="email" inputmode="email"
+                required aria-required="true" aria-describedby="email-error">
+            </div>
+            <span id="email-error" class="form-error" role="alert" style="display:none;"></span>
+          </div>
+
+          <!-- Mot de passe -->
+          <div class="form-group">
+            <label for="password" class="form-label form-label--required">Mot de passe</label>
+            <div class="password-wrapper">
+              <input type="password" id="password" name="password"
+                class="form-input"
+                placeholder="••••••••"
+                autocomplete="current-password"
+                required aria-required="true" aria-describedby="password-error">
+              <button type="button" class="password-toggle" id="passwordToggle"
+                aria-label="Afficher le mot de passe" aria-pressed="false">
+                <i data-lucide="eye" id="eyeIcon"></i>
+              </button>
+            </div>
+            <span id="password-error" class="form-error" role="alert" style="display:none;"></span>
+          </div>
+
+          <!-- Erreur globale -->
+          <div id="error" class="form-error form-error--block" role="alert" aria-live="polite"
+            style="display:none;"></div>
+
+          <!-- Submit -->
+          <button type="submit" id="submitBtn" class="btn btn-primary login-submit">
+            <i data-lucide="log-in" aria-hidden="true"></i>
+            Accéder à la plateforme
+          </button>
+
+          <a href="#" class="forgot-password-link" id="forgotPasswordLink">
+            Problème de connexion ? Contactez votre formateur.
+          </a>
+
+        </form>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Supabase SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Thème -->
+  <script src="js/theme.js"></script>
+
+  <!-- Auth login -->
+  <script type="module">
+    import { initLoginPage } from './js/auth.js';
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+      initLoginPage();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,338 @@
+{
+  "module": 1,
+  "cohorte": "AC",
+  "titre": "Core Commercial Communication",
+  "duree": "40h",
+  "niveau_cible": "A2 → B1",
+  "description": "Maîtriser les interactions quotidiennes de l'assistant commercial : téléphone, email, relances clients.",
+  "sequences": [
+    {
+      "num": 1,
+      "titre": "Telephone & Email for Sales Support",
+      "duree": "20h",
+      "objectif": "Gérer l'interface téléphonique et email de l'équipe commerciale.",
+      "seances": [
+        {
+          "num": 7,
+          "titre": "Taking & Leaving Sales Messages",
+          "duree": "5h",
+          "bloom": "Analyser",
+          "methode": "Inductive",
+          "contenu": "Formules téléphoniques ; réclamations et demandes de suivi client",
+          "competences": ["CO", "EO", "EE", "CE"],
+          "evaluation": "Fiche message complétée",
+          "activites": [
+            "Écoute de 3 messages vocaux de difficulté croissante",
+            "Compléter une fiche message téléphonique",
+            "Jeu de rôle prise de message urgent",
+            "Lire la transcription d'un appel client",
+            "Enregistrer un message vocal professionnel"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Messages téléphoniques en anglais commercial",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Fiche message téléphonique",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Formules téléphoniques clés",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Messages vocaux authentiques niveaux 1-2-3",
+            "duree": ""
+          }
+        },
+        {
+          "num": 8,
+          "titre": "Making & Rescheduling Appointments",
+          "duree": "5h",
+          "bloom": "Créer",
+          "methode": "Classe inversée",
+          "contenu": "Futur avec will et présent continu ; expressions de temps ; agenda partagé",
+          "competences": ["CO", "EO", "EE", "IO"],
+          "evaluation": "Jeu de rôle enregistré",
+          "activites": [
+            "Écoute d'un dialogue de prise de RDV",
+            "Simulation appel client commercial",
+            "Email de confirmation et report de rendez-vous",
+            "Lire un agenda partagé en anglais",
+            "Négocier une date alternative par téléphone"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Prendre et reporter un rendez-vous en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Modèle email confirmation RDV",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Vocabulaire agenda et planification",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Dialogue : prise de rendez-vous client",
+            "duree": ""
+          }
+        },
+        {
+          "num": 9,
+          "titre": "Handling Customer Complaints & Delivery Issues",
+          "duree": "5h",
+          "bloom": "Évaluer",
+          "methode": "Démonstrative",
+          "contenu": "Hedge words : I'm afraid, it seems, unfortunately ; modaux de probabilité ; litiges livraison",
+          "competences": ["CO", "EO", "EE", "IO"],
+          "evaluation": "Grille d'observation",
+          "activites": [
+            "Écoute d'un appel de réclamation livraison",
+            "Désamorcer une plainte par téléphone",
+            "Email d'excuses avec proposition de solution",
+            "Lire des conditions générales de vente simplifiées",
+            "Jeu de rôle à 3 : client mécontent / assistant / manager"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Gérer une réclamation client en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Hedge words et adoucisseurs",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Script désamorçage réclamation",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Appel de réclamation - retard de livraison",
+            "duree": ""
+          }
+        },
+        {
+          "num": 10,
+          "titre": "Professional Sales Emails & Quotes",
+          "duree": "5h",
+          "bloom": "Créer",
+          "methode": "Participative",
+          "contenu": "Structure email professionnel : objet, formule, corps, signature ; vocabulaire offres et conditions",
+          "competences": ["EE", "CE", "EO"],
+          "evaluation": "Production écrite notée",
+          "activites": [
+            "Atelier correction collective d'emails maladroits",
+            "Répondre à une demande de devis complexe",
+            "Analyser des emails modèles (bonnes/mauvaises pratiques)",
+            "Expliquer un devis oralement",
+            "Rédiger un email avec devis simplifié joint"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Structurer un email commercial professionnel",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Template email commercial B1",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Vocabulaire offres et conditions de vente",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Consignes atelier emails",
+            "duree": ""
+          }
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titre": "Order Follow-up & Payment Management",
+      "duree": "20h",
+      "objectif": "Gérer administrativement les commandes et les paiements en anglais (CP3, CP4).",
+      "seances": [
+        {
+          "num": 11,
+          "titre": "Tracking Orders & Shipments",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "methode": "Démonstrative",
+          "contenu": "Supply chain, shipment, tracking number, lead time, out of stock ; prépositions by/within",
+          "competences": ["CO", "EO", "EE", "CE"],
+          "evaluation": "Quiz de vocabulaire",
+          "activites": [
+            "Écoute d'un message automatique de suivi colis",
+            "Expliquer un statut de commande à un client",
+            "Email de mise à jour client (retard prévu)",
+            "Lire une page de suivi en ligne en anglais",
+            "Vocabulaire supply chain : quiz chronométré"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Vocabulaire supply chain et suivi de commande",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Glossaire supply chain anglais/français",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Modèle email mise à jour livraison",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Message automatique suivi colis",
+            "duree": ""
+          }
+        },
+        {
+          "num": 12,
+          "titre": "Invoicing & Payment Terms",
+          "duree": "5h",
+          "bloom": "Synthétiser",
+          "methode": "Inductive",
+          "contenu": "Invoice, due date, payment terms, wire transfer, VAT ; chiffres et dates",
+          "competences": ["EE", "CE", "EO"],
+          "evaluation": "Production écrite",
+          "activites": [
+            "Analyse de factures réelles en anglais",
+            "Email d'accompagnement de facture",
+            "Lire une facture proforma",
+            "Rappeler une échéance de paiement par téléphone",
+            "Écoute confirmation de paiement"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Facturation et conditions de paiement en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Modèle facture proforma en anglais",
+              "type": "xlsx",
+              "url": null
+            },
+            {
+              "nom": "Template email envoi facture",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Dialogue : confirmation de paiement",
+            "duree": ""
+          }
+        },
+        {
+          "num": 13,
+          "titre": "Overdue Payment Reminders (CP4)",
+          "duree": "6h",
+          "bloom": "Analyser",
+          "methode": "Participative",
+          "contenu": "Overdue, outstanding balance, payment reminder, legal action ; conditionnel de politesse ; 3 stades de relance",
+          "competences": ["EE", "EO", "CO", "IO"],
+          "evaluation": "Mise en situation notée",
+          "activites": [
+            "Jeu de rôle à 3 stades de relance (amical/ferme/mise en demeure)",
+            "Rédiger 3 emails de relance de tons différents",
+            "Simulation d'appel de relance téléphonique",
+            "Écoute d'un message vocal de relance",
+            "Lire la procédure interne de recouvrement"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Les relances d'impayés en 3 niveaux",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "3 templates relance : niveau 1/2/3",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Script appel de relance téléphonique",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Message vocal relance - niveau 2",
+            "duree": ""
+          }
+        },
+        {
+          "num": 14,
+          "titre": "Welcoming Clients at Your Premises",
+          "duree": "4h",
+          "bloom": "Appliquer",
+          "methode": "Participative",
+          "contenu": "Small talk professionnel ; expressions d'accueil ; vocabulaire des locaux ; différences culturelles UK/US",
+          "competences": ["CO", "EO", "IO", "EE"],
+          "evaluation": "Observation formateur",
+          "activites": [
+            "Simulation physique d'accueil en entreprise",
+            "Écoute des questions habituelles d'un visiteur",
+            "Rédiger un badge visiteur bilingue",
+            "Lire une fiche interculturelle UK/US",
+            "Jeu de rôle : How was your trip?"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Accueil client anglophone : codes culturels",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Fiche interculturelle UK/US accueil",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Vocabulaire des locaux professionnels",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "Questions du visiteur anglophone",
+            "duree": ""
+          }
+        }
+      ]
+    }
+  ]
+}

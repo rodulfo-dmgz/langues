@@ -1,0 +1,370 @@
+{
+  "module": 2,
+  "cohorte": "AD",
+  "titre": "Project & Event Management English",
+  "duree": "40h",
+  "niveau_cible": "B1 → B2",
+  "description": "Contribuer à l'atteinte des objectifs de projets et valoriser l'image de l'entreprise en anglais (CP1, CP8).",
+  "sequences": [
+    {
+      "num": 1,
+      "titre": "Monitoring & Reporting",
+      "duree": "20h",
+      "objectif": "Maîtriser le reporting et le suivi de projets en anglais (CP1, CP8).",
+      "seances": [
+        {
+          "num": 15,
+          "titre": "Describing Trends & Figures",
+          "duree": "5h",
+          "bloom": "Analyser",
+          "contenu": "Rise/fall/peak/plummet + sharply/gradually ; graphique financier ; commentaire",
+          "methode": "Déductive",
+          "competences": [
+            "CE",
+            "EO",
+            "EE"
+          ],
+          "evaluation": "Exercice écrit",
+          "activites": [
+            "Enseignement explicite verbes rise/fall/peak",
+            "Commenter CA trimestriel",
+            "Rédiger phrase commentaire sous tableau Excel",
+            "Écoute briefing financier",
+            "Présentation graphique en 2 minutes"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Commenter des données chiffrées en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Verbes et adverbes tendances B1",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Tableau Excel à commenter",
+              "type": "xlsx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 16,
+          "titre": "Project Planning & Gantt Charts",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "contenu": "By/until/within ; milestones, deliverables, stakeholders ; Gantt en anglais",
+          "methode": "Inductive",
+          "competences": [
+            "CE",
+            "EO"
+          ],
+          "evaluation": "Point d'étape oral",
+          "activites": [
+            "Analyser email fixant des milestones",
+            "Lire un diagramme de Gantt en anglais",
+            "Faire un point d'étape oral de 2 minutes",
+            "Expliquer le déroulement d'un projet",
+            "Rédiger un planning en anglais"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Gestion de projet et Gantt en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Glossaire gestion de projet EN/FR",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Template Gantt bilingue",
+              "type": "xlsx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 17,
+          "titre": "Alerting & Problem-Solving",
+          "duree": "5h",
+          "bloom": "Évaluer",
+          "contenu": "Must/have to/should/might ; annoncer une mauvaise nouvelle avec tact",
+          "methode": "Participative",
+          "competences": [
+            "EO",
+            "EE",
+            "IO"
+          ],
+          "evaluation": "Production écrite",
+          "activites": [
+            "Jeu de rôle : 'The supplier is late'",
+            "Mémo d'alerte interne en anglais",
+            "Annoncer mauvaise nouvelle avec tact",
+            "Proposer 3 solutions correctives",
+            "Écoute : réunion de crise projet"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Alerter et résoudre des problèmes en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Modèle mémo alerte projet",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Modaux d'obligation et probabilité",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 18,
+          "titre": "Information Watch & Synthesis",
+          "duree": "5h",
+          "bloom": "Synthétiser",
+          "contenu": "Skimming/scanning ; résumer en 5 lignes ; brève de veille pour la direction",
+          "methode": "Classe inversée",
+          "competences": [
+            "CE",
+            "EE"
+          ],
+          "evaluation": "Synthèse notée",
+          "activites": [
+            "Techniques de skimming et scanning",
+            "Résumer un article The Economist simplifié",
+            "Rédiger une brève de veille pour le DG",
+            "Rechercher un article économique à la maison",
+            "Présenter la synthèse en 1 minute"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Veille informationnelle et synthèse en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Grille lecture active skimming",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Template brève de veille",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titre": "Events & Corporate Communication",
+      "duree": "20h",
+      "objectif": "Organiser et communiquer sur des événements d'entreprise en anglais (CP8).",
+      "seances": [
+        {
+          "num": 19,
+          "titre": "Event Planning & Logistics",
+          "duree": "5h",
+          "bloom": "Créer",
+          "contenu": "Save the Date, programme séminaire, itinerary ; négociation traiteur",
+          "methode": "Démonstrative",
+          "competences": [
+            "EE",
+            "EO",
+            "CE"
+          ],
+          "evaluation": "Production écrite",
+          "activites": [
+            "Analyser un programme d'événement professionnel",
+            "Rédiger un Itinerary pour les participants",
+            "Négocier par email avec un traiteur",
+            "Save the Date bilingue pour séminaire",
+            "Planning logistique événement en anglais"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Planifier un événement d'entreprise en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Template programme séminaire EN",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Modèle Save the Date bilingue",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 20,
+          "titre": "Social Media & Promotion",
+          "duree": "5h",
+          "bloom": "Créer",
+          "contenu": "LinkedIn post, hashtags ; e-réputation ; promouvoir participation salon",
+          "methode": "Inductive",
+          "competences": [
+            "EE",
+            "CE",
+            "EO"
+          ],
+          "evaluation": "Post LinkedIn noté",
+          "activites": [
+            "Analyser des posts d'entreprises concurrentes",
+            "Rédiger un post LinkedIn pour un salon professionnel",
+            "Sélectionner des hashtags pertinents",
+            "Évaluer l'impact potentiel du post",
+            "Veille e-réputation sur réseaux sociaux"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Communication sur les réseaux sociaux en anglais",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Guide LinkedIn professionnel EN",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Exemples posts B1+ annotés",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 21,
+          "titre": "Post-Event Follow-up & Satisfaction Surveys",
+          "duree": "5h",
+          "bloom": "Analyser",
+          "contenu": "Satisfaction survey, verbatims ; email de remerciement personnalisé",
+          "methode": "Participative",
+          "competences": [
+            "CE",
+            "EE",
+            "CO"
+          ],
+          "evaluation": "Email noté",
+          "activites": [
+            "Dépouillement en groupe de questionnaires de satisfaction",
+            "Analyser des verbatims clients en anglais",
+            "Identifier les éléments clés de satisfaction",
+            "Rédiger un email de remerciement personnalisé",
+            "Présenter les résultats du bilan événement"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Analyse satisfaction et suivi post-événement",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Template questionnaire satisfaction EN",
+              "type": "docx",
+              "url": null
+            },
+            {
+              "nom": "Modèle email remerciement post-événement",
+              "type": "docx",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        },
+        {
+          "num": 22,
+          "titre": "B2 Final Simulation",
+          "duree": "5h",
+          "bloom": "Créer/Évaluer",
+          "contenu": "Tous les contenus M1+M2 ; scénario intégratif B2",
+          "methode": "Évaluation sommative",
+          "competences": [
+            "CO",
+            "CE",
+            "EO",
+            "EE",
+            "IO"
+          ],
+          "evaluation": "Grille REAC + CECRL B2",
+          "activites": [
+            "Scénario : manager à New York, partenaire à Londres",
+            "Envoyer invitation visioconférence en anglais",
+            "Préparer l'ordre du jour",
+            "Animer le début de la réunion",
+            "Prendre les minutes et envoyer le compte rendu"
+          ],
+          "video": {
+            "videoId": "",
+            "titre": "Simulation finale B2 : réunion internationale complexe",
+            "duree": ""
+          },
+          "ressources": [
+            {
+              "nom": "Grille évaluation finale B2 AD",
+              "type": "pdf",
+              "url": null
+            },
+            {
+              "nom": "Scénario simulation complète",
+              "type": "pdf",
+              "url": null
+            }
+          ],
+          "audio_cours": {
+            "url": "",
+            "titre": "",
+            "duree": ""
+          }
+        }
+      ]
+    }
+  ]
+}

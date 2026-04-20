@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 1 — Assistant Commercial — RD-Vous</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon.svg">
+  <script>
+    (function(){
+      const t = localStorage.getItem('rd-theme');
+      const s = window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if ((t || s) === 'dark') document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="../../css/main.css">
+</head>
+<body>
+<div class="app-shell" id="appShell">
+
+  <aside class="sidebar" id="sidebar" role="navigation" aria-label="Navigation principale">
+    <a href="../../index.html" class="sidebar__brand" aria-label="Retour à l'accueil">
+      <img src="../../assets/icons/icon.svg" alt="" class="sidebar__brand-logo" aria-hidden="true">
+      <div class="sidebar__brand-text">
+        <span class="sidebar__brand-name">RD-Vous</span>
+        <span class="sidebar__brand-sub" data-profile="cohorte-label">Assistant Commercial</span>
+      </div>
+    </a>
+    <div class="sidebar__user">
+      <div class="sidebar__user-avatar" data-profile="initiales">??</div>
+      <div class="sidebar__user-info">
+        <span class="sidebar__user-name" data-profile="nom">Chargement…</span>
+        <span class="sidebar__user-role" data-profile="cohorte-label">Assistant Commercial</span>
+      </div>
+    </div>
+    <nav class="sidebar__nav">
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Mon parcours</span>
+        <a href="dashboard.html"              class="sidebar__link" data-page="dashboard.html"><i data-lucide="layout-dashboard"></i><span>Tableau de bord</span></a>
+        <a href="test-positionnement.html"    class="sidebar__link" data-page="test-positionnement.html"><i data-lucide="clipboard-check"></i><span>Test de positionnement</span></a>
+        <a href="consignes.html"              class="sidebar__link" data-page="consignes.html"><i data-lucide="clipboard-list"></i><span>Consignes &amp; REAC</span></a>
+        <a href="introduction.html"           class="sidebar__link" data-page="introduction.html"><i data-lucide="book-open"></i><span>Introduction</span></a>
+      </div>
+      <div class="sidebar__section">
+        <span class="sidebar__section-label">Modules</span>
+        <a href="module0.html" class="sidebar__link" data-page="module0.html"><i data-lucide="volume-2"></i><span>Module 0 — Phonétique</span></a>
+        <a href="module1.html" class="sidebar__link" data-page="module1.html"><i data-lucide="message-square"></i><span>Module 1 — Communication</span></a>
+        <a href="module2.html" class="sidebar__link" data-page="module2.html"><i data-lucide="briefcase"></i><span>Module 2 — Expertise</span></a>
+      </div>
+    </nav>
+    <div class="sidebar__footer">
+      <button class="sidebar__logout" data-action="logout" type="button">
+        <i data-lucide="log-out"></i><span>Déconnexion</span>
+      </button>
+    </div>
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar" role="banner">
+      <div class="topbar__left">
+        <button class="btn btn-ghost btn-icon topbar__menu-toggle" id="sidebarToggle"
+          aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
+          <i data-lucide="menu"></i>
+        </button>
+        <nav class="topbar__breadcrumb">
+          <span>RD-Vous</span>
+          <i data-lucide="chevron-right"></i>
+          <span aria-current="page">Module 1</span>
+        </nav>
+      </div>
+      <div class="topbar__right">
+        <button type="button" id="themeToggle" class="btn btn-ghost btn-icon" aria-label="Thème" aria-pressed="false">
+          <i data-lucide="sun"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-content" role="main" id="mainContent">
+
+      <!-- En-tête (rempli dynamiquement) -->
+      <div class="page-header animate-fade-up" id="moduleHeader">
+        <div>
+          <div style="display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-3);">
+            <span class="badge badge--cohorte">Module 1</span>
+            <span class="badge badge--primary" id="niveauBadge">—</span>
+            <span class="badge badge--neutral" id="dureeBadge">
+              <i data-lucide="clock" style="width:11px;height:11px;"></i> —
+            </span>
+          </div>
+          <h1 class="page-header__title" id="moduleTitle">Chargement…</h1>
+          <p class="page-header__subtitle" id="moduleDesc"></p>
+        </div>
+        <div class="page-header__actions">
+          <a href="module0.html" class="btn btn-ghost btn-sm"><i data-lucide="arrow-left"></i> Module 0</a>
+          <a href="module2.html" class="btn btn-primary btn-sm">Module 2 <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Progression -->
+      <div class="card card--flat animate-fade-up" style="margin-bottom:var(--space-6);">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--space-3);">
+          <h3 style="font-family:var(--font-heading);font-size:var(--font-body2-size);font-weight:var(--font-weight-bold);">
+            Progression sur ce module
+          </h3>
+          <span id="modPct" style="font-family:var(--font-heading);font-weight:var(--font-weight-bold);color:var(--cohorte-color,var(--action-primary));">—</span>
+        </div>
+        <div class="progress"><div class="progress__fill" id="modBar" style="width:0%;"></div></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:var(--space-3);">
+          <span id="modStatut" style="font-size:var(--font-caption-size);color:var(--text-muted);">Non commencé</span>
+          <button onclick="marquerEnCours()" class="btn btn-ghost btn-sm" id="btnMarquer">
+            <i data-lucide="play"></i> Marquer en cours
+          </button>
+        </div>
+      </div>
+
+      <!-- Contenu chargé dynamiquement -->
+      <section class="section">
+        <div class="section__header">
+          <h2 class="section__title">
+            <i data-lucide="book-open"></i> Contenu du module
+          </h2>
+          <div style="display:flex;gap:var(--space-2);">
+            <button onclick="openAll()" class="btn btn-ghost btn-sm">Tout ouvrir</button>
+            <button onclick="closeAll()" class="btn btn-ghost btn-sm">Tout fermer</button>
+          </div>
+        </div>
+        <!-- Séquences injectées ici -->
+        <div id="sequencesContainer">
+          <div style="text-align:center;padding:var(--space-10);color:var(--text-muted);">
+            <i data-lucide="loader-2" style="width:32px;height:32px;animation:spin 1s linear infinite;margin:0 auto var(--space-4);"></i>
+            <p>Chargement du contenu…</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Navigation bas -->
+      <div style="display:flex;justify-content:space-between;align-items:center;
+        padding:var(--space-6) 0;border-top:1px solid var(--border-light);flex-wrap:wrap;gap:var(--space-3);">
+        <a href="module0.html" class="btn btn-ghost btn-sm"><i data-lucide="arrow-left"></i> Module 0</a>
+        <a href="module2.html" class="btn btn-primary btn-sm">Module 2 <i data-lucide="arrow-right"></i></a>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../../js/theme.js"></script>
+<script type="module">
+import { initShell } from '../../js/shell.js';
+import { sb }        from '../../js/supabase.js';
+
+const COHORTE      = 'AC';
+const MODULE_NUM   = 1;
+const MODULE_CODE  = COHORTE + '_M' + MODULE_NUM;
+const JSON_URL     = '../../content/ac/m1.json';
+const COMP_LABELS  = { CO:'Comp. Orale', CE:'Comp. Écrite', EO:'Expr. Orale', EE:'Expr. Écrite', IO:'Interaction Orale' };
+const COMP_COLORS  = { CO:'#f97316', CE:'#16a34a', EO:'#2563eb', EE:'#7c3aed', IO:'#dc2626' };
+const TYPE_ICONS   = { pdf:'file-text', xlsx:'table-2', pptx:'presentation', docx:'file', mp3:'headphones', link:'external-link' };
+
+let _userId = null;
+
+document.addEventListener('DOMContentLoaded', async () => {
+
+  // 1. Auth + shell
+  const profile = await initShell({
+    roles: ['stagiaire','admin','formateur'],
+    cohortes: [COHORTE],
+  });
+  if (!profile) return;
+  _userId = profile.id;
+
+  // 2. Charger le JSON de contenu
+  let moduleData;
+  try {
+    const res = await fetch(JSON_URL);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    moduleData = await res.json();
+  } catch(e) {
+    document.getElementById('sequencesContainer').innerHTML =
+      '<div class="card card--flat" style="color:var(--semantic-danger);text-align:center;padding:var(--space-8);">' +
+      '<i data-lucide="alert-circle" style="width:32px;height:32px;margin:0 auto var(--space-3);"></i>' +
+      '<p>Impossible de charger le contenu du module.</p>' +
+      '<p style="font-size:var(--font-caption-size);color:var(--text-muted);">Erreur : ' + e.message + '</p></div>';
+    if (typeof lucide !== 'undefined') lucide.createIcons();
+    return;
+  }
+
+  // 3. Remplir l'en-tête
+  document.getElementById('moduleTitle').textContent = moduleData.titre || '';
+  document.getElementById('moduleDesc').textContent  = moduleData.description || '';
+  document.getElementById('niveauBadge').textContent = moduleData.niveau_cible || '';
+  document.getElementById('dureeBadge').innerHTML =
+    '<i data-lucide="clock" style="width:11px;height:11px;"></i> ' + (moduleData.duree || '');
+
+  // 4. Rendre les séquences
+  renderSequences(moduleData.sequences || []);
+
+  // 5. Charger progression
+  await loadProgression();
+
+  if (typeof lucide !== 'undefined') lucide.createIcons();
+});
+
+// ── RENDER SÉQUENCES ───────────────────────────────────────────
+function renderSequences(sequences) {
+  const container = document.getElementById('sequencesContainer');
+  let html = '';
+
+  sequences.forEach(seq => {
+    html += `
+    <div class="card animate-fade-up" style="margin-bottom:var(--space-6);">
+      <div style="display:flex;align-items:center;gap:var(--space-4);
+        margin-bottom:var(--space-5);padding-bottom:var(--space-4);border-bottom:1px solid var(--border-light);">
+        <div style="width:44px;height:44px;border-radius:var(--radius-xl);
+          background:var(--cohorte-color,var(--action-primary));color:white;
+          display:flex;align-items:center;justify-content:center;
+          font-family:var(--font-heading);font-weight:700;font-size:var(--font-h5-size);flex-shrink:0;">
+          ${seq.num}
+        </div>
+        <div>
+          <h3 style="font-family:var(--font-heading);font-size:var(--font-h5-size);
+            font-weight:var(--font-weight-bold);color:var(--text-primary);">${seq.titre}</h3>
+          <p style="font-size:var(--font-body2-size);color:var(--text-muted);">
+            ${seq.duree || ''} · ${(seq.seances||[]).length} séances
+          </p>
+          ${seq.objectif ? `<p style="font-size:var(--font-body2-size);color:var(--text-secondary);margin-top:var(--space-1);">${seq.objectif}</p>` : ''}
+        </div>
+      </div>
+      <div class="accordion" id="accordion-seq-${seq.num}">
+        ${(seq.seances||[]).map(s => renderSeance(s)).join('')}
+      </div>
+    </div>`;
+  });
+
+  container.innerHTML = html;
+  bindAccordions();
+  if (typeof lucide !== 'undefined') lucide.createIcons();
+}
+
+// ── RENDER SÉANCE (accordéon) ──────────────────────────────────
+function renderSeance(s) {
+  const num = s.num;
+
+  // Compétences pills
+  const compHtml = (s.competences||[]).map(c =>
+    `<span style="padding:2px 8px;border-radius:var(--radius-full);font-size:10px;font-weight:700;
+      background:${COMP_COLORS[c]||'#666'}18;color:${COMP_COLORS[c]||'#666'};border:1px solid ${COMP_COLORS[c]||'#666'}33;">
+      ${c} — ${COMP_LABELS[c]||c}</span>`
+  ).join('');
+
+  // Activités
+  const actHtml = (s.activites||[]).map(a =>
+    `<li style="display:flex;gap:var(--space-3);align-items:flex-start;margin-bottom:var(--space-2);">
+      <i data-lucide="check" style="width:14px;height:14px;color:var(--cohorte-color,var(--action-primary));flex-shrink:0;margin-top:3px;"></i>
+      <span style="font-size:var(--font-body2-size);color:var(--text-secondary);">${a}</span>
+    </li>`
+  ).join('');
+
+  // Vidéo YouTube
+  const vid = s.video || {};
+  let videoHtml;
+  if (vid.videoId) {
+    const ytUrl   = `https://www.youtube.com/embed/${vid.videoId}?autoplay=1&rel=0&modestbranding=1`;
+    const thumbUrl = `https://img.youtube.com/vi/${vid.videoId}/hqdefault.jpg`;
+    videoHtml = `
+      <div class="video-placeholder" id="vid-${num}" role="button" tabindex="0"
+        aria-label="Lancer la vidéo : ${vid.titre || ''}"
+        onclick="playVideo('${num}','${ytUrl}')"
+        onkeydown="if(event.key==='Enter')playVideo('${num}','${ytUrl}')">
+        <img src="${thumbUrl}" class="video-placeholder__thumb" alt="" loading="lazy"
+          onerror="this.style.display='none'">
+        <div class="video-placeholder__overlay">
+          <div class="video-placeholder__play">
+            <svg viewBox="0 0 24 24" fill="white" width="30" height="30"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          ${vid.titre ? `<div class="video-placeholder__title">${vid.titre}</div>` : ''}
+          ${vid.duree ? `<div class="video-placeholder__duration">${vid.duree}</div>` : ''}
+        </div>
+      </div>`;
+  } else {
+    videoHtml = `
+      <div class="video-placeholder" style="cursor:default;">
+        <div class="video-placeholder__overlay">
+          <div class="video-placeholder__play" style="background:rgba(100,100,100,0.5);">
+            <svg viewBox="0 0 24 24" fill="white" width="28" height="28"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <div class="video-placeholder__title" style="color:rgba(255,255,255,0.5);">
+            ${vid.titre || 'Vidéo à venir'}
+          </div>
+        </div>
+      </div>`;
+  }
+
+  // Audio cours
+  const aud = s.audio_cours || {};
+  const audioHtml = aud.url
+    ? `<div style="padding:var(--space-4);background:var(--surface-raised);border-radius:var(--radius-xl);border:1px solid var(--border-light);">
+        ${aud.titre ? `<p style="font-size:var(--font-body2-size);font-weight:600;color:var(--text-secondary);margin-bottom:var(--space-3);">${aud.titre}</p>` : ''}
+        <audio controls style="width:100%;border-radius:var(--radius-lg);" preload="none">
+          <source src="${aud.url}" type="audio/mpeg">
+          Votre navigateur ne supporte pas l'audio HTML5.
+        </audio>
+        ${aud.duree ? `<p style="font-size:var(--font-caption-size);color:var(--text-muted);margin-top:var(--space-2);">Durée : ${aud.duree}</p>` : ''}
+      </div>`
+    : `<div style="padding:var(--space-4);background:var(--surface-raised);border-radius:var(--radius-xl);
+        border:1px solid var(--border-light);display:flex;align-items:center;gap:var(--space-3);">
+        <div style="width:40px;height:40px;border-radius:50%;background:var(--border-light);
+          display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i data-lucide="headphones" style="width:18px;height:18px;color:var(--text-muted);"></i>
+        </div>
+        <div>
+          <p style="font-size:var(--font-body2-size);font-weight:600;color:var(--text-muted);">${aud.titre || 'Audio à venir'}</p>
+          <p style="font-size:var(--font-caption-size);color:var(--text-muted);">Fichier audio en préparation</p>
+        </div>
+      </div>`;
+
+  // Ressources
+  const ressHtml = (s.ressources||[]).length > 0
+    ? (s.ressources||[]).map(r => {
+        const coming = !r.url;
+        const icon   = TYPE_ICONS[r.type] || 'file';
+        const typeColors = { pdf:'#dc2626', xlsx:'#16a34a', pptx:'#ea580c', docx:'#2563eb', mp3:'#7c3aed', link:'var(--cohorte-color,var(--action-primary))' };
+        const rc = typeColors[r.type] || '#666';
+        const tag = coming ? 'div' : 'a';
+        const attrs = r.url ? (r.type === 'link'
+          ? `href="${r.url}" target="_blank" rel="noopener"`
+          : `href="${r.url}" download`) : '';
+        return `<${tag} ${attrs} class="ressource-card ressource-card--${r.type||'link'}${coming ? ' ressource-card--coming' : ''}" style="text-decoration:none;display:flex;align-items:center;gap:var(--space-4);padding:var(--space-4) var(--space-5);background:var(--surface-base);border:1px solid var(--border-light);border-radius:var(--radius-xl);${coming ? 'opacity:.6;cursor:not-allowed;' : 'cursor:pointer;'}">
+          <div style="width:44px;height:44px;border-radius:var(--radius-lg);background:${rc}18;color:${rc};display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <i data-lucide="${icon}" style="width:22px;height:22px;"></i>
+          </div>
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:var(--font-body2-size);font-weight:600;color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${r.nom}</div>
+            <div style="font-size:var(--font-caption-size);color:var(--text-muted);">${(r.type||'').toUpperCase()}${coming ? ' · Bientôt disponible' : ''}</div>
+          </div>
+          ${!coming ? `<div style="color:${rc};flex-shrink:0;"><i data-lucide="${r.type==='link'?'external-link':'download'}" style="width:18px;height:18px;"></i></div>` : ''}
+        </${tag}>`;
+      }).join('')
+    : '<p style="color:var(--text-muted);font-size:var(--font-body2-size);">Aucune ressource pour cette séance.</p>';
+
+  return `
+    <div class="accordion-item" id="seance-${num}">
+      <button class="accordion-header" type="button"
+        data-target="body-seance-${num}"
+        aria-expanded="false" aria-controls="body-seance-${num}">
+        <div style="display:flex;align-items:center;gap:var(--space-3);">
+          <span style="width:32px;height:32px;border-radius:50%;
+            background:var(--cohorte-color,var(--action-primary));color:white;
+            font-size:var(--font-caption-size);font-weight:700;
+            display:flex;align-items:center;justify-content:center;flex-shrink:0;">${num}</span>
+          <div>
+            <div style="font-family:var(--font-heading);font-size:var(--font-body1-size);
+              font-weight:var(--font-weight-semibold);color:var(--text-primary);text-align:left;">${s.titre}</div>
+            <div style="font-size:var(--font-caption-size);color:var(--text-muted);margin-top:2px;text-align:left;">
+              ${s.duree||''} · ${s.bloom||''} · ${s.methode||''}
+            </div>
+          </div>
+        </div>
+        <i data-lucide="chevron-down" class="accordion-chevron" style="width:18px;height:18px;color:var(--text-muted);transition:transform .25s;flex-shrink:0;" aria-hidden="true"></i>
+      </button>
+      <div class="accordion-body" id="body-seance-${num}" hidden>
+        <div style="padding:var(--space-5);display:grid;gap:var(--space-5);">
+
+          <!-- Contenu linguistique -->
+          <div class="card card--flat">
+            <h4 style="font-family:var(--font-heading);font-size:var(--font-body2-size);font-weight:var(--font-weight-bold);
+              color:var(--cohorte-color,var(--action-primary));margin-bottom:var(--space-2);">Contenu linguistique</h4>
+            <p style="font-size:var(--font-body2-size);color:var(--text-secondary);line-height:1.7;">${s.contenu||''}</p>
+            ${compHtml ? `<div style="display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3);">${compHtml}</div>` : ''}
+          </div>
+
+          <!-- Activités -->
+          <div class="card card--flat">
+            <h4 style="font-family:var(--font-heading);font-size:var(--font-body2-size);font-weight:var(--font-weight-bold);
+              color:var(--text-primary);margin-bottom:var(--space-3);">
+              Activités · 5 compétences langagières
+            </h4>
+            <ul style="list-style:none;padding:0;margin:0;">${actHtml}</ul>
+          </div>
+
+          <!-- Vidéo + Audio sur 2 colonnes -->
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);">
+            <div class="video-section">
+              <h4 style="font-family:var(--font-heading);font-size:var(--font-body2-size);font-weight:var(--font-weight-bold);
+                color:var(--text-primary);margin-bottom:var(--space-3);">
+                <i data-lucide="play-circle" style="width:15px;height:15px;display:inline;vertical-align:middle;margin-right:4px;"></i>
+                Capsule vidéo
+              </h4>
+              ${videoHtml}
+            </div>
+            <div>
+              <h4 style="font-family:var(--font-heading);font-size:var(--font-body2-size);font-weight:var(--font-weight-bold);
+                color:var(--text-primary);margin-bottom:var(--space-3);">
+                <i data-lucide="headphones" style="width:15px;height:15px;display:inline;vertical-align:middle;margin-right:4px;"></i>
+                Audio de cours
+              </h4>
+              ${audioHtml}
+            </div>
+          </div>
+
+          <!-- Ressources -->
+          <div>
+            <h4 style="font-family:var(--font-heading);font-size:var(--font-body2-size);font-weight:var(--font-weight-bold);
+              color:var(--text-primary);margin-bottom:var(--space-3);">
+              <i data-lucide="download-cloud" style="width:15px;height:15px;display:inline;vertical-align:middle;margin-right:4px;"></i>
+              Ressources téléchargeables
+            </h4>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--space-3);">
+              ${ressHtml}
+            </div>
+          </div>
+
+          <!-- Évaluation -->
+          <div style="padding:var(--space-3) var(--space-4);
+            background:color-mix(in srgb,var(--cohorte-color,var(--action-primary)) 8%,transparent);
+            border-radius:var(--radius-lg);
+            border:1px solid color-mix(in srgb,var(--cohorte-color,var(--action-primary)) 20%,transparent);">
+            <span style="font-size:var(--font-caption-size);font-weight:var(--font-weight-bold);
+              color:var(--cohorte-color,var(--action-primary));text-transform:uppercase;letter-spacing:.06em;">
+              Évaluation
+            </span>
+            <p style="font-size:var(--font-body2-size);color:var(--text-secondary);margin-top:4px;">${s.evaluation||''}</p>
+          </div>
+
+        </div>
+      </div>
+    </div>`;
+}
+
+// ── ACCORDION BIND (délégation d'événements) ────────────────────
+function bindAccordions() {
+  document.getElementById('sequencesContainer').addEventListener('click', (e) => {
+    const header = e.target.closest('.accordion-header');
+    if (!header) return;
+    const targetId = header.dataset.target;
+    const body     = document.getElementById(targetId);
+    if (!body) return;
+
+    const isOpen = !body.hidden;
+    body.hidden  = isOpen;
+    header.setAttribute('aria-expanded', String(!isOpen));
+    const chev = header.querySelector('.accordion-chevron');
+    if (chev) chev.style.transform = isOpen ? '' : 'rotate(180deg)';
+    if (!isOpen && typeof lucide !== 'undefined') lucide.createIcons({root: body});
+  });
+}
+
+// ── LECTURE VIDÉO ────────────────────────────────────────────────
+window.playVideo = function(num, url) {
+  const wrapper = document.getElementById('vid-' + num);
+  if (!wrapper) return;
+  const iframe = document.createElement('iframe');
+  iframe.src    = url;
+  iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:none;border-radius:var(--radius-2xl);';
+  iframe.allow  = 'accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share';
+  iframe.allowFullscreen = true;
+  wrapper.style.cursor = 'default';
+  wrapper.innerHTML = '';
+  wrapper.appendChild(iframe);
+};
+
+// ── OPEN / CLOSE ALL ────────────────────────────────────────────
+window.openAll = function() {
+  document.querySelectorAll('.accordion-body').forEach(b => {
+    b.hidden = false;
+    const h = b.previousElementSibling;
+    if (h) { h.setAttribute('aria-expanded','true'); const c = h.querySelector('.accordion-chevron'); if(c) c.style.transform='rotate(180deg)'; }
+  });
+  if (typeof lucide !== 'undefined') lucide.createIcons();
+};
+window.closeAll = function() {
+  document.querySelectorAll('.accordion-body').forEach(b => {
+    b.hidden = true;
+    const h = b.previousElementSibling;
+    if (h) { h.setAttribute('aria-expanded','false'); const c = h.querySelector('.accordion-chevron'); if(c) c.style.transform=''; }
+  });
+};
+
+// ── PROGRESSION ─────────────────────────────────────────────────
+async function loadProgression() {
+  const { data: prog } = await sb.from('tb_rdvous_progression')
+    .select('*').eq('user_id', _userId).eq('module_code', MODULE_CODE).maybeSingle();
+  if (!prog) return;
+  const pct  = prog.statut==='valide' ? 100 : prog.statut==='termine' ? 75 : prog.statut==='en_cours' ? 30 : 0;
+  const lbls = { non_commence:'Non commencé', en_cours:'En cours', termine:'Terminé', valide:'Validé' };
+  document.getElementById('modPct').textContent     = pct + '%';
+  document.getElementById('modBar').style.width     = pct + '%';
+  document.getElementById('modStatut').textContent  = lbls[prog.statut] || prog.statut;
+  if (prog.statut !== 'non_commence') document.getElementById('btnMarquer').style.display = 'none';
+}
+
+window.marquerEnCours = async function() {
+  if (!_userId) return;
+  const now = new Date().toISOString();
+  await sb.from('tb_rdvous_progression').upsert({
+    user_id: _userId, module_code: MODULE_CODE,
+    statut: 'en_cours', started_at: now, updated_at: now
+  }, { onConflict: 'user_id,module_code' });
+  document.getElementById('modStatut').textContent = 'En cours';
+  document.getElementById('modPct').textContent    = '30%';
+  document.getElementById('modBar').style.width    = '30%';
+  document.getElementById('btnMarquer').style.display = 'none';
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+{
+  "module": 0,
+  "cohorte": "AC",
+  "titre": "Phonetics & Commercial Survival Foundations",
+  "duree": "25h",
+  "niveau_cible": "A1 → A2",
+  "description": "Désinhiber le francophone face à l'anglais oral. Sons clés pour être compris dans un environnement commercial simple.",
+  "sequences": [
+    {
+      "num": 1,
+      "titre": "Sound System Bootcamp",
+      "duree": "15h",
+      "objectif": "Résoudre les blocages phonétiques propres aux francophones avant d'aborder le contenu commercial.",
+      "seances": [
+        {
+          "num": 1,
+          "titre": "Vowels & Diphthongs for Commerce",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "contenu": "12 voyelles, 8 diphtongues ; paires minimales ship/sheep, bad/bed ; mots métier : quote, invoice, overdue, shipment",
+          "methode": "Démonstrative + Inductive",
+          "competences": ["CO", "EO", "EE"],
+          "evaluation": "Quiz de discrimination auditive",
+          "activites": [
+            "Discrimination auditive sur mots métier (ship/sheep, quote/coat)",
+            "Répétition chorale et individuelle de vocabulaire commercial",
+            "Dictée phonétique de références produit",
+            "Association mot/image : vocabulaire de facturation",
+            "Enregistrement comparatif français/anglais"
+          ],
+          "video": { "videoId": "", "titre": "Les voyelles anglaises pour l'assistant commercial", "duree": "" },
+          "ressources": [
+            { "nom": "Fiche voyelles anglaises", "type": "pdf", "url": null },
+            { "nom": "Tableau paires minimales métier", "type": "pdf", "url": null },
+            { "nom": "Audio : discrimination ship/sheep", "type": "mp3", "url": null }
+          ],
+          "audio_cours": { "url": "", "titre": "Exercice de discrimination auditive S1", "duree": "" }
+        },
+        {
+          "num": 2,
+          "titre": "Consonants & Silent Letters in Business",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "contenu": "TH /θ/ /ð/, H aspiré, -ED final (processed/shipped) ; lettres muettes : debt, receipt, business",
+          "methode": "Participative",
+          "competences": ["CO", "EO", "EE"],
+          "evaluation": "Observation formateur",
+          "activites": [
+            "Repérage de sons dans des messages vocaux fournisseur",
+            "Tongue twister : 'The thirty-third shipment was sent...'",
+            "Jeu du Téléphone arabe avec phrases de relance client",
+            "Compléter des mots dictés avec lettres muettes",
+            "Minimal pairs : free/three, then/ten"
+          ],
+          "video": { "videoId": "", "titre": "TH, H et lettres muettes en anglais commercial", "duree": "" },
+          "ressources": [
+            { "nom": "Guide prononciation TH et H", "type": "pdf", "url": null },
+            { "nom": "Liste mots métier avec lettres muettes", "type": "pdf", "url": null }
+          ],
+          "audio_cours": { "url": "", "titre": "Exercice TH en contexte commercial", "duree": "" }
+        },
+        {
+          "num": 3,
+          "titre": "Stress & Intonation in Customer Calls",
+          "duree": "5h",
+          "bloom": "Appliquer",
+          "contenu": "Accent de mot ; record/present (nom vs verbe) ; intonation montante/descendante ; appels téléphoniques",
+          "methode": "Classe inversée (BBC Learning English)",
+          "competences": ["CO", "EO", "IO"],
+          "evaluation": "Enregistrement noté",
+          "activites": [
+            "Repérage du mot accentué dans des phrases d'appel client",
+            "Jeu de rôle : 'Pardon?' — l'interlocuteur ne comprend que si l'intonation est juste",
+            "Annotation de l'intonation sur un script d'appel téléphonique",
+            "Repérage des syllabes accentuées dans un script de relance",
+            "Enregistrement et auto-évaluation d'un message vocal"
+          ],
+          "video": { "videoId": "", "titre": "Stress et intonation pour les appels commerciaux", "duree": "" },
+          "ressources": [
+            { "nom": "Script appel téléphonique annoté", "type": "pdf", "url": null },
+            { "nom": "Lien BBC Learning English - Stress", "type": "link", "url": "https://www.bbc.co.uk/learningenglish" }
+          ],
+          "audio_cours": { "url": "", "titre": "Modèle intonation appel client", "duree": "" }
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titre": "Survival Kit for the Sales Office",
+      "duree": "10h",
+      "objectif": "Acquérir les structures A1/A2 pour les premiers contacts commerciaux.",
+      "seances": [
+        {
+          "num": 4,
+          "titre": "Introductions & Company Presentation",
+          "duree": "4h",
+          "bloom": "Mémoriser / Appliquer",
+          "contenu": "To be, présent simple ; vocabulaire des services et produits ; alphabet professionnel",
+          "methode": "Inductive (analyse d'un dialogue accueil stand salon)",
+          "competences": ["CO", "EO", "EE", "CE"],
+          "evaluation": "Quiz de vocabulaire",
+          "activites": [
+            "Écoute d'un message d'accueil téléphonique entreprise",
+            "Jeu de rôle présentation croisée",
+            "Remplir une fiche contact visiteur (badge salon)",
+            "Lire un organigramme simple d'une PME commerciale",
+            "Épellation de noms propres et références produit"
+          ],
+          "video": { "videoId": "", "titre": "Se présenter et présenter son entreprise en anglais", "duree": "" },
+          "ressources": [
+            { "nom": "Fiche mémo présentations A1", "type": "pdf", "url": null },
+            { "nom": "Modèle fiche contact visiteur", "type": "docx", "url": null }
+          ],
+          "audio_cours": { "url": "", "titre": "Dialogue : accueil visiteur stand", "duree": "" }
+        },
+        {
+          "num": 5,
+          "titre": "Numbers, Dates & Order References",
+          "duree": "3h",
+          "bloom": "Appliquer",
+          "contenu": "Chiffres cardinaux/ordinaux ; dates UK/US ; devises (pound, euro, dollar) ; références commandes",
+          "methode": "Démonstrative",
+          "competences": ["CO", "EE"],
+          "evaluation": "Dictée chronométrée",
+          "activites": [
+            "Dictée de numéros de commande et montants",
+            "Compléter un bon de commande simplifié",
+            "Épeler une référence produit par téléphone",
+            "Lire des extraits de facture",
+            "Comparer dates UK (15th March) vs US (March 15th)"
+          ],
+          "video": { "videoId": "", "titre": "Chiffres, dates et références en anglais commercial", "duree": "" },
+          "ressources": [
+            { "nom": "Bon de commande simplifié", "type": "xlsx", "url": null },
+            { "nom": "Règles dates UK vs US", "type": "pdf", "url": null }
+          ],
+          "audio_cours": { "url": "", "titre": "Dictée : numéros de commande", "duree": "" }
+        },
+        {
+          "num": 6,
+          "titre": "Simple Requests & Basic Customer Inquiries",
+          "duree": "3h",
+          "bloom": "Appliquer",
+          "contenu": "Can/Could/Would ; présent simple ; lead time, in stock, out of stock, delivery date",
+          "methode": "Participative (jeu de rôle binôme client/fournisseur)",
+          "competences": ["CO", "EO", "EE", "IO"],
+          "evaluation": "Mise en situation notée",
+          "activites": [
+            "Écoute d'une demande de renseignements par téléphone",
+            "Répondre à une question simple sur les délais",
+            "Rédiger un email très court de demande de devis",
+            "Lire une réponse standardisée fournisseur",
+            "Jeu de rôle : 'Could you send me the quote?'"
+          ],
+          "video": { "videoId": "", "titre": "Formules polies pour les demandes commerciales", "duree": "" },
+          "ressources": [
+            { "nom": "Phrases clés demandes commerciales A2", "type": "pdf", "url": null },
+            { "nom": "Modèle email demande de devis", "type": "docx", "url": null }
+          ],
+          "audio_cours": { "url": "", "titre": "Jeu de rôle : demande de renseignements", "duree": "" }
+        }
+      ]
+    }
+  ]
+}

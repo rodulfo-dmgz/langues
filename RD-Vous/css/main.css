@@ -1,0 +1,49 @@
+/**
+ * RD-Vous — Main CSS
+ * ═══════════════════════════════════════════════════════════════════
+ * Point d'entrée unique — importe tous les fichiers CSS du LMS
+ * 
+ * Ordre de cascade (IMPORTANT) :
+ *   1. Tokens CSS (variables, design system)
+ *   2. Base (reset, typographie)
+ *   3. Layout (structure de page)
+ *   4. Components (UI réutilisables)
+ *   5. Animations
+ *   6. Modules (pages spécifiques)
+ * ═══════════════════════════════════════════════════════════════════
+ */
+
+/* ── 1. Tokens & Variables Design System ──────────────────────── */
+@import url('./base/variables.css');
+
+/* ── 2. Base — Normalisation & Typographie ────────────────────── */
+@import url('./base/reset.css');
+@import url('./base/typography.css');
+
+/* ── 3. Layout — Structure de page ───────────────────────────── */
+@import url('./layout/layout.css');
+@import url('./layout/sidebar.css');
+@import url('./layout/topbar.css');
+
+/* ── 4. Components — UI Atoms & Molecules ─────────────────────── */
+@import url('./components/buttons.css');
+@import url('./components/forms.css');
+@import url('./components/cards.css');
+@import url('./components/badges.css');
+@import url('./components/modals.css');
+@import url('./components/toasts.css');
+@import url('./components/progress.css');
+@import url('./components/tables.css');
+
+/* ── 5. Animations ─────────────────────────────────────────────── */
+@import url('./animations/animations.css');
+
+/* ── 6. Modules — Pages spécifiques ──────────────────────────── */
+@import url('./modules/login.css');
+@import url('./modules/dashboard.css');
+@import url('./modules/formation.css');
+@import url('./modules/catalogue.css');
+@import url('./modules/progression.css');
+@import url('./modules/evaluation.css');
+@import url('./modules/profile.css');
+@import url('./modules/admin.css');
